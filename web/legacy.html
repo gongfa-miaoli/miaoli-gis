@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苗栗市底圖工作台（第一代）</title>
+<script src="site-status.js?v=1"></script>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="vendor/tabulator.min.css">
+<link rel="stylesheet" href="app.css?v=52">
+</head>
+<body>
+<div id="shell">
+  <header id="top">
+    <button class="btn only-m" id="railBtn" aria-label="開啟圖層面板" >圖層</button>
+    <div class="brand"><span class="seal" aria-hidden="true">苗</span><div><h1>苗栗市底圖工作台</h1><p>OSM 2026-11-29 版・戶籍人口 115 年 10 月</p></div></div>
+    <div class="modes" role="group" aria-label="操作模式">
+      <button data-mode="browse" class="on" aria-pressed="true">瀏覽與標記</button>
+      <button data-mode="draw" aria-pressed="false">補繪水路</button>
+    </div>
+    <div class="who">
+      <input id="editor" aria-label="編輯者名稱" placeholder="編輯者名稱" autocomplete="off">
+      <button class="btn iso-btn" id="gbBtn" type="button" aria-expanded="false" aria-controls="gbPanel">清運與堆頭</button>
+      <button class="btn iso-btn" id="pkBtn" type="button" aria-expanded="false" aria-controls="pkPanel">公園</button>
+      <button class="btn iso-btn" id="drBtn" type="button" aria-expanded="false" aria-controls="drPanel">手搖飲店</button>
+      <button class="btn iso-btn" id="bfBtn" type="button" aria-expanded="false" aria-controls="bfPanel">早餐店</button>
+      <button class="btn iso-btn" id="smBtn" type="button" aria-expanded="false" aria-controls="smPanel">三苗分區</button>
+      <details class="menu" id="planMenu"><summary class="btn" role="button">其他專區</summary>
+        <div class="pop plan-pop">
+          <p>規劃中的專區（2026-12-03 19:30 登錄，Asia/Taipei），之後依序開發：</p>
+          <ul class="plan-list">
+            <li><b>火鍋店</b><span>規劃中</span></li>
+            <li><b>臭豆腐攤</b><span>規劃中</span></li>
+            <li><b>人行道</b><span>規劃中</span></li>
+            <li><b>咖啡廳</b><span>規劃中</span></li>
+          </ul></div></details>
+      <button class="btn iso-btn" id="isoBtn" type="button" aria-expanded="false" aria-controls="isoPanel">等時圈</button>
+      <details class="menu" id="shotMenu"><summary class="btn" role="button">截圖</summary>
+        <form class="pop shot-pop" id="shotForm">
+          <fieldset><legend>範圍</legend>
+            <label><input type="radio" name="area" value="map" checked>地圖可視範圍</label>
+            <label><input type="radio" name="area" value="all">整個圖台畫面</label></fieldset>
+          <fieldset><legend>附加</legend>
+            <label><input type="checkbox" name="legend" checked>圖例</label>
+            <label class="sub"><select name="lgPos" class="fld" aria-label="圖例位置"><option value="in">放在地圖左下</option><option value="side">放在地圖右側</option></select></label>
+            <label><input type="checkbox" name="scale" class="shot-map" checked>比例尺</label>
+            <label><input type="checkbox" name="north" class="shot-map" checked>指北針</label>
+            <label><input type="checkbox" name="source" class="shot-map" checked>資料來源與截圖時間</label>
+            <label><input type="checkbox" name="useTitle" class="shot-map" checked>標題</label>
+            <input name="title" class="fld" value="苗栗市底圖工作台" aria-label="標題文字"></fieldset>
+          <fieldset><legend>解析度</legend>
+            <label><input type="radio" name="ratio" value="1">1 倍</label>
+            <label><input type="radio" name="ratio" value="2" checked>2 倍</label>
+            <label><input type="radio" name="ratio" value="3">3 倍（印刷）</label></fieldset>
+          <p class="shot-note">比例尺、指北針、標題只用在地圖範圍；整個圖台畫面會照目前畫面原樣輸出。</p>
+          <button class="btn primary" id="shotGo" type="submit">下載 PNG</button><span id="shotMsg" aria-live="polite"></span>
+        </form></details>
+    <button class="btn" id="undo" disabled>復原</button>
+      <details class="menu"><summary class="btn primary" role="button">匯出 <b id="nEdits">0</b></summary>
+        <div class="pop">
+          <p>編輯與補繪先存在這台電腦的瀏覽器。匯出檔放進 <code>data/edits/</code>，再執行 <code>make edits</code> 併入資料庫。</p>
+          <button class="btn" id="exCsv">匯出屬性編輯（CSV）</button>
+          <button class="btn" id="exGeo">匯出補繪線段（GeoJSON）</button>
+        </div></details>
+    </div>
+  </header>
+
+  <div id="stage" class="no-insp">
+    <aside id="rail" aria-label="圖層">
+      <section class="sec ref-sec"><h2>參考底圖</h2>
+        <select class="fld" id="ref" aria-label="參考底圖"></select>
+        <div class="refop"><label for="refOp">透明度</label><input type="range" id="refOp" min="10" max="100" value="75"><span id="refOpV">75%</span></div>
+        <button class="btn wide" id="gmap" type="button">在 Google 地圖衛星檢視此處</button>
+        <p class="hint">比對舊圖與影像找水圳。看到 OSM 缺的段落，切到「補繪水路」直接描出來。</p></section>
+      <section class="sec"><h2>圖層</h2><div id="layers"></div></section>
+      <section class="sec"><h2>村里人口上色</h2>
+        <select class="fld" id="choro" aria-label="村里面量圖指標">
+          <option value="">不上色</option><option value="pop">人口數</option><option value="density">人口密度（人/km²）</option>
+          <option value="elderly_pct">65 歲以上比例（%）</option><option value="child_pct">0–14 歲比例（%）</option></select>
+        <div id="choroLegend"></div></section>
+      <section class="sec"><h2>標記狀態</h2><div class="legend-s" id="statusLegend"></div>
+        <p class="hint" style="margin:10px 0 0">選取物件後，在右側面板點選狀態。標記會在地圖上以對應顏色描邊。</p></section>
+    </aside>
+    <main id="mapwrap"><div id="map"></div>
+            <section id="isoPanel" class="iso-panel" hidden aria-label="等時圈計算器">
+        <header><h2>等時圈計算器</h2><button type="button" class="iso-x" id="isoClose" aria-label="關閉等時圈計算器">×</button></header>
+        <div class="iso-row"><label for="isoKind">設施類型</label>
+          <div class="iso-add"><select class="fld" id="isoKind"></select><button class="btn" id="isoAdd" type="button">加入</button></div>
+          <button class="btn iso-sel" id="isoAddSel" type="button">加入目前選取的設施</button></div>
+        <div id="isoChips" class="iso-chips"></div>
+        <div class="iso-row"><span class="iso-l">交通方式</span>
+          <div class="iso-modes" id="isoModes" role="group" aria-label="交通方式"><button type="button" data-m="walk">走路</button><button type="button" data-m="bike">腳踏車</button><button type="button" data-m="scooter">機車</button><button type="button" data-m="car">汽車</button></div></div>
+        <div class="iso-row"><span class="iso-l">時間門檻（分鐘）</span>
+          <div class="iso-times"><input type="number" id="isoT0" min="1" max="60" aria-label="第一段分鐘"><input type="number" id="isoT1" min="1" max="60" aria-label="第二段分鐘"><input type="number" id="isoT2" min="1" max="60" aria-label="第三段分鐘"></div></div>
+        <div class="iso-act"><button class="btn primary" id="isoRun" type="button">計算等時圈</button><button class="btn" id="isoClear" type="button">清除</button></div>
+        <div id="isoOut" aria-live="polite"></div>
+      </section>
+      <section id="gbPanel" class="iso-panel sm-panel" hidden aria-label="垃圾清運與堆頭">
+        <header><h2>垃圾清運與堆頭</h2><button type="button" class="iso-x" id="gbClose" aria-label="關閉垃圾清運與堆頭">×</button></header>
+        <fieldset id="gbLv" class="sm-lv"><legend>地圖顯示</legend>
+          <label><input type="checkbox" data-l="garbage_hotspotA" checked autocomplete="off">公所熱點（核實）</label>
+          <label><input type="checkbox" data-l="garbage_hotspots" checked autocomplete="off">垃圾堆頭</label>
+          <label><input type="checkbox" data-l="garbage_routes" checked autocomplete="off">行經路線</label>
+          <label><input type="checkbox" data-l="garbage_stops" autocomplete="off">清運點</label>
+          <label><input type="checkbox" data-l="garbage_fixed" checked autocomplete="off">早晨定點</label>
+          <label><input type="checkbox" data-l="garbage_fixed_iso" checked autocomplete="off">早晨定點等時圈</label>
+          <label><input type="checkbox" data-l="commute_flow" autocomplete="off">通勤要道</label>
+          <label><input type="checkbox" data-l="minarea_age" autocomplete="off">高齡比例（統計區）</label>
+          <label><input type="checkbox" data-l="garbage_gap" autocomplete="off">距清運點網格</label>
+          <label><input type="checkbox" data-l="garbage_upstream" autocomplete="off">上游來源範圍（點選堆頭）</label>
+          <label><input type="checkbox" data-l="morning_candidates" autocomplete="off">早晨定點建議位置</label>
+          <label><input type="checkbox" id="gbTime" autocomplete="off">路線依經過時刻上色</label>
+          <label><input type="checkbox" id="gbXfer" autocomplete="off">往返垃圾場路段</label></fieldset>
+        <fieldset id="gbTier" class="sm-lv"><legend>堆頭證據分級</legend>
+          <label><input type="checkbox" data-t="A 公所熱點" checked autocomplete="off">A 公所熱點</label>
+          <label><input type="checkbox" data-t="B 反覆通報（≥2 筆）" checked autocomplete="off">B 反覆通報</label>
+          <label><input type="checkbox" data-t="B 單次通報" checked autocomplete="off">B 單次通報</label>
+          <label><input type="checkbox" data-t="C 新聞報導" checked autocomplete="off">C 新聞報導</label></fieldset>
+        <div id="gbOut" aria-live="polite"></div>
+      </section>
+      <section id="pkPanel" class="iso-panel sm-panel fd-panel" hidden aria-label="公園近用專區">
+        <header><h2>公園近用專區</h2><button type="button" class="iso-x" data-close="pk" aria-label="關閉公園近用專區">×</button></header>
+        <div class="fd-ctl"></div><div class="fd-out" aria-live="polite"></div>
+      </section>
+      <section id="drPanel" class="iso-panel sm-panel fd-panel" hidden aria-label="手搖飲店研究">
+        <header><h2>手搖飲店研究</h2><button type="button" class="iso-x" data-close="dr" aria-label="關閉手搖飲店研究">×</button></header>
+        <div class="fd-ctl"></div><div class="fd-out" aria-live="polite"></div>
+      </section>
+      <section id="bfPanel" class="iso-panel sm-panel fd-panel" hidden aria-label="早餐店研究">
+        <header><h2>早餐店研究</h2><button type="button" class="iso-x" data-close="bf" aria-label="關閉早餐店研究">×</button></header>
+        <div class="fd-ctl"></div><div class="fd-out" aria-live="polite"></div>
+      </section>
+      <section id="smPanel" class="iso-panel sm-panel" hidden aria-label="三苗生活感分區">
+        <header><h2>三苗生活感分區</h2><button type="button" class="iso-x" id="smClose" aria-label="關閉三苗分區">×</button></header>
+        <p class="sm-lead">店名、站牌與機構名稱裡的「北苗」「中苗」「南苗」，是在地人對生活範圍的自我指認。地圖依這些名稱的分布推估三區範圍：顏色越深，該處以這個名稱為主的機率越高；灰色是交界帶。</p>
+        <fieldset id="smLv" class="sm-lv"><legend>地圖顯示</legend>
+          <label><input type="checkbox" value="core" checked autocomplete="off">核心（P≥0.7）</label>
+          <label><input type="checkbox" value="lean" checked autocomplete="off">傾向（0.5–0.7）</label>
+          <label><input type="checkbox" value="mix" checked autocomplete="off">交界帶</label>
+          <label><input type="checkbox" value="hdr80" checked autocomplete="off">80% 主要範圍外框</label></fieldset>
+        <fieldset id="smBiz" class="sm-lv"><legend>冠名店家與生活錨點</legend>
+          <label><input type="checkbox" value="evidence" checked autocomplete="off">冠名店家與地標</label>
+          <label><input type="checkbox" value="yr" checked autocomplete="off">店家依設立年代上色</label>
+          <label><input type="checkbox" value="lbl" checked autocomplete="off">標示年份與店名</label>
+          <label><input type="checkbox" value="anchor" checked autocomplete="off">傳統市場、全聯、麥當勞</label></fieldset>
+        <fieldset id="smEra" class="sm-lv sm-era"><legend>冠名店家設立年代</legend>
+          <label><input type="checkbox" value="1979 以前" checked autocomplete="off"><i style="background:#440154"></i>1979 以前</label>
+          <label><input type="checkbox" value="1980–1999" checked autocomplete="off"><i style="background:#3B528B"></i>1980–1999</label>
+          <label><input type="checkbox" value="2000–2009" checked autocomplete="off"><i style="background:#21918C"></i>2000–2009</label>
+          <label><input type="checkbox" value="2010–2019" checked autocomplete="off"><i style="background:#5EC962"></i>2010–2019</label>
+          <label><input type="checkbox" value="2020 以後" checked autocomplete="off"><i style="background:#E3C000"></i>2020 以後</label></fieldset>
+        <div id="smOut" aria-live="polite"></div>
+      </section>
+      <div id="drawhint">點地圖加點　<kbd>Enter</kbd> 完成這一條　<kbd>Esc</kbd> 取消</div></main>
+    <aside id="inspector" aria-live="polite"></aside>
+  </div>
+
+  <section id="dock" aria-label="屬性表">
+    <div id="grip" role="separator" aria-orientation="horizontal" aria-label="調整表格高度"></div>
+    <div id="dock-bar">
+      <div id="tabs" role="tablist"></div>
+      <div class="tools">
+        <span class="bulk" id="bulk"><b id="bulkN"></b> 筆已選　<select id="bulkSt" aria-label="批次狀態"></select><button class="btn" id="bulkGo">套用</button><button class="btn" id="bulkClr">取消勾選</button></span>
+        <input type="search" id="q" placeholder="搜尋這張表" aria-label="搜尋這張表">
+        <select id="stf" class="fld" style="width:auto" aria-label="依狀態篩選"></select>
+        <label class="ck"><input type="checkbox" id="inview"> 只看地圖範圍</label>
+        <label class="ck"><input type="checkbox" id="allcols"> 全部欄位</label>
+        <span id="cnt"></span>
+        <button class="btn" id="csv">下載這張表</button>
+        <button class="btn" id="dockBtn">收合</button>
+      </div>
+    </div>
+    <div id="tbl"></div>
+  </section>
+</div>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/pmtiles.js"></script>
+<script src="vendor/tabulator.min.js"></script>
+<script src="vendor/terra-draw.umd.js"></script>
+<script src="vendor/terra-draw-maplibre-gl-adapter.umd.js"></script>
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-contour.min.js"></script>
+<script src="vendor/html-to-image.min.js"></script>
+<script src="app.js?v=57"></script>
+<script src="legend.js?v=42"></script>
+<script src="iso.js?v=41"></script>
+<script src="sanmiao.js?v=47"></script>
+<script src="garbage.js?v=50"></script>
+<script src="shot.js?v=3"></script>
+<script src="food.js?v=7"></script>
+<script src="parks.js?v=1"></script>
+</body>
+</html>

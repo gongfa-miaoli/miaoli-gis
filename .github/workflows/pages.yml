@@ -1,0 +1,30 @@
+# 部署苗圖紙到 GitHub Pages：組合 web/ 與 data/publish/tiles 後發布
+# 2026-12-10 17:33（Asia/Taipei，UTC+8）建立；以 GitHub 官方範本（actions/starter-workflows pages/static.yml）為藍本
+name: 部署網站
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 組合網站（web＋圖磚）
+        run: bash scripts/90_build_site.sh _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

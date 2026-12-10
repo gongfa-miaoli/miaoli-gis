@@ -1,0 +1,16 @@
+# 苗栗市基礎 GIS（2026-12-09 21:43 Asia/Taipei 建立）
+.DS_Store
+__pycache__/
+scripts/_scratch/
+# 原始與中間資料體積大，只留本機；重建方式見 Makefile 與 catalog/sources.md
+data/raw/
+data/clean/
+data/analysis/
+# 本機工作區
+_backup/
+_work/
+_to_delete/
+
+# 本機預演網站（scripts/90_build_site.sh 輸出），2026-12-10
+web/_preview/
+_site/

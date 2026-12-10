@@ -1,0 +1,16 @@
+# 啟動：caddy run --config serve/Caddyfile --adapter caddyfile（於專案根目錄執行）
+# 預設僅監聽本機；要開放區網請把 127.0.0.1 拿掉。
+{
+	admin off
+}
+http://127.0.0.1:8080 {
+	encode zstd gzip
+	handle_path /tiles/* {
+		root * data/publish/tiles
+		file_server
+	}
+	handle {
+		root * web
+		file_server
+	}
+}

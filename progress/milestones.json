@@ -1,0 +1,434 @@
+{
+ "updated": "2026-12-10 16:25 Asia/Taipei (UTC+08:00)",
+ "phase": "工具完成期（M0～M5）",
+ "goal": "頁面工具開發完成，並驗收第一代分析內容可用工具重現",
+ "milestones": [
+  {
+   "id": "V5",
+   "name": "第五版介面（已完成，里程碑編號前）",
+   "status": "done",
+   "dates": "2026-12-09 20:30～21:00",
+   "items": [
+    {
+     "text": "章來聊視覺準則",
+     "done": true
+    },
+    {
+     "text": "地圖上的效果膠囊列",
+     "done": true
+    },
+    {
+     "text": "拖曳時版面不動",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "V6",
+   "name": "浮動面板與樣式分工（已完成）",
+   "status": "done",
+   "dates": "2026-12-09 21:05～21:40",
+   "items": [
+    {
+     "text": "四個浮動面板可調尺寸",
+     "done": true
+    },
+    {
+     "text": "細部資訊三態",
+     "done": true
+    },
+    {
+     "text": "符號編輯器與右側微調",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "M0",
+   "name": "外觀與版面",
+   "status": "done",
+   "see": "三個面板收折後文字直立可讀；畫面沒有橢圓",
+   "items": [
+    {
+     "text": "圓形元件固定正圓",
+     "done": true
+    },
+    {
+     "text": "收折直條數字直中橫",
+     "done": true
+    },
+    {
+     "text": "拿掉頂端列",
+     "done": true
+    },
+    {
+     "text": "專案選單移到圖層欄標題",
+     "done": true
+    },
+    {
+     "text": "追查開啟符號編輯器後地圖自行放大",
+     "done": true,
+     "note": "兩次重做未重現，持續觀察"
+    }
+   ],
+   "dates": "2026-12-09 21:46～21:48"
+  },
+  {
+   "id": "M1",
+   "name": "專案檔",
+   "status": "done",
+   "see": "存檔、重新整理、開檔後完全一致",
+   "items": [
+    {
+     "text": "新專案（空白地圖）",
+     "done": true
+    },
+    {
+     "text": "開啟與儲存專案檔（JSON）",
+     "done": true
+    },
+    {
+     "text": "地圖圖片選項（標題、圖例、比例尺、指北針、來源與時間、解析度）",
+     "done": true
+    },
+    {
+     "text": "未儲存提醒",
+     "done": true
+    },
+    {
+     "text": "瀏覽器只記介面偏好",
+     "done": true
+    }
+   ],
+   "dates": "2026-12-09 21:46～21:48"
+  },
+  {
+   "id": "M2",
+   "name": "圖資目錄與人口",
+   "status": "done",
+   "see": "第一代圖層都找得到；等時圈人口與第一代一致",
+   "items": [
+    {
+     "text": "站上圖資補齊第一代分析圖層（約 40 層）並附來源與方法",
+     "done": true
+    },
+    {
+     "text": "參考底圖與透明度",
+     "done": true
+    },
+    {
+     "text": "名稱標示可選欄位",
+     "done": true
+    },
+    {
+     "text": "等時圈人口改用門牌推估",
+     "done": true
+    }
+   ],
+   "dates": "2026-12-09 21:49～22:10"
+  },
+  {
+   "id": "M3",
+   "name": "四個效果",
+   "status": "done",
+   "see": "SPEC §4 對照表都能重算",
+   "items": [
+    {
+     "text": "最近距離",
+     "done": true
+    },
+    {
+     "text": "服務負荷",
+     "done": true
+    },
+    {
+     "text": "區域彙整",
+     "done": true
+    },
+    {
+     "text": "路網流量",
+     "done": true,
+     "note": "通勤要道需事業單位點圖層才能完全重現"
+    }
+   ],
+   "dates": "2026-12-09 21:49～22:10"
+  },
+  {
+   "id": "M4",
+   "name": "方案比對",
+   "status": "done",
+   "see": "重現早晨定點情境比較",
+   "items": [
+    {
+     "text": "左右滑桿對照",
+     "done": true
+    },
+    {
+     "text": "並列統計表",
+     "done": true
+    }
+   ],
+   "dates": "2026-12-09 21:49～22:10"
+  },
+  {
+   "id": "M5",
+   "name": "設計系統與排版",
+   "status": "done",
+   "see": "PDF 可印 A4、A3",
+   "items": [
+    {
+     "text": "依章來聊準則重建設計系統",
+     "done": true
+    },
+    {
+     "text": "比對圖卡",
+     "done": true
+    },
+    {
+     "text": "PDF 排版（瀏覽器列印）",
+     "done": true,
+     "note": "列印版不含比例尺"
+    },
+    {
+     "text": "第一代重現驗收單",
+     "done": true
+    }
+   ],
+   "dates": "2026-12-09 21:49～22:10"
+  },
+  {
+   "id": "V8",
+   "name": "使用性改版：專案分頁、三個效果、新增圖層、底圖卡片",
+   "status": "done",
+   "dates": "2026-12-09 22:35～22:45",
+   "items": [
+    {
+     "text": "效果收斂為可達範圍、服務分區、路網流量；依里彙整改為子圖層動作",
+     "done": true
+    },
+    {
+     "text": "新增圖層：空白點／線／面、匯入 CSV／GeoJSON／KML，terra-draw 繪圖",
+     "done": true
+    },
+    {
+     "text": "底圖卡片；歷史圖改為參考圖圖層",
+     "done": true
+    },
+    {
+     "text": "專案分頁與 6 份站上專案、#p= 分享連結",
+     "done": true
+    },
+    {
+     "text": "站上專案縮圖",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "V9",
+   "name": "效果分組與串接（第九版）",
+   "status": "done",
+   "items": [
+    {
+     "text": "效果選單：七大類×基本／進階",
+     "done": true
+    },
+    {
+     "text": "一般效果 13 個（Turf.js）",
+     "done": true
+    },
+    {
+     "text": "效果串接",
+     "done": true
+    },
+    {
+     "text": "量測",
+     "done": true
+    },
+    {
+     "text": "AI 協作：AGENTS.md、data-ai、window.STUDIO",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "V10",
+   "name": "版面收斂（第十版）",
+   "status": "done",
+   "items": [
+    {
+     "text": "左右兩面板、右側工作區常駐、資料列預設收起、圖例預設隱藏",
+     "done": true
+    },
+    {
+     "text": "上方工具箱（七大類、白話名稱、例子、專業名稱）",
+     "done": true
+    },
+    {
+     "text": "專案說明（圖資、方法與限制）",
+     "done": true
+    }
+   ]
+  },
+  {
+   "id": "V10.2",
+   "name": "苗圖紙：資料｜圖層、左上專案區、選址建議（完成）",
+   "status": "done",
+   "items": [
+    {
+     "text": "網站名稱苗圖紙、左上區塊（名稱、版權聲明、我的專案）",
+     "done": true
+    },
+    {
+     "text": "左側分頁改為資料｜圖層；主題圖資可開啟或整組加入（ADR-39，取代 ADR-35）",
+     "done": true
+    },
+    {
+     "text": "版權聲明視窗與 MIT LICENSE",
+     "done": true
+    },
+    {
+     "text": "工具箱「再設一處放哪裡」",
+     "done": true
+    }
+   ],
+   "dates": "2026-12-10 11:30～11:55"
+  },
+  {
+   "id": "D1",
+   "name": "站上資料純化（完成，studio v10.1）",
+   "status": "done",
+   "items": [
+    {
+     "text": "研究繪製水路：已確認來源實線、待查證虛線（scripts/37）",
+     "done": true
+    },
+    {
+     "text": "目錄退役 24 層、加資料等級",
+     "done": true
+    },
+    {
+     "text": "站上專案改為預設圖層組合",
+     "done": true
+    },
+    {
+     "text": "工具箱新增「沿街密度」取代早餐店軸線",
+     "done": true
+    },
+    {
+     "text": "上下游追溯、河道分級改用接合容許距離",
+     "done": true
+    },
+    {
+     "text": "選址建議工具（v10.2 完成）",
+     "done": true
+    },
+    {
+     "text": "公共設施純化：17 個細類圖資（v10.7）",
+     "done": true
+    },
+    {
+     "text": "樣式移到右側，左側只留快捷按鈕（v10.8）",
+     "done": true
+    },
+    {
+     "text": "早餐店主題改為路網流量（v10.8.1，已由 v10.9 取代）",
+     "done": true
+    },
+    {
+     "text": "主題圖資分析步驟重訂：早餐店、手搖飲、公園（v10.9）",
+     "done": true
+    },
+    {
+     "text": "公園近用改為每人分到多少面積（E2SFCA，v10.10）",
+     "done": true
+    },
+    {
+     "text": "介面減字、用詞統一、圖例常駐（v10.11）",
+     "done": true
+    },
+    {
+     "text": "第一波上線準備：部署、維修、許願池、手機版（v10.12）",
+     "done": true
+    },
+    {
+     "text": "推上 GitHub 並完成線上驗收",
+     "done": false
+    }
+   ],
+   "dates": "2026-12-10 09:40～17:33"
+  },
+  {
+   "id": "L1",
+   "name": "互動體驗：在苗栗市醒來的一天（待做）",
+   "status": "todo",
+   "items": [
+    {
+     "text": "web/life.html MVP：加權隨機位置、6～8 個時刻、居民卡、再醒來一次",
+     "done": false
+    },
+    {
+     "text": "補資料：人行道淨寬、公共設施地標、YouBike（v10.3 完成）",
+     "done": true
+    },
+    {
+     "text": "補資料：國小與國中位置、學區",
+     "done": false
+    },
+    {
+     "text": "另外四個人並排、#seed= 分享",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "V11",
+   "name": "路網進階工具與時間（待做）",
+   "status": "todo",
+   "items": [
+    {
+     "text": "加權距離、生活圈分數、2SFCA、Huff、加權最佳路徑",
+     "done": false
+    },
+    {
+     "text": "時間切換、兩期差值、分析範本",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "M6",
+   "name": "重現缺口補齊（待使用者確認）",
+   "status": "todo",
+   "items": [
+    {
+     "text": "事業單位點圖層，讓路網流量重現通勤要道",
+     "done": false
+    },
+    {
+     "text": "區域彙整的人口類別與最小統計區",
+     "done": false
+    },
+    {
+     "text": "最近距離的公尺單位",
+     "done": false
+    }
+   ]
+  },
+  {
+   "id": "後延",
+   "name": "延後項目",
+   "status": "deferred",
+   "items": [
+    {
+     "text": "Shapefile、KMZ 匯入",
+     "done": false
+    },
+    {
+     "text": "垃圾車動線與收集量模擬",
+     "done": false
+    }
+   ]
+  }
+ ]
+}

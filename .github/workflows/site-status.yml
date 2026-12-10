@@ -1,0 +1,57 @@
+# 切換網站狀態：開站／公告／維修中。在 GitHub 網頁或手機 App 的 Actions 分頁執行
+# 2026-12-10 17:33（Asia/Taipei，UTC+8）建立
+name: 切換網站狀態
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "網站狀態（open 開站、notice 公告、maintenance 維修中）"
+        type: choice
+        options: [open, notice, maintenance]
+        default: open
+      message:
+        description: "公告或維修說明（可空白）"
+        type: string
+        required: false
+      until:
+        description: "預計恢復時間（可空白，例：12/31 22:00）"
+        type: string
+        required: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  set-status:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 更新 web/status.json（保留許願池設定）
+        env:
+          MODE: ${{ inputs.mode }}
+          MSG: ${{ inputs.message }}
+          UNTIL: ${{ inputs.until }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          p = "web/status.json"
+          s = json.load(open(p, encoding="utf-8"))
+          s["mode"] = os.environ["MODE"]
+          s["message"] = os.environ.get("MSG", "")
+          s["until"] = os.environ.get("UNTIL", "")
+          tpe = datetime.datetime.utcnow() + datetime.timedelta(hours=8)
+          s["updated"] = tpe.strftime("%Y-%m-%d %H:%M") + "（Asia/Taipei，UTC+8）"
+          json.dump(s, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+      - name: 提交
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add web/status.json
+          git commit -m "網站狀態：$MODE" || echo "狀態沒有變更"
+          git push
+      - name: 重新部署
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref "${{ github.ref_name }}"

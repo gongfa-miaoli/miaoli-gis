@@ -1,0 +1,940 @@
+{
+ "generated": "2026-12-03 19:30（Asia/Taipei, UTC+8）",
+ "shade_threshold": 30,
+ "shade_sens": {
+  "25": {
+   "n_shade": 8,
+   "n_best": 3
+  },
+  "30": {
+   "n_shade": 6,
+   "n_best": 2
+  },
+  "35": {
+   "n_shade": 4,
+   "n_best": 2
+  }
+ },
+ "totals": {
+  "pop": 86048,
+  "kid": 9988,
+  "old": 18085
+ },
+ "groups": {
+  "pop": "全體居民",
+  "kid": "0–14 歲",
+  "old": "65 歲以上"
+ },
+ "bands": [
+  5,
+  10,
+  15
+ ],
+ "cover": {
+  "全部公園": {
+   "5": {
+    "pop": {
+     "n": 18447,
+     "pct": 21.4
+    },
+    "kid": {
+     "n": 1889,
+     "pct": 18.9
+    },
+    "old": {
+     "n": 4484,
+     "pct": 24.8
+    }
+   },
+   "10": {
+    "pop": {
+     "n": 43257,
+     "pct": 50.3
+    },
+    "kid": {
+     "n": 4739,
+     "pct": 47.5
+    },
+    "old": {
+     "n": 9966,
+     "pct": 55.1
+    }
+   },
+   "15": {
+    "pop": {
+     "n": 62239,
+     "pct": 72.3
+    },
+    "kid": {
+     "n": 7106,
+     "pct": 71.1
+    },
+    "old": {
+     "n": 13825,
+     "pct": 76.4
+    }
+   }
+  },
+  "遊具＋樹蔭": {
+   "5": {
+    "pop": {
+     "n": 1671,
+     "pct": 1.9
+    },
+    "kid": {
+     "n": 169,
+     "pct": 1.7
+    },
+    "old": {
+     "n": 327,
+     "pct": 1.8
+    }
+   },
+   "10": {
+    "pop": {
+     "n": 7796,
+     "pct": 9.1
+    },
+    "kid": {
+     "n": 765,
+     "pct": 7.7
+    },
+    "old": {
+     "n": 1756,
+     "pct": 9.7
+    }
+   },
+   "15": {
+    "pop": {
+     "n": 21925,
+     "pct": 25.5
+    },
+    "kid": {
+     "n": 2365,
+     "pct": 23.7
+    },
+    "old": {
+     "n": 4917,
+     "pct": 27.2
+    }
+   }
+  },
+  "有遊具": {
+   "5": {
+    "pop": {
+     "n": 5157,
+     "pct": 6.0
+    },
+    "kid": {
+     "n": 484,
+     "pct": 4.8
+    },
+    "old": {
+     "n": 1259,
+     "pct": 7.0
+    }
+   },
+   "10": {
+    "pop": {
+     "n": 17420,
+     "pct": 20.2
+    },
+    "kid": {
+     "n": 1679,
+     "pct": 16.8
+    },
+    "old": {
+     "n": 4237,
+     "pct": 23.4
+    }
+   },
+   "15": {
+    "pop": {
+     "n": 42984,
+     "pct": 50.0
+    },
+    "kid": {
+     "n": 4696,
+     "pct": 47.0
+    },
+    "old": {
+     "n": 9943,
+     "pct": 55.0
+    }
+   }
+  },
+  "有樹蔭": {
+   "5": {
+    "pop": {
+     "n": 10380,
+     "pct": 12.1
+    },
+    "kid": {
+     "n": 1046,
+     "pct": 10.5
+    },
+    "old": {
+     "n": 2464,
+     "pct": 13.6
+    }
+   },
+   "10": {
+    "pop": {
+     "n": 34157,
+     "pct": 39.7
+    },
+    "kid": {
+     "n": 3707,
+     "pct": 37.1
+    },
+    "old": {
+     "n": 7986,
+     "pct": 44.2
+    }
+   },
+   "15": {
+    "pop": {
+     "n": 57071,
+     "pct": 66.3
+    },
+    "kid": {
+     "n": 6495,
+     "pct": 65.0
+    },
+    "old": {
+     "n": 12728,
+     "pct": 70.4
+    }
+   }
+  }
+ },
+ "n_play_points": 14,
+ "types": {
+  "只有樹蔭": 4,
+  "一般公園與廣場": 3,
+  "遊具＋樹蔭": 2,
+  "只有遊具": 2
+ },
+ "parks": [
+  {
+   "pid": "PK02",
+   "name": "三角公園",
+   "category": "廣場",
+   "ptype": "一般公園與廣場",
+   "play": "無",
+   "n_play": 0,
+   "shade": "無",
+   "tree_pct": 26,
+   "green_pct": 29,
+   "area_m2": 487.0,
+   "official": "是",
+   "sv_pop": 11003,
+   "sv_kid": 989,
+   "sv_old": 2740,
+   "m2_per_res": 0.04,
+   "w10_pop": 8763,
+   "w10_kid": 749,
+   "w10_old": 2289,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK07",
+   "name": "苗栗市民廣場",
+   "category": "廣場",
+   "ptype": "一般公園與廣場",
+   "play": "無",
+   "n_play": 0,
+   "shade": "無",
+   "tree_pct": 23,
+   "green_pct": 32,
+   "area_m2": 2605.0,
+   "official": "是",
+   "sv_pop": 10101,
+   "sv_kid": 1784,
+   "sv_old": 1735,
+   "m2_per_res": 0.26,
+   "w10_pop": 11556,
+   "w10_kid": 1685,
+   "w10_old": 2398,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK05",
+   "name": "清華公園",
+   "category": "小型公園",
+   "ptype": "只有遊具",
+   "play": "有",
+   "n_play": 1,
+   "shade": "無",
+   "tree_pct": 27,
+   "green_pct": 40,
+   "area_m2": 1439.0,
+   "official": "是",
+   "sv_pop": 7434,
+   "sv_kid": 715,
+   "sv_old": 1809,
+   "m2_per_res": 0.19,
+   "w10_pop": 9521,
+   "w10_kid": 904,
+   "w10_old": 2460,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK04",
+   "name": "同心公園",
+   "category": "綠地型公園",
+   "ptype": "只有樹蔭",
+   "play": "無",
+   "n_play": 0,
+   "shade": "有",
+   "tree_pct": 40,
+   "green_pct": 59,
+   "area_m2": 6913.0,
+   "official": "是",
+   "sv_pop": 6411,
+   "sv_kid": 740,
+   "sv_old": 1535,
+   "m2_per_res": 1.08,
+   "w10_pop": 14928,
+   "w10_kid": 1887,
+   "w10_old": 3497,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK09",
+   "name": "（未命名）口袋公園",
+   "category": "口袋公園",
+   "ptype": "只有樹蔭",
+   "play": "無",
+   "n_play": 0,
+   "shade": "有",
+   "tree_pct": 30,
+   "green_pct": 48,
+   "area_m2": 1616.0,
+   "official": "",
+   "sv_pop": 6082,
+   "sv_kid": 559,
+   "sv_old": 1578,
+   "m2_per_res": 0.27,
+   "w10_pop": 8998,
+   "w10_kid": 879,
+   "w10_old": 2331,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK01",
+   "name": "貓貍山公園",
+   "category": "綠地型公園",
+   "ptype": "遊具＋樹蔭",
+   "play": "有",
+   "n_play": 2,
+   "shade": "有",
+   "tree_pct": 45,
+   "green_pct": 51,
+   "area_m2": 150328.0,
+   "official": "是",
+   "sv_pop": 5632,
+   "sv_kid": 654,
+   "sv_old": 1099,
+   "m2_per_res": 26.69,
+   "w10_pop": 6628,
+   "w10_kid": 671,
+   "w10_old": 1522,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK00",
+   "name": "玉清公園",
+   "category": "鄰里公園",
+   "ptype": "一般公園與廣場",
+   "play": "無",
+   "n_play": 0,
+   "shade": "無",
+   "tree_pct": 24,
+   "green_pct": 34,
+   "area_m2": 9281.0,
+   "official": "",
+   "sv_pop": 5418,
+   "sv_kid": 592,
+   "sv_old": 1282,
+   "m2_per_res": 1.71,
+   "w10_pop": 9445,
+   "w10_kid": 1021,
+   "w10_old": 2352,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK03",
+   "name": "環保公園",
+   "category": "小型公園",
+   "ptype": "只有樹蔭",
+   "play": "無",
+   "n_play": 0,
+   "shade": "有",
+   "tree_pct": 31,
+   "green_pct": 36,
+   "area_m2": 2552.0,
+   "official": "",
+   "sv_pop": 4338,
+   "sv_kid": 386,
+   "sv_old": 887,
+   "m2_per_res": 0.59,
+   "w10_pop": 3601,
+   "w10_kid": 323,
+   "w10_old": 725,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK06",
+   "name": "鐵道公園",
+   "category": "綠地型公園",
+   "ptype": "只有樹蔭",
+   "play": "無",
+   "n_play": 0,
+   "shade": "有",
+   "tree_pct": 35,
+   "green_pct": 67,
+   "area_m2": 1750.0,
+   "official": "是",
+   "sv_pop": 3486,
+   "sv_kid": 478,
+   "sv_old": 689,
+   "m2_per_res": 0.5,
+   "w10_pop": 5754,
+   "w10_kid": 556,
+   "w10_old": 1473,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK08",
+   "name": "貓裏喵親子公園",
+   "category": "綠地型公園",
+   "ptype": "遊具＋樹蔭",
+   "play": "有",
+   "n_play": 5,
+   "shade": "有",
+   "tree_pct": 42,
+   "green_pct": 61,
+   "area_m2": 25318.0,
+   "official": "",
+   "sv_pop": 1717,
+   "sv_kid": 153,
+   "sv_old": 363,
+   "m2_per_res": 14.75,
+   "w10_pop": 1168,
+   "w10_kid": 94,
+   "w10_old": 234,
+   "status": "",
+   "note": ""
+  },
+  {
+   "pid": "PK10",
+   "name": "（未命名）兒童遊戲場（公園內設施）",
+   "category": "兒童遊戲場（公園內設施）",
+   "ptype": "只有遊具",
+   "play": "有",
+   "n_play": 3,
+   "shade": "無",
+   "tree_pct": 24,
+   "green_pct": 55,
+   "area_m2": 98.0,
+   "official": "",
+   "sv_pop": 617,
+   "sv_kid": 57,
+   "sv_old": 109,
+   "m2_per_res": 0.16,
+   "w10_pop": 927,
+   "w10_kid": 81,
+   "w10_old": 180,
+   "status": "",
+   "note": ""
+  }
+ ],
+ "villages": [
+  {
+   "VILLNAME": "中苗里",
+   "vid": "10005010001",
+   "pop": 1307,
+   "age_0_14": 167,
+   "age_65p": 294,
+   "cov5": 39.0,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 7.6,
+   "best10_kid": 7.9,
+   "t_median": 6.5,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "建功里",
+   "vid": "10005010002",
+   "pop": 4741,
+   "age_0_14": 588,
+   "age_65p": 1071,
+   "cov5": 69.7,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 3.6,
+   "best10_kid": 3.7,
+   "t_median": 3.8,
+   "parks": 2,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "青苗里",
+   "vid": "10005010003",
+   "pop": 1120,
+   "age_0_14": 139,
+   "age_65p": 299,
+   "cov5": 0.0,
+   "cov10": 97.8,
+   "cov10_kid": 97.6,
+   "cov10_old": 96.9,
+   "best10": 59.4,
+   "best10_kid": 51.1,
+   "t_median": 8.1,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "玉清里",
+   "vid": "10005010004",
+   "pop": 2452,
+   "age_0_14": 242,
+   "age_65p": 664,
+   "cov5": 77.2,
+   "cov10": 87.3,
+   "cov10_kid": 87.2,
+   "cov10_old": 86.2,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 2.8,
+   "parks": 1,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "玉華里",
+   "vid": "10005010005",
+   "pop": 3853,
+   "age_0_14": 352,
+   "age_65p": 952,
+   "cov5": 34.1,
+   "cov10": 90.5,
+   "cov10_kid": 91.9,
+   "cov10_old": 91.2,
+   "best10": 23.6,
+   "best10_kid": 18.2,
+   "t_median": 5.8,
+   "parks": 2,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "維新里",
+   "vid": "10005010006",
+   "pop": 3918,
+   "age_0_14": 377,
+   "age_65p": 1082,
+   "cov5": 0.3,
+   "cov10": 26.4,
+   "cov10_kid": 23.5,
+   "cov10_old": 27.9,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 12.9,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "維祥里",
+   "vid": "10005010007",
+   "pop": 3798,
+   "age_0_14": 374,
+   "age_65p": 882,
+   "cov5": 0.0,
+   "cov10": 43.5,
+   "cov10_kid": 46.8,
+   "cov10_old": 45.0,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 10.5,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "綠苗里",
+   "vid": "10005010008",
+   "pop": 825,
+   "age_0_14": 66,
+   "age_65p": 255,
+   "cov5": 96.0,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 81.9,
+   "best10_kid": 74.6,
+   "t_median": 3.7,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "高苗里",
+   "vid": "10005010009",
+   "pop": 3521,
+   "age_0_14": 333,
+   "age_65p": 722,
+   "cov5": 30.8,
+   "cov10": 55.1,
+   "cov10_kid": 48.0,
+   "cov10_old": 56.8,
+   "best10": 44.9,
+   "best10_kid": 38.5,
+   "t_median": 9.2,
+   "parks": 1,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "玉苗里",
+   "vid": "10005010010",
+   "pop": 870,
+   "age_0_14": 74,
+   "age_65p": 244,
+   "cov5": 11.3,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 100.0,
+   "best10_kid": 100.0,
+   "t_median": 6.3,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "大同里",
+   "vid": "10005010011",
+   "pop": 516,
+   "age_0_14": 32,
+   "age_65p": 156,
+   "cov5": 61.5,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 100.0,
+   "best10_kid": 100.0,
+   "t_median": 4.5,
+   "parks": 1,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "新苗里",
+   "vid": "10005010012",
+   "pop": 832,
+   "age_0_14": 52,
+   "age_65p": 275,
+   "cov5": 83.9,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 15.9,
+   "best10_kid": 16.3,
+   "t_median": 3.0,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "勝利里",
+   "vid": "10005010013",
+   "pop": 4152,
+   "age_0_14": 366,
+   "age_65p": 1007,
+   "cov5": 18.0,
+   "cov10": 64.0,
+   "cov10_kid": 64.0,
+   "cov10_old": 64.9,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 8.3,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "上苗里",
+   "vid": "10005010015",
+   "pop": 1592,
+   "age_0_14": 119,
+   "age_65p": 470,
+   "cov5": 81.0,
+   "cov10": 100.0,
+   "cov10_kid": 100.0,
+   "cov10_old": 100.0,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 4.1,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "北苗里",
+   "vid": "10005010016",
+   "pop": 6067,
+   "age_0_14": 838,
+   "age_65p": 1320,
+   "cov5": 25.4,
+   "cov10": 81.3,
+   "cov10_kid": 76.1,
+   "cov10_old": 86.6,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 7.1,
+   "parks": 1,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "清華里",
+   "vid": "10005010017",
+   "pop": 3282,
+   "age_0_14": 273,
+   "age_65p": 905,
+   "cov5": 61.6,
+   "cov10": 96.1,
+   "cov10_kid": 96.7,
+   "cov10_old": 96.2,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 4.2,
+   "parks": 2,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "嘉盛里",
+   "vid": "10005010018",
+   "pop": 3752,
+   "age_0_14": 334,
+   "age_65p": 892,
+   "cov5": 0.2,
+   "cov10": 19.5,
+   "cov10_kid": 20.1,
+   "cov10_old": 18.8,
+   "best10": 5.4,
+   "best10_kid": 4.9,
+   "t_median": 13.1,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "福星里",
+   "vid": "10005010019",
+   "pop": 4715,
+   "age_0_14": 460,
+   "age_65p": 1028,
+   "cov5": 6.1,
+   "cov10": 37.5,
+   "cov10_kid": 37.1,
+   "cov10_old": 42.6,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 11.2,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "新川里",
+   "vid": "10005010020",
+   "pop": 1256,
+   "age_0_14": 121,
+   "age_65p": 323,
+   "cov5": 0.0,
+   "cov10": 0.0,
+   "cov10_kid": 0.0,
+   "cov10_old": 0.0,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": null,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "文山里",
+   "vid": "10005010021",
+   "pop": 6108,
+   "age_0_14": 1303,
+   "age_65p": 870,
+   "cov5": 0.0,
+   "cov10": 3.5,
+   "cov10_kid": 4.6,
+   "cov10_old": 1.9,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 16.0,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "福麗里",
+   "vid": "10005010022",
+   "pop": 6883,
+   "age_0_14": 1044,
+   "age_65p": 1303,
+   "cov5": 5.0,
+   "cov10": 37.7,
+   "cov10_kid": 41.1,
+   "cov10_old": 39.7,
+   "best10": 12.8,
+   "best10_kid": 11.5,
+   "t_median": 11.0,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "新英里",
+   "vid": "10005010024",
+   "pop": 1916,
+   "age_0_14": 227,
+   "age_65p": 379,
+   "cov5": 23.7,
+   "cov10": 48.3,
+   "cov10_kid": 50.2,
+   "cov10_old": 49.1,
+   "best10": 48.3,
+   "best10_kid": 50.2,
+   "t_median": 10.3,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "福安里",
+   "vid": "10005010025",
+   "pop": 4096,
+   "age_0_14": 387,
+   "age_65p": 754,
+   "cov5": 0.0,
+   "cov10": 0.0,
+   "cov10_kid": 0.0,
+   "cov10_old": 0.0,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 22.6,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "嘉新里",
+   "vid": "10005010026",
+   "pop": 3013,
+   "age_0_14": 259,
+   "age_65p": 878,
+   "cov5": 0.0,
+   "cov10": 6.8,
+   "cov10_kid": 5.0,
+   "cov10_old": 6.3,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 13.7,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "南勢里",
+   "vid": "10005010027",
+   "pop": 2041,
+   "age_0_14": 154,
+   "age_65p": 441,
+   "cov5": 0.0,
+   "cov10": 0.0,
+   "cov10_kid": 0.0,
+   "cov10_old": 0.0,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": null,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "文聖里",
+   "vid": "10005010028",
+   "pop": 4400,
+   "age_0_14": 558,
+   "age_65p": 705,
+   "cov5": 0.0,
+   "cov10": 0.1,
+   "cov10_kid": 0.1,
+   "cov10_old": 0.1,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 20.5,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "水源里",
+   "vid": "10005010023",
+   "pop": 2712,
+   "age_0_14": 219,
+   "age_65p": 603,
+   "cov5": 42.9,
+   "cov10": 85.1,
+   "cov10_kid": 85.8,
+   "cov10_old": 85.9,
+   "best10": 0.0,
+   "best10_kid": 0.0,
+   "t_median": 5.7,
+   "parks": 1,
+   "status": "",
+   "note": ""
+  },
+  {
+   "VILLNAME": "恭敬里",
+   "vid": "10005010014",
+   "pop": 1464,
+   "age_0_14": 118,
+   "age_65p": 330,
+   "cov5": 17.2,
+   "cov10": 77.7,
+   "cov10_kid": 74.3,
+   "cov10_old": 78.7,
+   "best10": 0.1,
+   "best10_kid": 0.1,
+   "t_median": 6.7,
+   "parks": 0,
+   "status": "",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "format": "miaoli-studio-project",
+ "version": 1,
+ "name": "人行道",
+ "desc": "121 段有填報的人行道，依淨寬分五級，可改看路寬",
+ "savedAt": "2026-12-10T15:35+08:00",
+ "dataVersion": "2026-12-10",
+ "view": {
+  "center": [
+   120.8195,
+   24.5655
+  ],
+  "zoom": 14.6,
+  "basemap": "street"
+ },
+ "ui": {
+  "active": 0
+ },
+ "layers": [
+  {
+   "kind": "site",
+   "src": "sidewalks",
+   "visible": true,
+   "open": true
+  }
+ ]
+}

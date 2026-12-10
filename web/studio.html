@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苗圖紙｜苗栗市地圖工作台</title>
+<!-- 第十版介面：左右兩個面板、上方工具箱、右側工作區（專案說明、條件、結果）。第九版：效果七大類 × 基本／進階、效果串接、Turf.js、量測。更新 2026-12-10 00:30（Asia/Taipei，UTC+8）
+     AI 協作：先讀 repo 根目錄 AGENTS.md。頁面上的區塊以 data-ai 屬性標記；執行中的狀態請呼叫 window.STUDIO.state()、window.STUDIO.manifest()，不必截圖判讀。 -->
+<meta name="description" content="苗圖紙是苗栗市的開源地圖工作台：用公開資料看生活周遭的空間，公園、垃圾清運、早餐店、人行道與水圳。">
+<meta name="theme-color" content="#F5F3EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='27' fill='%23fff' stroke='%23B93A2E' stroke-width='5'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23B93A2E' font-family='sans-serif' font-weight='700'%3E%E8%8B%97%3C/text%3E%3C/svg%3E">
+<script src="site-status.js?v=1"></script>
+<script>/* 窄頻：省流量模式或 2G／3G 連線不載入網路字型，改用裝置內建的正黑體或蘋方（第十版之十二） */
+(function(){ var c = navigator.connection || {}; if(c.saveData || /(^|-)2g|3g/.test(c.effectiveType || "")) return;
+  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap"; document.head.appendChild(l); })();</script>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="vendor/maplibre-gl-compare.css">
+<link rel="stylesheet" href="studio.css?v=10.15.0">
+</head>
+<body data-ai-api="window.STUDIO" data-ai-guide="AGENTS.md">
+<div class="stage" id="stage">
+  <main class="mapwrap" id="mapwrap">
+      <div id="map" role="region" aria-label="苗栗市地圖" data-ai="map"></div>
+      <div id="map2" aria-label="比對用地圖（右側）" hidden></div>
+      <div class="cmp-tags" id="cmpTags" hidden><span id="cmpA"></span><span id="cmpB"></span></div>
+      <div class="fxbar" role="toolbar" aria-label="工具箱、量測、圖例、輸出" data-ai="fx-toolbar"><div id="fxTools"></div></div>
+      <span class="fxhint" id="fxHint" hidden></span>
+      <div class="frame" aria-hidden="true"></div>
+      <div class="north" aria-hidden="true"><svg width="16" height="22" viewBox="0 0 16 22"><path d="M8 0L15 20L8 15L1 20z" fill="#1F262C"/><path d="M8 0L8 15L1 20z" fill="#FFFFFF" stroke="#1F262C"/></svg>北</div>
+      <div class="zoom"><button type="button" id="zin" aria-label="放大">＋</button><button type="button" id="zout" aria-label="縮小">－</button><button type="button" id="zhome" aria-label="回到苗栗市全區"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+      <div class="legend" id="legend" role="group" aria-label="圖例" data-ai="legend"></div><button class="legend-pill" id="legendPill" type="button" hidden data-ai="legend-pill">圖例</button>
+      <div class="scalebar" id="scalebar"><div class="bar"><i></i><i></i></div><div class="ticks num"><span>0</span><span id="sbMid"></span><span id="sbMax"></span></div><span class="coord num" id="coord"></span></div>
+      <div class="drawbar editbar" id="drawbar" hidden><span id="drawMsg"></span><span id="editTools"></span><button type="button" id="drawDone">完成</button></div>
+      <div class="dragtip" id="dragTip" hidden aria-live="polite"></div>
+      <div class="fxpop" id="fxPop" hidden role="dialog" aria-label="分析條件" data-ai="effect-params"></div>
+    </main>
+
+  <header class="brandbox" id="brandBox" data-ai="brand" aria-label="苗圖紙">
+    <div class="bb-row"><span class="bb-name">苗圖紙</span><span class="bb-sub">苗栗市地圖工作台</span><span class="grow"></span><button class="bb-wish" type="button" id="wishBtn" data-ai="wish" title="許願池：想看的資料、想要的功能、發現的錯誤">許願池</button><button class="bb-cc" type="button" id="aboutBtn" aria-haspopup="dialog" title="版權聲明與資料來源">©</button></div>
+      <div class="proj-head"><div class="proj"><button class="proj-btn" type="button" id="projBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="projMenu"><span class="proj-k">我的專案</span><span class="proj-n"><b id="projName">未命名專案</b><i id="projDirty" hidden title="有未儲存的改動"></i><svg width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></button>
+      <div class="menu proj-menu" id="projMenu" role="menu" hidden>
+        <button type="button" role="menuitem" data-proj="new">新專案</button>
+        <button type="button" role="menuitem" data-proj="open">開啟專案檔…</button>
+        <button type="button" role="menuitem" data-proj="save">儲存專案檔（JSON）</button>
+        <button type="button" role="menuitem" data-proj="share">複製分享連結</button>
+        <hr><button type="button" role="menuitem" data-proj="rename">重新命名專案</button>
+      </div></div></div>
+  </header>
+
+  <aside class="col col-cat" id="colCat" aria-label="資料與圖層">
+    <div class="col-head tabs-head"><div class="tabs" role="tablist" aria-label="資料與圖層"><button type="button" role="tab" id="tabCat" data-tab="cat" aria-selected="true" aria-controls="catPane">資料</button><button type="button" role="tab" id="tabLay" data-tab="lay" aria-selected="false" aria-controls="layPane">圖層</button></div><button class="icon-btn" type="button" data-col="colCat" aria-expanded="true" aria-label="收起左側面板"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M11 7l-5 5 5 5M18 7l-5 5 5 5"/></svg></button></div>
+    <button class="col-strip" type="button" data-col="colCat" aria-label="展開資料與圖層"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13 7l5 5-5 5M6 7l5 5-5 5"/></svg><span>資料與圖層</span></button>
+    <div class="col-body lay-pane" id="layPane" role="tabpanel" aria-labelledby="tabLay" hidden>
+      <div class="lay-sub"><span class="lay-title" id="layCount" title="清單上方的圖層蓋住下方的圖層">地圖上的圖層</span><span class="grow"></span><div class="newlay"><button class="pill" type="button" id="newLayBtn" aria-haspopup="menu" aria-expanded="false">＋ 加入圖資</button>
+      <div class="menu" id="newLayMenu" role="menu" hidden>
+        <button type="button" role="menuitem" data-new="point">空白點圖層（畫點位）</button>
+        <button type="button" role="menuitem" data-new="line">空白線圖層（畫路線）</button>
+        <button type="button" role="menuitem" data-new="fill">空白面圖層（畫範圍）</button>
+        <hr><button type="button" role="menuitem" data-new="file">匯入檔案（CSV、GeoJSON、KML）</button>
+        <button type="button" role="menuitem" data-new="cat">從資料加入…</button>
+      </div></div></div>
+      <div class="scroll" id="cards" data-ai="layers"></div>
+      <div class="lay-foot"><button class="btn secondary" type="button" id="addStepBtn" data-ai="add-step">＋ 加一步分析</button></div>
+    </div>
+    <div class="col-body" id="catPane" role="tabpanel" aria-labelledby="tabCat">
+      <div class="col-pad"><label class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="catSearch" placeholder="搜尋主題或圖資" aria-label="搜尋資料"></label></div>
+      <div class="scroll col-pad" id="catList" data-ai="catalog"></div>
+      <input type="file" id="fileIn" accept=".csv,.txt,.geojson,.json,.kml" hidden>
+      <input type="file" id="projFile" accept=".json,application/json" hidden>
+    </div>
+  <div class="rsz" data-rsz="cat" role="separator" aria-orientation="vertical" aria-label="調整左側面板寬度" aria-valuemin="0" aria-valuemax="1000" tabindex="0" title="拖曳調整大小，雙擊恢復預設"></div>
+  </aside>
+
+  
+
+  <aside class="insp" id="sideBox" aria-label="細部資訊" hidden>
+    <div class="rsz" data-rsz="insp" role="separator" aria-orientation="vertical" aria-label="調整細部資訊寬度" aria-valuemin="0" aria-valuemax="1000" tabindex="0" title="拖曳調整大小，雙擊恢復預設"></div>
+    <div id="side" data-ai="inspector"></div>
+  </aside>
+
+  <section class="rows" id="rowsBox" aria-label="資料列">
+      <div class="rsz" data-rsz="rows" role="separator" aria-orientation="horizontal" aria-label="調整資料列高度" aria-valuemin="0" aria-valuemax="1000" tabindex="0" title="拖曳調整大小，雙擊恢復預設"></div>
+      <div class="rows-head"><button class="st" type="button" id="rowsToggle" aria-expanded="true"><svg width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span id="tableTitle">資料列</span></button><span class="hint" id="tableNote">跟著左側選取的圖層切換</span><span class="grow"></span><label class="search sm"><input type="search" id="tableSearch" placeholder="搜尋" aria-label="搜尋資料列"></label></div>
+      <div class="table-scroll" id="tableScroll" data-ai="table"></div>
+    </section>
+</div>
+
+<dialog class="about" id="aboutDlg" aria-labelledby="aboutTitle">
+  <div class="about-head"><h2 id="aboutTitle">苗圖紙｜版權聲明與資料來源</h2><button class="icon-btn" type="button" data-close aria-label="關閉">✕</button></div>
+  <div class="about-body">
+    <p>苗圖紙是苗栗市的開源地圖工作台，讓大家用公開資料認識生活周遭的空間，歡迎 fork 改作。研究繪製與推估的圖層供學習與討論，引用時請一併註明資料等級與來源。</p>
+    <h3>程式碼</h3>
+    <p>MIT 授權。© 2026 苗圖紙貢獻者。授權全文見 repo 根目錄的 <code>LICENSE</code>。</p>
+    <h3>圖資來源</h3>
+    <ul>
+      <li>© OpenStreetMap contributors，ODbL 1.0：道路與步行路網、水路、水域、建物與部分地點。由 OSM 衍生的圖資維持 ODbL。</li>
+      <li>內政部國土測繪中心：村里界、臺灣通用電子地圖水系、正射影像（樹冠推估）。</li>
+      <li>內政部戶政司、統計處：村里人口、最小統計區三段年齡人口；苗栗縣門牌座標。</li>
+      <li>垃圾車清運點與表定時刻：樂圾通（gup.com.tw）；比對環境部垃圾車動態、苗栗市公所清運表與公告。堆頭證據：公所熱點、1999 與縣府陳情通報、新聞報導。</li>
+      <li>內政部國土管理署市區道路人行安全地理資訊系統：人行道寬度與淨寬、公共設施地標。交通部 TDX：YouBike 站點。</li>
+      <li>財政部稅籍、經濟部商工登記、公車站牌、內政部寺廟登記、農業部農田水利署渠道資料。</li>
+      <li>店家名錄：公開地圖查詢後人工整理，並比對 OSM 與稅籍。</li>
+      <li>以上政府資料依「政府資料開放授權條款第 1 版」使用。</li>
+      <li>歷史地圖與 1979 土地灌溉利用圖：中央研究院人社中心地理資訊科學研究專題中心，依原提供者條款疊圖瀏覽。</li>
+    </ul>
+    <p class="hint">每個圖層的來源、方法與資料等級，可在圖層的「⋯ → 圖資說明」查看；完整清單見 repo 的 <code>catalog/sources.md</code>。</p>
+    <h3>使用的開源套件</h3>
+    <p class="hint">MapLibre GL JS、PMTiles（BSD-3-Clause）；Turf.js、terra-draw、Papa Parse、proj4js、html-to-image、Tabler Icons（MIT）；d3-array、d3-contour、maplibre-gl-compare（ISC）。</p>
+  </div>
+</dialog>
+
+<dialog class="about wish" id="wishDlg" aria-labelledby="wishTitle">
+  <div class="about-head"><h2 id="wishTitle">許願池</h2><a class="btn text" id="wishOpen" href="#" target="_blank" rel="noopener">在新分頁開啟</a><button class="icon-btn" type="button" data-close aria-label="關閉">✕</button></div>
+  <iframe id="wishFrame" class="wish-frame" title="許願池表單" loading="lazy" hidden></iframe>
+  <div class="about-body" id="wishNone" hidden><p>想看哪一份資料、希望多一個功能，或發現地圖有錯，都歡迎許願。表單準備中。</p></div>
+</dialog>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="選擇樣式"></div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/pmtiles.js"></script>
+<script src="vendor/maplibre-gl-compare.js"></script>
+<script src="vendor/terra-draw.umd.js"></script>
+<script src="vendor/terra-draw-maplibre-gl-adapter.umd.js"></script>
+<script src="vendor/papaparse.min.js"></script>
+<script src="vendor/proj4.js"></script>
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-contour.min.js"></script>
+<script src="vendor/html-to-image.min.js"></script>
+<script src="studio-icons.js?v=1"></script>
+<script src="vendor/turf.min.js"></script>
+<script src="studio-iso.js?v=2.8"></script>
+<script src="studio-fx.js?v=10.10.0"></script>
+<script src="studio.js?v=10.15.0"></script>
+</body>
+</html>

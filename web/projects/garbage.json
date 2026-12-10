@@ -1,0 +1,64 @@
+{
+ "format": "miaoli-studio-project",
+ "version": 1,
+ "name": "垃圾清運與堆頭",
+ "station": "garbage",
+ "savedAt": "2026-12-10T10:30+08:00",
+ "dataVersion": "2026-12-10",
+ "desc": "清運點、行經路線、早晨定點與步行可達範圍、堆頭證據分級",
+ "view": {
+  "center": [
+   120.8185,
+   24.5555
+  ],
+  "zoom": 12.7,
+  "basemap": "street"
+ },
+ "ui": {
+  "active": 0
+ },
+ "layers": [
+  {
+   "kind": "site",
+   "src": "garbage_hotspots",
+   "visible": true,
+   "open": false
+  },
+  {
+   "kind": "site",
+   "src": "garbage_fixed",
+   "visible": true,
+   "open": false
+  },
+  {
+   "kind": "analysis",
+   "parentIndex": 1,
+   "visible": true,
+   "analysis": {
+    "pending": true,
+    "tool": "iso",
+    "params": {
+     "scope": "all",
+     "mode": "walk",
+     "times": [
+      5,
+      10
+     ],
+     "as": "bands"
+    }
+   }
+  },
+  {
+   "kind": "site",
+   "src": "garbage_stops",
+   "visible": false,
+   "open": false
+  },
+  {
+   "kind": "site",
+   "src": "garbage_routes",
+   "visible": true,
+   "open": false
+  }
+ ]
+}

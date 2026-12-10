@@ -1,0 +1,11 @@
+{
+ "mode": "open",
+ "message": "",
+ "until": "",
+ "wish": "https://docs.google.com/forms/d/e/1FAIpQLSfAc6sZJdOTkKeEt68qUS0ruamWllsfj5LJ6TXrF-wfTB0KEg/viewform",
+ "wishPrefill": {
+  "context": "entry.137344685"
+ },
+ "note": "mode：open 開站、notice 頂端公告、maintenance 維修畫面。wish：許願池 Google 表單網址；wishPrefill.context：「說說看」欄的代號，網站會預先帶入主題、地圖位置與版本。可在 GitHub 網頁直接編輯本檔，或執行「切換網站狀態」工作流程。",
+ "updated": "2026-12-10 21:15（Asia/Taipei，UTC+8）"
+}

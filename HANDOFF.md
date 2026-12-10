@@ -1,0 +1,51 @@
+# HANDOFF｜苗圖紙（苗栗市地圖工作台）
+
+- 更新時間：2026-12-10 21:22（Asia/Taipei，UTC+08:00）
+- 目前版本：studio v10.15.0（2026-12-10 21:22；主題群組整組隱藏／顯示；見 `notes/DEV-NOTE-studio-v10.15.md`、上線步驟 `notes/上線單-第一波-2026-12-10.md`）
+- 下一步（依序）：⓪ 使用者依上線單建 repo、推送、開 Pages，上線驗收 → 樂圾車車賽① 公園「合理使用面積」數據與逐園可用比例、手搖飲的檢視工具（待使用者決定）② 幼兒園、公園、餐飲另找乾淨來源 ② 互動體驗 MVP（ADR-36）③ V11。
+- 規格：`SPEC.md`（ADR-01～53；36 待開發；35 已由 39 取代）。改決策請新增 ADR 取代。
+- AI 協作入口：`AGENTS.md`（檔案地圖、段落索引、`window.STUDIO` 狀態介面、測試方式）。
+- 規劃歷程：`notes/規劃單-改版規劃歷程-2026-12-05至12-09.md`（原 Claude 文件轉存，不再更新）
+- 進度：`progress/milestones.json`、`progress/log.json`。**每次發版都要更新**。
+- 資料來源與授權：`catalog/sources.md`；資料稽核報告：`docs/audit/`
+
+## 網址
+
+- studio：http://127.0.0.1:8080/studio.html
+- 第一代（凍結，studio 不再連結）：http://127.0.0.1:8080/
+- 啟動：雙擊 `serve/啟動本地伺服器.command`，或 `make serve`
+
+## 目錄
+
+| 位置 | 用途 |
+|---|---|
+| `SPEC.md`、`HANDOFF.md`、`version.json` | 規格、交接、版本 |
+| `notes/` | DEV-NOTE（每版一份）、規劃單、討論單、分析單、驗收單 |
+| `progress/` | 里程碑與工作紀錄（JSON） |
+| `catalog/sources.md` | 資料來源與授權 |
+| `design/` | 設計系統副本（線上版見 design/README.md） |
+| `docs/audit/` | 各圖層的資料稽核報告 |
+| `scripts/` | 建置腳本，依編號；順序見 `Makefile` |
+| `data/raw → clean → analysis → publish` | 資料分層；`publish/tiles` 為 PMTiles |
+| `web/projects/` | 站上專案（專案檔＋index.json），效果開啟時計算 |
+| `web/` | 網站：`index.html`（第一代）、`studio.*`（studio）、`data/`（屬性與路網）、`vendor/`（第三方套件與授權） |
+| `serve/` | Caddy 設定與啟動檔 |
+| `exports/` | 使用者要保留的輸出成果（截圖等），依日期分資料夾 |
+| `_backup/` | 改檔前備份，依版本 |
+| `_work/` | 暫存與半成品 |
+| `_to_delete/` | 待刪檔案；確認後由使用者刪除 |
+
+## 工作規則（摘自 SPEC §5）
+
+- 每版：DEV-NOTE 內文寫日期、時間、時區；更新本檔、`version.json`、`progress/`；同步 `?v=`；改檔前備份到 `_backup/`。
+- 規劃與討論一律寫成 `notes/` 的 Markdown。
+- 不刪檔，移到 `_to_delete/`。不提交、不推送 git，除非使用者要求。
+- 只處理苗栗市市界內的資料。
+
+## 已知問題
+
+- 開啟符號編輯器後，地圖曾自行放大並選取「貓貍山公園」，之後無法重現（2026-12-09 21:30）。M0 追查。
+- 列印排版沒有比例尺；路網流量尚無法完全重現通勤要道（驗收單）。
+- 產生效果資料：`python3 scripts/34_pop_points.py`、`python3 scripts/35_entries.py`、`python3 scripts/36_geo_export.py`（需 geopandas；不要加 -I）。
+- 上下游追溯、河道分級依線段數化方向判斷流向，圳路分合處可能中斷（DEV-NOTE v9.0）。
+- 水圳與水路圖層含先前工作遺留的推估與雜訊，站上專案尚未純化（ADR-37）。

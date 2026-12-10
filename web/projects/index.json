@@ -1,0 +1,90 @@
+{
+ "updated": "2026-12-10 16:53（Asia/Taipei，UTC+8）",
+ "note": "站上專案：由第一代專區改寫，效果開啟時才計算",
+ "projects": [
+  {
+   "id": "sanmiao",
+   "title": "三苗生活感分區",
+   "desc": "店名、站牌與機構名稱裡的北苗、中苗、南苗，推估在地人的三區範圍",
+   "file": "sanmiao.json",
+   "icon": "building-store",
+   "colors": [
+    "#33684B",
+    "#F08A24",
+    "#8C5A8A"
+   ]
+  },
+  {
+   "id": "canal",
+   "title": "水圳與水路",
+   "desc": "研究繪製水路：已確認來源實線、待查證虛線。1979 灌溉圖、水域可從資料另外加入",
+   "file": "canal.json",
+   "icon": "droplet",
+   "colors": [
+    "#4D8A68",
+    "#CFE0E6",
+    "#C9B48A"
+   ]
+  },
+  {
+   "id": "sidewalk",
+   "title": "人行道",
+   "desc": "121 段有填報的人行道，依淨寬分五級，可改看路寬",
+   "file": "sidewalk.json",
+   "icon": "friends",
+   "colors": [
+    "#E8C547",
+    "#7FAE93",
+    "#B93A2E"
+   ]
+  },
+  {
+   "id": "bike",
+   "title": "YouBike",
+   "desc": "市界內 50 個 YouBike 2.0 站點與車柱數",
+   "file": "bike.json",
+   "icon": "bike",
+   "colors": [
+    "#F5A300",
+    "#F8D27A",
+    "#C9C3BA"
+   ]
+  },
+  {
+   "id": "park",
+   "title": "公園近用",
+   "desc": "11 處公園的面積依步行等時圈分給走得到的人：各地每人分到多少平方公尺、哪裡不足",
+   "file": "park.json",
+   "icon": "tree",
+   "colors": [
+    "#33684B",
+    "#7FAE93",
+    "#F08A24"
+   ]
+  },
+  {
+   "id": "bfast",
+   "title": "早餐店",
+   "desc": "136 家早餐店，以及店家沿街成排、可能是早晨通勤幹道的街道",
+   "file": "bfast.json",
+   "icon": "bread",
+   "colors": [
+    "#8C5A8A",
+    "#F08A24",
+    "#B9D4C3"
+   ]
+  },
+  {
+   "id": "garbage",
+   "title": "垃圾清運與堆頭",
+   "desc": "清運點、行經路線、早晨定點與步行可達範圍、堆頭證據分級",
+   "file": "garbage.json",
+   "icon": "trash",
+   "colors": [
+    "#B93A2E",
+    "#33684B",
+    "#F08A24"
+   ]
+  }
+ ]
+}

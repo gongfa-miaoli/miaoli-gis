@@ -1,0 +1,40 @@
+{
+ "format": "miaoli-studio-project",
+ "version": 1,
+ "name": "三苗生活感分區",
+ "station": "sanmiao",
+ "savedAt": "2026-12-10T16:30+08:00",
+ "dataVersion": "2026-11-29",
+ "desc": "店名、站牌與機構名稱裡的北苗、中苗、南苗，推估在地人的三區範圍",
+ "view": {
+  "center": [
+   120.8185,
+   24.5555
+  ],
+  "zoom": 12.7,
+  "basemap": "street"
+ },
+ "ui": {
+  "active": 0
+ },
+ "layers": [
+  {
+   "kind": "site",
+   "src": "sanmiao_anchor",
+   "visible": true,
+   "open": false
+  },
+  {
+   "kind": "site",
+   "src": "sanmiao_evidence",
+   "visible": true,
+   "open": false
+  },
+  {
+   "kind": "site",
+   "src": "sanmiao_zone",
+   "visible": true,
+   "open": true
+  }
+ ]
+}

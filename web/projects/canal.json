@@ -1,0 +1,28 @@
+{
+ "format": "miaoli-studio-project",
+ "version": 1,
+ "name": "水圳與水路",
+ "station": "canal",
+ "savedAt": "2026-12-10T16:30+08:00",
+ "dataVersion": "2026-12-10",
+ "desc": "研究繪製水路（已確認來源實線、待查證虛線），可疊 1979 土地灌溉利用圖",
+ "view": {
+  "center": [
+   120.8185,
+   24.5555
+  ],
+  "zoom": 12.7,
+  "basemap": "plain"
+ },
+ "ui": {
+  "active": 0
+ },
+ "layers": [
+  {
+   "kind": "site",
+   "src": "research_waterways",
+   "visible": true,
+   "open": true
+  }
+ ]
+}

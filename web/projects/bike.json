@@ -1,0 +1,27 @@
+{
+ "format": "miaoli-studio-project",
+ "version": 1,
+ "name": "YouBike",
+ "desc": "市界內 50 個 YouBike 2.0 站點與車柱數",
+ "savedAt": "2026-12-10T15:35+08:00",
+ "dataVersion": "2026-12-10",
+ "view": {
+  "center": [
+   120.8195,
+   24.5655
+  ],
+  "zoom": 13.4,
+  "basemap": "street"
+ },
+ "ui": {
+  "active": 0
+ },
+ "layers": [
+  {
+   "kind": "site",
+   "src": "youbike_stations",
+   "visible": true,
+   "open": true
+  }
+ ]
+}

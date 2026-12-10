@@ -1,0 +1,3915 @@
+{
+ "generated": "2026-12-03 18:10（Asia/Taipei, UTC+8）",
+ "people": {
+  "pop": 86048,
+  "eaters": 49262,
+  "bf_adult": 0.599,
+  "bf_child": 0.371
+ },
+ "drink": {
+  "n": 70,
+  "kinds": {
+   "連鎖手搖": 44,
+   "獨立手搖": 26
+  },
+  "chain": 44,
+  "brands": [
+   {
+    "brand": "清心福全",
+    "n": 5,
+    "market_pop": 8658
+   },
+   {
+    "brand": "CoCo都可",
+    "n": 4,
+    "market_pop": 73
+   },
+   {
+    "brand": "50嵐",
+    "n": 3,
+    "market_pop": 2344
+   },
+   {
+    "brand": "大苑子",
+    "n": 2,
+    "market_pop": 2635
+   },
+   {
+    "brand": "麻古茶坊",
+    "n": 2,
+    "market_pop": 2495
+   },
+   {
+    "brand": "Mr.Wish",
+    "n": 2,
+    "market_pop": 442
+   },
+   {
+    "brand": "迷客夏",
+    "n": 2,
+    "market_pop": 91
+   },
+   {
+    "brand": "武林茶",
+    "n": 1,
+    "market_pop": 6368
+   },
+   {
+    "brand": "菁採",
+    "n": 1,
+    "market_pop": 4086
+   },
+   {
+    "brand": "興旺發",
+    "n": 1,
+    "market_pop": 3990
+   },
+   {
+    "brand": "醇白",
+    "n": 1,
+    "market_pop": 1903
+   },
+   {
+    "brand": "紅茶巴士",
+    "n": 1,
+    "market_pop": 1384
+   },
+   {
+    "brand": "有飲",
+    "n": 1,
+    "market_pop": 528
+   },
+   {
+    "brand": "好了啦",
+    "n": 1,
+    "market_pop": 506
+   },
+   {
+    "brand": "十丈波",
+    "n": 1,
+    "market_pop": 344
+   },
+   {
+    "brand": "茶聚",
+    "n": 1,
+    "market_pop": 325
+   },
+   {
+    "brand": "功夫茶",
+    "n": 1,
+    "market_pop": 245
+   },
+   {
+    "brand": "鮮茶道",
+    "n": 1,
+    "market_pop": 237
+   },
+   {
+    "brand": "上宇林",
+    "n": 1,
+    "market_pop": 180
+   },
+   {
+    "brand": "茶湯會",
+    "n": 1,
+    "market_pop": 152
+   },
+   {
+    "brand": "可不可",
+    "n": 1,
+    "market_pop": 149
+   },
+   {
+    "brand": "龜記",
+    "n": 1,
+    "market_pop": 107
+   },
+   {
+    "brand": "一沐日",
+    "n": 1,
+    "market_pop": 48
+   },
+   {
+    "brand": "黑泷堂",
+    "n": 1,
+    "market_pop": 33
+   },
+   {
+    "brand": "UG",
+    "n": 1,
+    "market_pop": 0
+   },
+   {
+    "brand": "五桐號",
+    "n": 1,
+    "market_pop": 0
+   },
+   {
+    "brand": "大茗本位",
+    "n": 1,
+    "market_pop": 0
+   },
+   {
+    "brand": "得正",
+    "n": 1,
+    "market_pop": 0
+   },
+   {
+    "brand": "清原芋圓",
+    "n": 1,
+    "market_pop": 0
+   },
+   {
+    "brand": "青山",
+    "n": 1,
+    "market_pop": 0
+   },
+   {
+    "brand": "順道茶飲",
+    "n": 1,
+    "market_pop": 0
+   }
+  ],
+  "years": {
+   "n": 56,
+   "bins": {
+    "1999 以前": 1,
+    "2000–2009": 9,
+    "2010–2019": 10,
+    "2020–2022": 8,
+    "2023–2026": 28
+   }
+  },
+  "cover": {
+   "全部店家": {
+    "5": {
+     "pop": 31474,
+     "pop_pct": 36.6,
+     "w": 31474,
+     "w_pct": 36.6
+    },
+    "10": {
+     "pop": 54504,
+     "pop_pct": 63.3,
+     "w": 54504,
+     "w_pct": 63.3
+    },
+    "15": {
+     "pop": 69356,
+     "pop_pct": 80.6,
+     "w": 69356,
+     "w_pct": 80.6
+    }
+   },
+   "連鎖店": {
+    "5": {
+     "pop": 22886,
+     "pop_pct": 26.6,
+     "w": 22886,
+     "w_pct": 26.6
+    },
+    "10": {
+     "pop": 51331,
+     "pop_pct": 59.7,
+     "w": 51331,
+     "w_pct": 59.7
+    },
+    "15": {
+     "pop": 68070,
+     "pop_pct": 79.1,
+     "w": 68070,
+     "w_pct": 79.1
+    }
+   }
+  },
+  "sites": {
+   "主要道路沿線": 33,
+   "學校周邊": 22,
+   "社區巷弄": 15
+  },
+  "villages": [
+   {
+    "VILLNAME": "中苗里",
+    "vid": "10005010001",
+    "pop": 1307,
+    "cov_5": 99.4,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 2.1,
+    "res": 1346,
+    "shops": 2,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "建功里",
+    "vid": "10005010002",
+    "pop": 4741,
+    "cov_5": 99.2,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 2.1,
+    "res": 4747,
+    "shops": 17,
+    "shops_chain": 12,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "青苗里",
+    "vid": "10005010003",
+    "pop": 1120,
+    "cov_5": 97.8,
+    "cov_10": 97.8,
+    "cov_chain_10": 97.8,
+    "t_median": 2.1,
+    "res": 1135,
+    "shops": 2,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "玉清里",
+    "vid": "10005010004",
+    "pop": 2452,
+    "cov_5": 65.8,
+    "cov_10": 99.9,
+    "cov_chain_10": 88.8,
+    "t_median": 4.4,
+    "res": 2471,
+    "shops": 2,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "玉華里",
+    "vid": "10005010005",
+    "pop": 3853,
+    "cov_5": 29.1,
+    "cov_10": 80.6,
+    "cov_chain_10": 69.7,
+    "t_median": 6.4,
+    "res": 4078,
+    "shops": 2,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "維新里",
+    "vid": "10005010006",
+    "pop": 3918,
+    "cov_5": 30.5,
+    "cov_10": 78.6,
+    "cov_chain_10": 77.0,
+    "t_median": 7.1,
+    "res": 4008,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "維祥里",
+    "vid": "10005010007",
+    "pop": 3798,
+    "cov_5": 23.4,
+    "cov_10": 72.5,
+    "cov_chain_10": 67.5,
+    "t_median": 7.4,
+    "res": 3691,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "綠苗里",
+    "vid": "10005010008",
+    "pop": 825,
+    "cov_5": 100.0,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 2.4,
+    "res": 851,
+    "shops": 1,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "高苗里",
+    "vid": "10005010009",
+    "pop": 3521,
+    "cov_5": 18.6,
+    "cov_10": 49.0,
+    "cov_chain_10": 49.0,
+    "t_median": 10.2,
+    "res": 3648,
+    "shops": 4,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "玉苗里",
+    "vid": "10005010010",
+    "pop": 870,
+    "cov_5": 100.0,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 3.4,
+    "res": 902,
+    "shops": 1,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "大同里",
+    "vid": "10005010011",
+    "pop": 516,
+    "cov_5": 81.5,
+    "cov_10": 99.1,
+    "cov_chain_10": 99.1,
+    "t_median": 2.9,
+    "res": 521,
+    "shops": 1,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "新苗里",
+    "vid": "10005010012",
+    "pop": 832,
+    "cov_5": 100.0,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 1.7,
+    "res": 833,
+    "shops": 2,
+    "shops_chain": 2,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "勝利里",
+    "vid": "10005010013",
+    "pop": 4152,
+    "cov_5": 34.2,
+    "cov_10": 68.6,
+    "cov_chain_10": 68.6,
+    "t_median": 6.9,
+    "res": 4202,
+    "shops": 4,
+    "shops_chain": 4,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "上苗里",
+    "vid": "10005010015",
+    "pop": 1592,
+    "cov_5": 99.9,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 2.6,
+    "res": 1690,
+    "shops": 2,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "北苗里",
+    "vid": "10005010016",
+    "pop": 6067,
+    "cov_5": 77.2,
+    "cov_10": 99.8,
+    "cov_chain_10": 99.8,
+    "t_median": 3.7,
+    "res": 6067,
+    "shops": 5,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "清華里",
+    "vid": "10005010017",
+    "pop": 3282,
+    "cov_5": 97.3,
+    "cov_10": 100.0,
+    "cov_chain_10": 100.0,
+    "t_median": 2.7,
+    "res": 3340,
+    "shops": 5,
+    "shops_chain": 4,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "嘉盛里",
+    "vid": "10005010018",
+    "pop": 3752,
+    "cov_5": 5.6,
+    "cov_10": 52.8,
+    "cov_chain_10": 35.1,
+    "t_median": 9.6,
+    "res": 3815,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "福星里",
+    "vid": "10005010019",
+    "pop": 4715,
+    "cov_5": 7.1,
+    "cov_10": 37.8,
+    "cov_chain_10": 36.1,
+    "t_median": 11.2,
+    "res": 4871,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "新川里",
+    "vid": "10005010020",
+    "pop": 1256,
+    "cov_5": 0.0,
+    "cov_10": 0.0,
+    "cov_chain_10": 0.0,
+    "t_median": null,
+    "res": 1256,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "文山里",
+    "vid": "10005010021",
+    "pop": 6108,
+    "cov_5": 6.2,
+    "cov_10": 59.1,
+    "cov_chain_10": 48.8,
+    "t_median": 9.3,
+    "res": 5965,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "福麗里",
+    "vid": "10005010022",
+    "pop": 6883,
+    "cov_5": 25.2,
+    "cov_10": 56.4,
+    "cov_chain_10": 53.9,
+    "t_median": 8.4,
+    "res": 6697,
+    "shops": 17,
+    "shops_chain": 13,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "新英里",
+    "vid": "10005010024",
+    "pop": 1916,
+    "cov_5": 0.0,
+    "cov_10": 0.0,
+    "cov_chain_10": 0.0,
+    "t_median": 24.2,
+    "res": 1914,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "福安里",
+    "vid": "10005010025",
+    "pop": 4096,
+    "cov_5": 0.0,
+    "cov_10": 0.0,
+    "cov_chain_10": 0.0,
+    "t_median": 23.2,
+    "res": 4210,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "嘉新里",
+    "vid": "10005010026",
+    "pop": 3013,
+    "cov_5": 13.3,
+    "cov_10": 61.4,
+    "cov_chain_10": 39.9,
+    "t_median": 8.2,
+    "res": 3090,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "南勢里",
+    "vid": "10005010027",
+    "pop": 2041,
+    "cov_5": 0.0,
+    "cov_10": 0.0,
+    "cov_chain_10": 0.0,
+    "t_median": null,
+    "res": 2103,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "文聖里",
+    "vid": "10005010028",
+    "pop": 4400,
+    "cov_5": 0.7,
+    "cov_10": 16.1,
+    "cov_chain_10": 16.1,
+    "t_median": 13.4,
+    "res": 4379,
+    "shops": 1,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "水源里",
+    "vid": "10005010023",
+    "pop": 2712,
+    "cov_5": 8.3,
+    "cov_10": 62.1,
+    "cov_chain_10": 62.1,
+    "t_median": 8.1,
+    "res": 2729,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "恭敬里",
+    "vid": "10005010014",
+    "pop": 1464,
+    "cov_5": 94.4,
+    "cov_10": 95.2,
+    "cov_chain_10": 95.2,
+    "t_median": 2.9,
+    "res": 1470,
+    "shops": 2,
+    "shops_chain": 2,
+    "status": "",
+    "note": ""
+   }
+  ],
+  "shops": [
+   {
+    "key": "D027",
+    "name": "典茶飲料店",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "清華里",
+    "est_year": 2015,
+    "market_pop": 6975,
+    "market_w": 6975,
+    "pop_10min": 9937
+   },
+   {
+    "key": "D052",
+    "name": "武林茶苗栗店",
+    "brand": "武林茶",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "文聖里",
+    "est_year": null,
+    "market_pop": 6368,
+    "market_w": 6368,
+    "pop_10min": 5316
+   },
+   {
+    "key": "D056",
+    "name": "淨思鋙典茶",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2025,
+    "market_pop": 4503,
+    "market_w": 4503,
+    "pop_10min": 9861
+   },
+   {
+    "key": "D060",
+    "name": "清心福全苗栗新東店",
+    "brand": "清心福全",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "勝利里",
+    "est_year": 2008,
+    "market_pop": 4252,
+    "market_w": 4252,
+    "pop_10min": 7905
+   },
+   {
+    "key": "D076",
+    "name": "菁採生活easy TEA",
+    "brand": "菁採",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "清華里",
+    "est_year": 2016,
+    "market_pop": 4086,
+    "market_w": 4086,
+    "pop_10min": 7544
+   },
+   {
+    "key": "D071",
+    "name": "興旺發飲食 Heng Ong",
+    "brand": "興旺發",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": null,
+    "market_pop": 3990,
+    "market_w": 3990,
+    "pop_10min": 4432
+   },
+   {
+    "key": "D064",
+    "name": "清心福全苗栗文昌店",
+    "brand": "清心福全",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "玉華里",
+    "est_year": null,
+    "market_pop": 3463,
+    "market_w": 3463,
+    "pop_10min": 8910
+   },
+   {
+    "key": "D039",
+    "name": "奇泉慢飲坊",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "中苗里",
+    "est_year": 2026,
+    "market_pop": 3010,
+    "market_w": 3010,
+    "pop_10min": 11275
+   },
+   {
+    "key": "D036",
+    "name": "大苑子茶飲 苗栗中正店",
+    "brand": "大苑子",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "勝利里",
+    "est_year": 2023,
+    "market_pop": 2635,
+    "market_w": 2635,
+    "pop_10min": 7931
+   },
+   {
+    "key": "D028",
+    "name": "剉勒丹",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "中苗里",
+    "est_year": null,
+    "market_pop": 2521,
+    "market_w": 2521,
+    "pop_10min": 12158
+   },
+   {
+    "key": "D082",
+    "name": "醇白茶飲",
+    "brand": "醇白",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2013,
+    "market_pop": 1903,
+    "market_w": 1903,
+    "pop_10min": 10288
+   },
+   {
+    "key": "D057",
+    "name": "淳古早味紅茶",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "玉華里",
+    "est_year": null,
+    "market_pop": 1891,
+    "market_w": 1891,
+    "pop_10min": 4527
+   },
+   {
+    "key": "D013",
+    "name": "HH",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "玉苗里",
+    "est_year": 2025,
+    "market_pop": 1852,
+    "market_w": 1852,
+    "pop_10min": 10910
+   },
+   {
+    "key": "D090",
+    "name": "麻古茶坊苗栗府前店",
+    "brand": "麻古茶坊",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2021,
+    "market_pop": 1838,
+    "market_w": 1838,
+    "pop_10min": 9713
+   },
+   {
+    "key": "D072",
+    "name": "茶水鳳圓",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2024,
+    "market_pop": 1744,
+    "market_w": 1744,
+    "pop_10min": 8905
+   },
+   {
+    "key": "D003",
+    "name": "50嵐 苗栗中正店",
+    "brand": "50嵐",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "勝利里",
+    "est_year": 2009,
+    "market_pop": 1604,
+    "market_w": 1604,
+    "pop_10min": 4727
+   },
+   {
+    "key": "D086",
+    "name": "馥樂手作茶飲",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2023,
+    "market_pop": 1479,
+    "market_w": 1479,
+    "pop_10min": 5475
+   },
+   {
+    "key": "D069",
+    "name": "翔飛冷飲",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2018,
+    "market_pop": 1467,
+    "market_w": 1467,
+    "pop_10min": 8268
+   },
+   {
+    "key": "D068",
+    "name": "紅茶巴士 Black Tea",
+    "brand": "紅茶巴士",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "大同里",
+    "est_year": 2024,
+    "market_pop": 1384,
+    "market_w": 1384,
+    "pop_10min": 5915
+   },
+   {
+    "key": "D066",
+    "name": "無名珍珠奶茶。甜湯飲品",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "玉清里",
+    "est_year": null,
+    "market_pop": 1126,
+    "market_w": 1126,
+    "pop_10min": 8317
+   },
+   {
+    "key": "D019",
+    "name": "TBH泰式飲品",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "綠苗里",
+    "est_year": 2024,
+    "market_pop": 1002,
+    "market_w": 1002,
+    "pop_10min": 9258
+   },
+   {
+    "key": "D062",
+    "name": "清心福全苗栗為公店",
+    "brand": "清心福全",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "清華里",
+    "est_year": 2007,
+    "market_pop": 935,
+    "market_w": 935,
+    "pop_10min": 10426
+   },
+   {
+    "key": "D087",
+    "name": "魔力手作茶",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2001,
+    "market_pop": 682,
+    "market_w": 682,
+    "pop_10min": 9101
+   },
+   {
+    "key": "D089",
+    "name": "麻古茶坊 苗栗為公店",
+    "brand": "麻古茶坊",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "清華里",
+    "est_year": 2026,
+    "market_pop": 657,
+    "market_w": 657,
+    "pop_10min": 8007
+   },
+   {
+    "key": "D015",
+    "name": "Luke's Tea 路加",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": null,
+    "market_pop": 601,
+    "market_w": 601,
+    "pop_10min": 7798
+   },
+   {
+    "key": "D044",
+    "name": "找蓋茶",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "高苗里",
+    "est_year": 2015,
+    "market_pop": 576,
+    "market_w": 576,
+    "pop_10min": 7406
+   },
+   {
+    "key": "D059",
+    "name": "清安粉圓英才店",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2022,
+    "market_pop": 536,
+    "market_w": 536,
+    "pop_10min": 6414
+   },
+   {
+    "key": "D047",
+    "name": "有飲 Youin 創意飲品",
+    "brand": "有飲",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2024,
+    "market_pop": 528,
+    "market_w": 528,
+    "pop_10min": 9003
+   },
+   {
+    "key": "D040",
+    "name": "好了啦紅茶冰 苗栗中正店",
+    "brand": "好了啦",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": null,
+    "market_pop": 506,
+    "market_w": 506,
+    "pop_10min": 8536
+   },
+   {
+    "key": "D017",
+    "name": "Mr.WISH 希望好茶 苗栗",
+    "brand": "Mr.Wish",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2007,
+    "market_pop": 442,
+    "market_w": 442,
+    "pop_10min": 9261
+   },
+   {
+    "key": "D079",
+    "name": "輕之茶",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2025,
+    "market_pop": 429,
+    "market_w": 429,
+    "pop_10min": 11332
+   },
+   {
+    "key": "D001",
+    "name": "50嵐 苗栗為公店",
+    "brand": "50嵐",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "清華里",
+    "est_year": 2012,
+    "market_pop": 376,
+    "market_w": 376,
+    "pop_10min": 9902
+   },
+   {
+    "key": "D002",
+    "name": "50嵐 苗栗府前店",
+    "brand": "50嵐",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": null,
+    "market_pop": 364,
+    "market_w": 364,
+    "pop_10min": 9393
+   },
+   {
+    "key": "D083",
+    "name": "閒人居茶坊",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 1993,
+    "market_pop": 359,
+    "market_w": 359,
+    "pop_10min": 8310
+   },
+   {
+    "key": "D030",
+    "name": "十丈波紅茶新苗店",
+    "brand": "十丈波",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "新苗里",
+    "est_year": 2022,
+    "market_pop": 344,
+    "market_w": 344,
+    "pop_10min": 8588
+   },
+   {
+    "key": "D074",
+    "name": "茶聚CHAGE苗栗新苗",
+    "brand": "茶聚",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "新苗里",
+    "est_year": 2016,
+    "market_pop": 325,
+    "market_w": 325,
+    "pop_10min": 8048
+   },
+   {
+    "key": "D041",
+    "name": "好手沏紅茶冰&馬蔥包甜甜圈專賣",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2024,
+    "market_pop": 265,
+    "market_w": 265,
+    "pop_10min": 11013
+   },
+   {
+    "key": "D018",
+    "name": "PANDA FRESH TEA",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2006,
+    "market_pop": 245,
+    "market_w": 245,
+    "pop_10min": 10096
+   },
+   {
+    "key": "D029",
+    "name": "功夫茶 KUNGFUTEA 苗",
+    "brand": "功夫茶",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2025,
+    "market_pop": 245,
+    "market_w": 245,
+    "pop_10min": 9469
+   },
+   {
+    "key": "D088",
+    "name": "鮮茶道苗栗中苗",
+    "brand": "鮮茶道",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "青苗里",
+    "est_year": null,
+    "market_pop": 237,
+    "market_w": 237,
+    "pop_10min": 12089
+   },
+   {
+    "key": "D045",
+    "name": "新榕園冷熱飲室",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": null,
+    "market_pop": 228,
+    "market_w": 228,
+    "pop_10min": 9535
+   },
+   {
+    "key": "D077",
+    "name": "解渴鮮茶苗栗店",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2002,
+    "market_pop": 218,
+    "market_w": 218,
+    "pop_10min": 10900
+   },
+   {
+    "key": "D055",
+    "name": "泰泰",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": null,
+    "market_pop": 180,
+    "market_w": 180,
+    "pop_10min": 10423
+   },
+   {
+    "key": "D024",
+    "name": "上宇林（SipSpot：府前路127號）",
+    "brand": "上宇林",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2022,
+    "market_pop": 180,
+    "market_w": 180,
+    "pop_10min": 9208
+   },
+   {
+    "key": "D073",
+    "name": "茶湯會苗栗新中正店",
+    "brand": "茶湯會",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "勝利里",
+    "est_year": 2023,
+    "market_pop": 152,
+    "market_w": 152,
+    "pop_10min": 7641
+   },
+   {
+    "key": "D031",
+    "name": "可不可熟成茶行 苗栗府前店",
+    "brand": "可不可",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2019,
+    "market_pop": 149,
+    "market_w": 149,
+    "pop_10min": 6157
+   },
+   {
+    "key": "D092",
+    "name": "龜記茗品",
+    "brand": "龜記",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2022,
+    "market_pop": 107,
+    "market_w": 107,
+    "pop_10min": 9322
+   },
+   {
+    "key": "D080",
+    "name": "迷客夏Milksha 苗栗府前",
+    "brand": "迷客夏",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2025,
+    "market_pop": 91,
+    "market_w": 91,
+    "pop_10min": 9447
+   },
+   {
+    "key": "D093",
+    "name": "７號方舟",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "高苗里",
+    "est_year": null,
+    "market_pop": 91,
+    "market_w": 91,
+    "pop_10min": 8186
+   },
+   {
+    "key": "D023",
+    "name": "一沐日 苗栗至公店",
+    "brand": "一沐日",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2026,
+    "market_pop": 48,
+    "market_w": 48,
+    "pop_10min": 10060
+   },
+   {
+    "key": "D050",
+    "name": "樂樂飲料天雲店",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "高苗里",
+    "est_year": 2021,
+    "market_pop": 43,
+    "market_w": 43,
+    "pop_10min": 8199
+   },
+   {
+    "key": "D010",
+    "name": "CoCo都可 南苗中正店",
+    "brand": "CoCo都可",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "高苗里",
+    "est_year": 2017,
+    "market_pop": 40,
+    "market_w": 40,
+    "pop_10min": 8112
+   },
+   {
+    "key": "D091",
+    "name": "黑泷堂苗栗至公店",
+    "brand": "黑泷堂",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2023,
+    "market_pop": 33,
+    "market_w": 33,
+    "pop_10min": 9957
+   },
+   {
+    "key": "D012",
+    "name": "Coco都可 苗栗玉清店",
+    "brand": "CoCo都可",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "玉清里",
+    "est_year": null,
+    "market_pop": 33,
+    "market_w": 33,
+    "pop_10min": 8715
+   },
+   {
+    "key": "D032",
+    "name": "周得紅茶",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2025,
+    "market_pop": 7,
+    "market_w": 7,
+    "pop_10min": 9573
+   },
+   {
+    "key": "D063",
+    "name": "清心福全苗栗府前店",
+    "brand": "清心福全",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2006,
+    "market_pop": 5,
+    "market_w": 5,
+    "pop_10min": 9503
+   },
+   {
+    "key": "D075",
+    "name": "茶青谷",
+    "brand": "",
+    "stype": "獨立手搖",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2025,
+    "market_pop": 3,
+    "market_w": 3,
+    "pop_10min": 9681
+   },
+   {
+    "key": "D061",
+    "name": "清心福全苗栗中正店",
+    "brand": "清心福全",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": 2006,
+    "market_pop": 3,
+    "market_w": 3,
+    "pop_10min": 3843
+   },
+   {
+    "key": "D016",
+    "name": "Mr. Wish苗栗至公店",
+    "brand": "Mr.Wish",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2026,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 10060
+   },
+   {
+    "key": "D058",
+    "name": "清原芋圓 苗栗府前店",
+    "brand": "清原芋圓",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2025,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9681
+   },
+   {
+    "key": "D009",
+    "name": "CoCo都可 苗栗府前店",
+    "brand": "CoCo都可",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2010,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9208
+   },
+   {
+    "key": "D011",
+    "name": "CoCo都可 苗栗正發店",
+    "brand": "CoCo都可",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "北苗里",
+    "est_year": 2021,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 6414
+   },
+   {
+    "key": "D037",
+    "name": "大苑子茶飲專賣店",
+    "brand": "大苑子",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2022,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9322
+   },
+   {
+    "key": "D085",
+    "name": "順道茶飲SHUNDAO苗栗府前",
+    "brand": "順道茶飲",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9322
+   },
+   {
+    "key": "D084",
+    "name": "青山",
+    "brand": "青山",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2023,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9957
+   },
+   {
+    "key": "D038",
+    "name": "大茗本位製茶堂苗栗府前店",
+    "brand": "大茗本位",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2023,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9003
+   },
+   {
+    "key": "D081",
+    "name": "迷客夏Milksha 苗栗府前",
+    "brand": "迷客夏",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9322
+   },
+   {
+    "key": "D025",
+    "name": "五桐號WooTEA府前店",
+    "brand": "五桐號",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2025,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9447
+   },
+   {
+    "key": "D043",
+    "name": "得正",
+    "brand": "得正",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 9322
+   },
+   {
+    "key": "D020",
+    "name": "UG苗栗府前店",
+    "brand": "UG",
+    "stype": "連鎖手搖",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2026,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_10min": 6157
+   }
+  ],
+  "bands": [
+   5,
+   10,
+   15
+  ]
+ },
+ "bfast": {
+  "n": 136,
+  "kinds": {
+   "獨立早餐": 57,
+   "中式早點": 33,
+   "連鎖早餐": 25,
+   "美而美系": 18,
+   "速食早餐": 3
+  },
+  "chain": 46,
+  "brands": [
+   {
+    "brand": "弘爺漢堡",
+    "n": 9,
+    "market_pop": 6584
+   },
+   {
+    "brand": "瑞麟美而美",
+    "n": 7,
+    "market_pop": 8252
+   },
+   {
+    "brand": "拉亞漢堡",
+    "n": 4,
+    "market_pop": 1008
+   },
+   {
+    "brand": "麥當勞",
+    "n": 3,
+    "market_pop": 2410
+   },
+   {
+    "brand": "麥味登",
+    "n": 3,
+    "market_pop": 1744
+   },
+   {
+    "brand": "美而美",
+    "n": 2,
+    "market_pop": 1458
+   },
+   {
+    "brand": "城市漢堡",
+    "n": 2,
+    "market_pop": 1212
+   },
+   {
+    "brand": "呷尚寶",
+    "n": 2,
+    "market_pop": 30
+   },
+   {
+    "brand": "巨林美而美",
+    "n": 2,
+    "market_pop": 3
+   },
+   {
+    "brand": "東方美",
+    "n": 1,
+    "market_pop": 1712
+   },
+   {
+    "brand": "晨間廚房",
+    "n": 1,
+    "market_pop": 1641
+   },
+   {
+    "brand": "美天美",
+    "n": 1,
+    "market_pop": 1336
+   },
+   {
+    "brand": "新英美而美",
+    "n": 1,
+    "market_pop": 1060
+   },
+   {
+    "brand": "早安山丘",
+    "n": 1,
+    "market_pop": 1029
+   },
+   {
+    "brand": "美而梅",
+    "n": 1,
+    "market_pop": 1029
+   },
+   {
+    "brand": "美加美",
+    "n": 1,
+    "market_pop": 997
+   },
+   {
+    "brand": "美又美",
+    "n": 1,
+    "market_pop": 471
+   },
+   {
+    "brand": "麥町吐司",
+    "n": 1,
+    "market_pop": 466
+   },
+   {
+    "brand": "美好美",
+    "n": 1,
+    "market_pop": 450
+   },
+   {
+    "brand": "拉多維亞",
+    "n": 1,
+    "market_pop": 34
+   },
+   {
+    "brand": "蕃茄村",
+    "n": 1,
+    "market_pop": 0
+   }
+  ],
+  "years": {
+   "n": 114,
+   "bins": {
+    "1999 以前": 6,
+    "2000–2009": 19,
+    "2010–2019": 40,
+    "2020–2022": 19,
+    "2023–2026": 30
+   }
+  },
+  "cover": {
+   "全部店家": {
+    "3": {
+     "pop": 39195,
+     "pop_pct": 45.6,
+     "w": 22410,
+     "w_pct": 45.5
+    },
+    "5": {
+     "pop": 58529,
+     "pop_pct": 68.0,
+     "w": 33429,
+     "w_pct": 67.9
+    },
+    "10": {
+     "pop": 75088,
+     "pop_pct": 87.3,
+     "w": 42948,
+     "w_pct": 87.2
+    }
+   },
+   "連鎖店": {
+    "3": {
+     "pop": 23533,
+     "pop_pct": 27.3,
+     "w": 13446,
+     "w_pct": 27.3
+    },
+    "5": {
+     "pop": 46908,
+     "pop_pct": 54.5,
+     "w": 26770,
+     "w_pct": 54.3
+    },
+    "10": {
+     "pop": 71014,
+     "pop_pct": 82.5,
+     "w": 40597,
+     "w_pct": 82.4
+    }
+   }
+  },
+  "sites": {
+   "主要道路沿線": 78,
+   "社區巷弄": 31,
+   "學校周邊": 27
+  },
+  "villages": [
+   {
+    "VILLNAME": "中苗里",
+    "vid": "10005010001",
+    "pop": 1307,
+    "cov_3": 100.0,
+    "cov_5": 100.0,
+    "cov_chain_5": 100.0,
+    "t_median": 1.6,
+    "eaters": 764,
+    "shops": 3,
+    "shops_chain": 3,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "建功里",
+    "vid": "10005010002",
+    "pop": 4741,
+    "cov_3": 86.9,
+    "cov_5": 100.0,
+    "cov_chain_5": 96.8,
+    "t_median": 1.7,
+    "eaters": 2708,
+    "shops": 12,
+    "shops_chain": 5,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "青苗里",
+    "vid": "10005010003",
+    "pop": 1120,
+    "cov_3": 96.5,
+    "cov_5": 97.9,
+    "cov_chain_5": 96.5,
+    "t_median": 1.1,
+    "eaters": 651,
+    "shops": 11,
+    "shops_chain": 4,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "玉清里",
+    "vid": "10005010004",
+    "pop": 2452,
+    "cov_3": 11.2,
+    "cov_5": 47.7,
+    "cov_chain_5": 4.8,
+    "t_median": 5.1,
+    "eaters": 1418,
+    "shops": 1,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "玉華里",
+    "vid": "10005010005",
+    "pop": 3853,
+    "cov_3": 7.2,
+    "cov_5": 23.1,
+    "cov_chain_5": 7.4,
+    "t_median": 7.8,
+    "eaters": 2346,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "維新里",
+    "vid": "10005010006",
+    "pop": 3918,
+    "cov_3": 40.4,
+    "cov_5": 68.0,
+    "cov_chain_5": 29.2,
+    "t_median": 3.5,
+    "eaters": 2310,
+    "shops": 4,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "維祥里",
+    "vid": "10005010007",
+    "pop": 3798,
+    "cov_3": 8.1,
+    "cov_5": 40.0,
+    "cov_chain_5": 34.3,
+    "t_median": 5.8,
+    "eaters": 2127,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "綠苗里",
+    "vid": "10005010008",
+    "pop": 825,
+    "cov_3": 100.0,
+    "cov_5": 100.0,
+    "cov_chain_5": 98.3,
+    "t_median": 1.1,
+    "eaters": 491,
+    "shops": 6,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "高苗里",
+    "vid": "10005010009",
+    "pop": 3521,
+    "cov_3": 39.6,
+    "cov_5": 63.4,
+    "cov_chain_5": 52.4,
+    "t_median": 3.5,
+    "eaters": 2101,
+    "shops": 6,
+    "shops_chain": 3,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "玉苗里",
+    "vid": "10005010010",
+    "pop": 870,
+    "cov_3": 84.9,
+    "cov_5": 100.0,
+    "cov_chain_5": 96.9,
+    "t_median": 2.1,
+    "eaters": 520,
+    "shops": 4,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "大同里",
+    "vid": "10005010011",
+    "pop": 516,
+    "cov_3": 79.1,
+    "cov_5": 95.6,
+    "cov_chain_5": 93.0,
+    "t_median": 2.3,
+    "eaters": 305,
+    "shops": 2,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "新苗里",
+    "vid": "10005010012",
+    "pop": 832,
+    "cov_3": 98.4,
+    "cov_5": 100.0,
+    "cov_chain_5": 86.8,
+    "t_median": 1.5,
+    "eaters": 489,
+    "shops": 3,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "勝利里",
+    "vid": "10005010013",
+    "pop": 4152,
+    "cov_3": 35.1,
+    "cov_5": 51.8,
+    "cov_chain_5": 49.7,
+    "t_median": 5.0,
+    "eaters": 2438,
+    "shops": 5,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "上苗里",
+    "vid": "10005010015",
+    "pop": 1592,
+    "cov_3": 96.1,
+    "cov_5": 100.0,
+    "cov_chain_5": 48.5,
+    "t_median": 1.4,
+    "eaters": 976,
+    "shops": 7,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "北苗里",
+    "vid": "10005010016",
+    "pop": 6067,
+    "cov_3": 72.1,
+    "cov_5": 93.2,
+    "cov_chain_5": 80.2,
+    "t_median": 2.2,
+    "eaters": 3431,
+    "shops": 13,
+    "shops_chain": 5,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "清華里",
+    "vid": "10005010017",
+    "pop": 3282,
+    "cov_3": 74.3,
+    "cov_5": 97.9,
+    "cov_chain_5": 91.7,
+    "t_median": 2.3,
+    "eaters": 1934,
+    "shops": 7,
+    "shops_chain": 2,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "嘉盛里",
+    "vid": "10005010018",
+    "pop": 3752,
+    "cov_3": 36.7,
+    "cov_5": 64.4,
+    "cov_chain_5": 30.9,
+    "t_median": 3.9,
+    "eaters": 2207,
+    "shops": 5,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "福星里",
+    "vid": "10005010019",
+    "pop": 4715,
+    "cov_3": 54.2,
+    "cov_5": 93.8,
+    "cov_chain_5": 64.7,
+    "t_median": 2.8,
+    "eaters": 2798,
+    "shops": 6,
+    "shops_chain": 2,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "新川里",
+    "vid": "10005010020",
+    "pop": 1256,
+    "cov_3": 0.0,
+    "cov_5": 0.0,
+    "cov_chain_5": 0.0,
+    "t_median": 24.4,
+    "eaters": 727,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "文山里",
+    "vid": "10005010021",
+    "pop": 6108,
+    "cov_3": 51.0,
+    "cov_5": 91.6,
+    "cov_chain_5": 74.0,
+    "t_median": 3.0,
+    "eaters": 3292,
+    "shops": 6,
+    "shops_chain": 2,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "福麗里",
+    "vid": "10005010022",
+    "pop": 6883,
+    "cov_3": 49.7,
+    "cov_5": 76.3,
+    "cov_chain_5": 67.2,
+    "t_median": 3.1,
+    "eaters": 3777,
+    "shops": 17,
+    "shops_chain": 4,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "新英里",
+    "vid": "10005010024",
+    "pop": 1916,
+    "cov_3": 0.0,
+    "cov_5": 0.0,
+    "cov_chain_5": 0.0,
+    "t_median": 23.7,
+    "eaters": 1093,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "福安里",
+    "vid": "10005010025",
+    "pop": 4096,
+    "cov_3": 64.6,
+    "cov_5": 88.4,
+    "cov_chain_5": 85.8,
+    "t_median": 2.5,
+    "eaters": 2414,
+    "shops": 4,
+    "shops_chain": 2,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "嘉新里",
+    "vid": "10005010026",
+    "pop": 3013,
+    "cov_3": 12.8,
+    "cov_5": 39.8,
+    "cov_chain_5": 7.7,
+    "t_median": 5.3,
+    "eaters": 1789,
+    "shops": 0,
+    "shops_chain": 0,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "南勢里",
+    "vid": "10005010027",
+    "pop": 2041,
+    "cov_3": 15.8,
+    "cov_5": 28.9,
+    "cov_chain_5": 28.9,
+    "t_median": 14.7,
+    "eaters": 1224,
+    "shops": 1,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "文聖里",
+    "vid": "10005010028",
+    "pop": 4400,
+    "cov_3": 2.0,
+    "cov_5": 9.3,
+    "cov_chain_5": 9.2,
+    "t_median": 9.6,
+    "eaters": 2492,
+    "shops": 1,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "水源里",
+    "vid": "10005010023",
+    "pop": 2712,
+    "cov_3": 28.2,
+    "cov_5": 63.7,
+    "cov_chain_5": 63.1,
+    "t_median": 4.1,
+    "eaters": 1579,
+    "shops": 2,
+    "shops_chain": 1,
+    "status": "",
+    "note": ""
+   },
+   {
+    "VILLNAME": "恭敬里",
+    "vid": "10005010014",
+    "pop": 1464,
+    "cov_3": 79.7,
+    "cov_5": 99.5,
+    "cov_chain_5": 99.5,
+    "t_median": 1.2,
+    "eaters": 851,
+    "shops": 10,
+    "shops_chain": 6,
+    "status": "",
+    "note": ""
+   }
+  ],
+  "shops": [
+   {
+    "key": "F110",
+    "name": "蘭卡威早餐店 尖山小籠湯包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "玉清里",
+    "est_year": null,
+    "market_pop": 4202,
+    "market_w": 2412,
+    "pop_5min": 2157
+   },
+   {
+    "key": "F069",
+    "name": "板妹早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福星里",
+    "est_year": 2024,
+    "market_pop": 2896,
+    "market_w": 1672,
+    "pop_5min": 2515
+   },
+   {
+    "key": "F036",
+    "name": "小稻田早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "維新里",
+    "est_year": null,
+    "market_pop": 2825,
+    "market_w": 1629,
+    "pop_5min": 1036
+   },
+   {
+    "key": "F081",
+    "name": "瑞麟美而美",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "福星里",
+    "est_year": null,
+    "market_pop": 2567,
+    "market_w": 1467,
+    "pop_5min": 2780
+   },
+   {
+    "key": "F086",
+    "name": "盈丰早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "文山里",
+    "est_year": 2017,
+    "market_pop": 2546,
+    "market_w": 1440,
+    "pop_5min": 1615
+   },
+   {
+    "key": "F080",
+    "name": "瑞麟美而美",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "維新里",
+    "est_year": null,
+    "market_pop": 1990,
+    "market_w": 1152,
+    "pop_5min": 1427
+   },
+   {
+    "key": "F049",
+    "name": "弘爺漢堡",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "水源里",
+    "est_year": 2003,
+    "market_pop": 1916,
+    "market_w": 1107,
+    "pop_5min": 1514
+   },
+   {
+    "key": "F132",
+    "name": "麥當勞 苗栗家樂福中心店",
+    "brand": "麥當勞",
+    "stype": "速食早餐",
+    "chain": "是",
+    "village": "文聖里",
+    "est_year": 2025,
+    "market_pop": 1832,
+    "market_w": 1039,
+    "pop_5min": 233
+   },
+   {
+    "key": "F044",
+    "name": "弘爺漢堡",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "文山里",
+    "est_year": 2021,
+    "market_pop": 1800,
+    "market_w": 974,
+    "pop_5min": 2772
+   },
+   {
+    "key": "F068",
+    "name": "巧沛東方美",
+    "brand": "東方美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "中苗里",
+    "est_year": 2001,
+    "market_pop": 1712,
+    "market_w": 978,
+    "pop_5min": 1837
+   },
+   {
+    "key": "F073",
+    "name": "永和豆漿大王",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "嘉盛里",
+    "est_year": 2014,
+    "market_pop": 1679,
+    "market_w": 967,
+    "pop_5min": 1211
+   },
+   {
+    "key": "F065",
+    "name": "晨間廚房早午餐苗栗文山店",
+    "brand": "晨間廚房",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "文山里",
+    "est_year": 2019,
+    "market_pop": 1641,
+    "market_w": 921,
+    "pop_5min": 1712
+   },
+   {
+    "key": "F125",
+    "name": "香初早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福安里",
+    "est_year": 2020,
+    "market_pop": 1494,
+    "market_w": 861,
+    "pop_5min": 2991
+   },
+   {
+    "key": "F129",
+    "name": "麥味登 苗栗中華店",
+    "brand": "麥味登",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "福星里",
+    "est_year": 2025,
+    "market_pop": 1444,
+    "market_w": 832,
+    "pop_5min": 2118
+   },
+   {
+    "key": "F011",
+    "name": "傅媽媽早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "高苗里",
+    "est_year": null,
+    "market_pop": 1400,
+    "market_w": 808,
+    "pop_5min": 703
+   },
+   {
+    "key": "F004",
+    "name": "TOOS早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2023,
+    "market_pop": 1353,
+    "market_w": 770,
+    "pop_5min": 1858
+   },
+   {
+    "key": "F098",
+    "name": "美天美中西複合式早餐",
+    "brand": "美天美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "高苗里",
+    "est_year": null,
+    "market_pop": 1336,
+    "market_w": 766,
+    "pop_5min": 1208
+   },
+   {
+    "key": "F102",
+    "name": "美而美早餐勝利店",
+    "brand": "美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "勝利里",
+    "est_year": 2017,
+    "market_pop": 1301,
+    "market_w": 753,
+    "pop_5min": 1181
+   },
+   {
+    "key": "F084",
+    "name": "瑞麟美而美早餐店",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "北苗里",
+    "est_year": 2012,
+    "market_pop": 1235,
+    "market_w": 680,
+    "pop_5min": 2410
+   },
+   {
+    "key": "F030",
+    "name": "大力酥皮蛋餅",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "清華里",
+    "est_year": 2026,
+    "market_pop": 1173,
+    "market_w": 677,
+    "pop_5min": 1882
+   },
+   {
+    "key": "F123",
+    "name": "食光",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2025,
+    "market_pop": 1163,
+    "market_w": 661,
+    "pop_5min": 3017
+   },
+   {
+    "key": "F061",
+    "name": "日安晨光早午餐Bonjour",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2022,
+    "market_pop": 1144,
+    "market_w": 659,
+    "pop_5min": 2496
+   },
+   {
+    "key": "F087",
+    "name": "益大早點",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "維新里",
+    "est_year": null,
+    "market_pop": 1136,
+    "market_w": 656,
+    "pop_5min": 2182
+   },
+   {
+    "key": "F052",
+    "name": "弘爺漢堡 嘉盛店",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "嘉盛里",
+    "est_year": 2020,
+    "market_pop": 1120,
+    "market_w": 651,
+    "pop_5min": 2311
+   },
+   {
+    "key": "F082",
+    "name": "瑞麟美而美中正店",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "中苗里",
+    "est_year": 2001,
+    "market_pop": 1113,
+    "market_w": 640,
+    "pop_5min": 2999
+   },
+   {
+    "key": "F008",
+    "name": "三姊妹早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": null,
+    "market_pop": 1098,
+    "market_w": 634,
+    "pop_5min": 2408
+   },
+   {
+    "key": "F060",
+    "name": "新英美而美",
+    "brand": "新英美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "南勢里",
+    "est_year": null,
+    "market_pop": 1060,
+    "market_w": 616,
+    "pop_5min": 609
+   },
+   {
+    "key": "F100",
+    "name": "美而梅早餐店",
+    "brand": "美而梅",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "北苗里",
+    "est_year": 2001,
+    "market_pop": 1029,
+    "market_w": 575,
+    "pop_5min": 2560
+   },
+   {
+    "key": "F062",
+    "name": "早安山丘苗栗中華店",
+    "brand": "早安山丘",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "福安里",
+    "est_year": 2025,
+    "market_pop": 1029,
+    "market_w": 591,
+    "pop_5min": 2196
+   },
+   {
+    "key": "F095",
+    "name": "美加美早午餐店",
+    "brand": "美加美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "大同里",
+    "est_year": 1991,
+    "market_pop": 997,
+    "market_w": 576,
+    "pop_5min": 2503
+   },
+   {
+    "key": "F094",
+    "name": "緣生緣漢堡",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "嘉盛里",
+    "est_year": 1999,
+    "market_pop": 969,
+    "market_w": 562,
+    "pop_5min": 1844
+   },
+   {
+    "key": "F000",
+    "name": "103幸福早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福星里",
+    "est_year": null,
+    "market_pop": 919,
+    "market_w": 531,
+    "pop_5min": 2788
+   },
+   {
+    "key": "F028",
+    "name": "城市漢堡 苗栗中正店",
+    "brand": "城市漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "青苗里",
+    "est_year": 2019,
+    "market_pop": 824,
+    "market_w": 473,
+    "pop_5min": 3170
+   },
+   {
+    "key": "F112",
+    "name": "買堡早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2022,
+    "market_pop": 816,
+    "market_w": 467,
+    "pop_5min": 1325
+   },
+   {
+    "key": "F083",
+    "name": "瑞麟美而美",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "北苗里",
+    "est_year": 2015,
+    "market_pop": 774,
+    "market_w": 427,
+    "pop_5min": 1901
+   },
+   {
+    "key": "F003",
+    "name": "MieLu咩嚕早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福星里",
+    "est_year": 2022,
+    "market_pop": 772,
+    "market_w": 443,
+    "pop_5min": 2261
+   },
+   {
+    "key": "F048",
+    "name": "弘爺漢堡",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "福安里",
+    "est_year": 2026,
+    "market_pop": 732,
+    "market_w": 420,
+    "pop_5min": 2581
+   },
+   {
+    "key": "F021",
+    "name": "吉得飽早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2007,
+    "market_pop": 703,
+    "market_w": 395,
+    "pop_5min": 1400
+   },
+   {
+    "key": "F135",
+    "name": "龍川早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2026,
+    "market_pop": 673,
+    "market_w": 378,
+    "pop_5min": 1982
+   },
+   {
+    "key": "F103",
+    "name": "老王燒餅鋪",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "綠苗里",
+    "est_year": null,
+    "market_pop": 639,
+    "market_w": 369,
+    "pop_5min": 2906
+   },
+   {
+    "key": "F089",
+    "name": "祥禾煎包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "嘉盛里",
+    "est_year": null,
+    "market_pop": 612,
+    "market_w": 357,
+    "pop_5min": 413
+   },
+   {
+    "key": "F088",
+    "name": "石一籠湯包 苗栗為公店",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "清華里",
+    "est_year": 2023,
+    "market_pop": 602,
+    "market_w": 349,
+    "pop_5min": 2364
+   },
+   {
+    "key": "F092",
+    "name": "紅蕃茄早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "水源里",
+    "est_year": 2017,
+    "market_pop": 597,
+    "market_w": 347,
+    "pop_5min": 1170
+   },
+   {
+    "key": "F076",
+    "name": "渼津早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "文山里",
+    "est_year": 2013,
+    "market_pop": 594,
+    "market_w": 335,
+    "pop_5min": 1980
+   },
+   {
+    "key": "F118",
+    "name": "阿米姐客家米食",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "高苗里",
+    "est_year": 2022,
+    "market_pop": 585,
+    "market_w": 336,
+    "pop_5min": 2977
+   },
+   {
+    "key": "F077",
+    "name": "漢堡小姐Miss Hambur",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2023,
+    "market_pop": 572,
+    "market_w": 322,
+    "pop_5min": 2485
+   },
+   {
+    "key": "F078",
+    "name": "瑞麟美而美",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": null,
+    "market_pop": 551,
+    "market_w": 316,
+    "pop_5min": 1315
+   },
+   {
+    "key": "F026",
+    "name": "喜司特中西式早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2015,
+    "market_pop": 541,
+    "market_w": 304,
+    "pop_5min": 2973
+   },
+   {
+    "key": "F124",
+    "name": "饗食早餐坊",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "恭敬里",
+    "est_year": 2011,
+    "market_pop": 515,
+    "market_w": 300,
+    "pop_5min": 1703
+   },
+   {
+    "key": "F009",
+    "name": "上海灘早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "維新里",
+    "est_year": 1996,
+    "market_pop": 513,
+    "market_w": 298,
+    "pop_5min": 1445
+   },
+   {
+    "key": "F107",
+    "name": "苗栗老伯母 傳統客家早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福星里",
+    "est_year": null,
+    "market_pop": 510,
+    "market_w": 295,
+    "pop_5min": 2196
+   },
+   {
+    "key": "F106",
+    "name": "苗栗果樂蔬食 素食早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2001,
+    "market_pop": 495,
+    "market_w": 276,
+    "pop_5min": 3182
+   },
+   {
+    "key": "F126",
+    "name": "魚兒早餐吧",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": null,
+    "market_pop": 489,
+    "market_w": 282,
+    "pop_5min": 1533
+   },
+   {
+    "key": "F070",
+    "name": "栗鄉糯米飯",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "玉苗里",
+    "est_year": 2012,
+    "market_pop": 483,
+    "market_w": 279,
+    "pop_5min": 3085
+   },
+   {
+    "key": "F096",
+    "name": "美又美早餐店",
+    "brand": "美又美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": null,
+    "market_pop": 471,
+    "market_w": 273,
+    "pop_5min": 74
+   },
+   {
+    "key": "F131",
+    "name": "麥町吐司",
+    "brand": "麥町吐司",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2022,
+    "market_pop": 466,
+    "market_w": 269,
+    "pop_5min": 1541
+   },
+   {
+    "key": "F047",
+    "name": "弘爺漢堡",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2015,
+    "market_pop": 465,
+    "market_w": 269,
+    "pop_5min": 1769
+   },
+   {
+    "key": "F099",
+    "name": "上林美好美",
+    "brand": "美好美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2001,
+    "market_pop": 450,
+    "market_w": 259,
+    "pop_5min": 1736
+   },
+   {
+    "key": "F057",
+    "name": "拉亞漢堡 苗栗育賢",
+    "brand": "拉亞漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "北苗里",
+    "est_year": 2023,
+    "market_pop": 450,
+    "market_w": 253,
+    "pop_5min": 1278
+   },
+   {
+    "key": "F031",
+    "name": "大胖子早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "嘉盛里",
+    "est_year": 2022,
+    "market_pop": 439,
+    "market_w": 254,
+    "pop_5min": 2233
+   },
+   {
+    "key": "F043",
+    "name": "廣和小籠包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2022,
+    "market_pop": 438,
+    "market_w": 244,
+    "pop_5min": 1288
+   },
+   {
+    "key": "F022",
+    "name": "吉水煎包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2026,
+    "market_pop": 436,
+    "market_w": 250,
+    "pop_5min": 1757
+   },
+   {
+    "key": "F020",
+    "name": "台北永和豆漿",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2005,
+    "market_pop": 413,
+    "market_w": 236,
+    "pop_5min": 2466
+   },
+   {
+    "key": "F074",
+    "name": "永和黑豆漿",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "勝利里",
+    "est_year": 2019,
+    "market_pop": 406,
+    "market_w": 235,
+    "pop_5min": 1705
+   },
+   {
+    "key": "F027",
+    "name": "坐唄 早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "恭敬里",
+    "est_year": 2018,
+    "market_pop": 401,
+    "market_w": 232,
+    "pop_5min": 1147
+   },
+   {
+    "key": "F029",
+    "name": "CityBurger城市漢堡",
+    "brand": "城市漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2008,
+    "market_pop": 388,
+    "market_w": 222,
+    "pop_5min": 2409
+   },
+   {
+    "key": "F121",
+    "name": "露比樂食早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "新苗里",
+    "est_year": null,
+    "market_pop": 371,
+    "market_w": 216,
+    "pop_5min": 2178
+   },
+   {
+    "key": "F114",
+    "name": "鄉村早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "清華里",
+    "est_year": 2012,
+    "market_pop": 366,
+    "market_w": 210,
+    "pop_5min": 2236
+   },
+   {
+    "key": "F119",
+    "name": "陽光早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "恭敬里",
+    "est_year": 2011,
+    "market_pop": 350,
+    "market_w": 202,
+    "pop_5min": 1269
+   },
+   {
+    "key": "F066",
+    "name": "朝日三明治",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": null,
+    "market_pop": 347,
+    "market_w": 192,
+    "pop_5min": 1629
+   },
+   {
+    "key": "F050",
+    "name": "弘爺漢堡",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "清華里",
+    "est_year": 2020,
+    "market_pop": 339,
+    "market_w": 196,
+    "pop_5min": 2962
+   },
+   {
+    "key": "F104",
+    "name": "苒食早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "勝利里",
+    "est_year": 2025,
+    "market_pop": 317,
+    "market_w": 185,
+    "pop_5min": 1762
+   },
+   {
+    "key": "F014",
+    "name": "初玖早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2001,
+    "market_pop": 314,
+    "market_w": 177,
+    "pop_5min": 2622
+   },
+   {
+    "key": "F035",
+    "name": "小木屋水晶餃",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "新苗里",
+    "est_year": 2005,
+    "market_pop": 311,
+    "market_w": 183,
+    "pop_5min": 2892
+   },
+   {
+    "key": "F127",
+    "name": "麗華早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2023,
+    "market_pop": 309,
+    "market_w": 177,
+    "pop_5min": 1979
+   },
+   {
+    "key": "F105",
+    "name": "苗栗市集可吉早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2003,
+    "market_pop": 301,
+    "market_w": 173,
+    "pop_5min": 2518
+   },
+   {
+    "key": "F133",
+    "name": "麥當勞 苗栗光復店",
+    "brand": "麥當勞",
+    "stype": "速食早餐",
+    "chain": "是",
+    "village": "高苗里",
+    "est_year": null,
+    "market_pop": 297,
+    "market_w": 174,
+    "pop_5min": 2587
+   },
+   {
+    "key": "F015",
+    "name": "加卡加早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2022,
+    "market_pop": 284,
+    "market_w": 162,
+    "pop_5min": 3058
+   },
+   {
+    "key": "F130",
+    "name": "麥味登 苗栗中山店",
+    "brand": "麥味登",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "中苗里",
+    "est_year": 2016,
+    "market_pop": 282,
+    "market_w": 159,
+    "pop_5min": 2126
+   },
+   {
+    "key": "F134",
+    "name": "麥當勞 苗栗中山店",
+    "brand": "麥當勞",
+    "stype": "速食早餐",
+    "chain": "是",
+    "village": "青苗里",
+    "est_year": 1999,
+    "market_pop": 281,
+    "market_w": 160,
+    "pop_5min": 2308
+   },
+   {
+    "key": "F012",
+    "name": "傳香飯糰",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2023,
+    "market_pop": 275,
+    "market_w": 159,
+    "pop_5min": 2194
+   },
+   {
+    "key": "F113",
+    "name": "賴早點",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2002,
+    "market_pop": 275,
+    "market_w": 151,
+    "pop_5min": 2438
+   },
+   {
+    "key": "F042",
+    "name": "幸福晨食",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "文山里",
+    "est_year": 2017,
+    "market_pop": 272,
+    "market_w": 146,
+    "pop_5min": 2618
+   },
+   {
+    "key": "F056",
+    "name": "拉亞漢堡 苗栗玉清",
+    "brand": "拉亞漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": null,
+    "market_pop": 267,
+    "market_w": 149,
+    "pop_5min": 1111
+   },
+   {
+    "key": "F034",
+    "name": "宜華蛋餅苗栗正發店",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "文山里",
+    "est_year": 2023,
+    "market_pop": 243,
+    "market_w": 131,
+    "pop_5min": 2798
+   },
+   {
+    "key": "F115",
+    "name": "銅鑼蛋餅煎包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "玉苗里",
+    "est_year": 2013,
+    "market_pop": 242,
+    "market_w": 139,
+    "pop_5min": 3250
+   },
+   {
+    "key": "F120",
+    "name": "雞蛋花早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "玉苗里",
+    "est_year": 2015,
+    "market_pop": 234,
+    "market_w": 135,
+    "pop_5min": 2781
+   },
+   {
+    "key": "F108",
+    "name": "萬家鄉早餐店",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2015,
+    "market_pop": 230,
+    "market_w": 133,
+    "pop_5min": 2099
+   },
+   {
+    "key": "F001",
+    "name": "260早餐坊",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2011,
+    "market_pop": 218,
+    "market_w": 123,
+    "pop_5min": 1455
+   },
+   {
+    "key": "F091",
+    "name": "第凡內早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2021,
+    "market_pop": 213,
+    "market_w": 120,
+    "pop_5min": 2905
+   },
+   {
+    "key": "F005",
+    "name": "apple203brunch",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "勝利里",
+    "est_year": 2026,
+    "market_pop": 206,
+    "market_w": 120,
+    "pop_5min": 1986
+   },
+   {
+    "key": "F055",
+    "name": "拉亞漢堡 苗栗至公",
+    "brand": "拉亞漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2009,
+    "market_pop": 186,
+    "market_w": 106,
+    "pop_5min": 1737
+   },
+   {
+    "key": "F085",
+    "name": "田園早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2022,
+    "market_pop": 184,
+    "market_w": 105,
+    "pop_5min": 2018
+   },
+   {
+    "key": "F117",
+    "name": "阿富水煎包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "大同里",
+    "est_year": 2019,
+    "market_pop": 184,
+    "market_w": 107,
+    "pop_5min": 3157
+   },
+   {
+    "key": "F090",
+    "name": "第一佳水晶餃",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "新苗里",
+    "est_year": 2013,
+    "market_pop": 178,
+    "market_w": 104,
+    "pop_5min": 2572
+   },
+   {
+    "key": "F116",
+    "name": "阿丹早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "綠苗里",
+    "est_year": 2018,
+    "market_pop": 176,
+    "market_w": 103,
+    "pop_5min": 2713
+   },
+   {
+    "key": "F017",
+    "name": "北苗永和豆漿",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2013,
+    "market_pop": 168,
+    "market_w": 98,
+    "pop_5min": 1865
+   },
+   {
+    "key": "F111",
+    "name": "貓貍早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2012,
+    "market_pop": 163,
+    "market_w": 94,
+    "pop_5min": 3106
+   },
+   {
+    "key": "F101",
+    "name": "美而美漢堡店",
+    "brand": "美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "高苗里",
+    "est_year": 2015,
+    "market_pop": 157,
+    "market_w": 92,
+    "pop_5min": 1936
+   },
+   {
+    "key": "F013",
+    "name": "優的早餐坊",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "高苗里",
+    "est_year": 2004,
+    "market_pop": 148,
+    "market_w": 86,
+    "pop_5min": 1465
+   },
+   {
+    "key": "F063",
+    "name": "早餐小貨車",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": 2012,
+    "market_pop": 141,
+    "market_w": 81,
+    "pop_5min": 1249
+   },
+   {
+    "key": "F051",
+    "name": "Hong Ya Hamburg",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": 2015,
+    "market_pop": 132,
+    "market_w": 77,
+    "pop_5min": 1808
+   },
+   {
+    "key": "F033",
+    "name": "大遠東豆漿大王",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "清華里",
+    "est_year": 1984,
+    "market_pop": 127,
+    "market_w": 73,
+    "pop_5min": 2329
+   },
+   {
+    "key": "F097",
+    "name": "美味霖複合式早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2005,
+    "market_pop": 117,
+    "market_w": 66,
+    "pop_5min": 1896
+   },
+   {
+    "key": "F019",
+    "name": "厚食早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "建功里",
+    "est_year": 2022,
+    "market_pop": 107,
+    "market_w": 61,
+    "pop_5min": 1694
+   },
+   {
+    "key": "F054",
+    "name": "拉亞漢堡 苗栗中正",
+    "brand": "拉亞漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": 2018,
+    "market_pop": 105,
+    "market_w": 61,
+    "pop_5min": 1828
+   },
+   {
+    "key": "F071",
+    "name": "校園早點",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": null,
+    "market_pop": 93,
+    "market_w": 53,
+    "pop_5min": 1324
+   },
+   {
+    "key": "F038",
+    "name": "尖豐小籠湯包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2024,
+    "market_pop": 90,
+    "market_w": 52,
+    "pop_5min": 1377
+   },
+   {
+    "key": "F045",
+    "name": "弘爺漢堡",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "青苗里",
+    "est_year": 2025,
+    "market_pop": 80,
+    "market_w": 45,
+    "pop_5min": 3283
+   },
+   {
+    "key": "F059",
+    "name": "插電貓元氣早餐屋",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2008,
+    "market_pop": 62,
+    "market_w": 36,
+    "pop_5min": 2289
+   },
+   {
+    "key": "F072",
+    "name": "永和豆漿",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "恭敬里",
+    "est_year": 2018,
+    "market_pop": 61,
+    "market_w": 35,
+    "pop_5min": 1520
+   },
+   {
+    "key": "F025",
+    "name": "品今鼎早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "清華里",
+    "est_year": 2012,
+    "market_pop": 53,
+    "market_w": 31,
+    "pop_5min": 1623
+   },
+   {
+    "key": "F037",
+    "name": "尖山小籠湯包",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2016,
+    "market_pop": 49,
+    "market_w": 28,
+    "pop_5min": 1899
+   },
+   {
+    "key": "F058",
+    "name": "拉多維亞漢堡",
+    "brand": "拉多維亞",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "北苗里",
+    "est_year": 2014,
+    "market_pop": 34,
+    "market_w": 19,
+    "pop_5min": 1996
+   },
+   {
+    "key": "F007",
+    "name": "一口香餡餅",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "上苗里",
+    "est_year": 2025,
+    "market_pop": 30,
+    "market_w": 18,
+    "pop_5min": 1775
+   },
+   {
+    "key": "F023",
+    "name": "呷尚宝 早餐店",
+    "brand": "呷尚寶",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "福麗里",
+    "est_year": 2011,
+    "market_pop": 30,
+    "market_w": 17,
+    "pop_5min": 1392
+   },
+   {
+    "key": "F079",
+    "name": "瑞麟美而美",
+    "brand": "瑞麟美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": 2021,
+    "market_pop": 22,
+    "market_w": 13,
+    "pop_5min": 1633
+   },
+   {
+    "key": "F128",
+    "name": "麥味登 苗栗南苗店",
+    "brand": "麥味登",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": 2013,
+    "market_pop": 18,
+    "market_w": 10,
+    "pop_5min": 1207
+   },
+   {
+    "key": "F064",
+    "name": "春日早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2020,
+    "market_pop": 18,
+    "market_w": 10,
+    "pop_5min": 1741
+   },
+   {
+    "key": "F093",
+    "name": "紅雅早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2007,
+    "market_pop": 18,
+    "market_w": 10,
+    "pop_5min": 1354
+   },
+   {
+    "key": "F040",
+    "name": "巨林美而美",
+    "brand": "巨林美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "恭敬里",
+    "est_year": 2022,
+    "market_pop": 3,
+    "market_w": 2,
+    "pop_5min": 1164
+   },
+   {
+    "key": "F016",
+    "name": "北苗二家合",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "北苗里",
+    "est_year": null,
+    "market_pop": 2,
+    "market_w": 1,
+    "pop_5min": 909
+   },
+   {
+    "key": "F039",
+    "name": "巨林美而美",
+    "brand": "巨林美而美",
+    "stype": "美而美系",
+    "chain": "是",
+    "village": "綠苗里",
+    "est_year": 1995,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2713
+   },
+   {
+    "key": "F046",
+    "name": "Hong Ya Hamburg",
+    "brand": "弘爺漢堡",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "青苗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2289
+   },
+   {
+    "key": "F041",
+    "name": "市場桂枝豆漿店",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "綠苗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 3157
+   },
+   {
+    "key": "F002",
+    "name": "6好飯糰 Liu Hao",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "福麗里",
+    "est_year": 2018,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 1896
+   },
+   {
+    "key": "F018",
+    "name": "南苗三姊妹早餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "綠苗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 3157
+   },
+   {
+    "key": "F053",
+    "name": "我家飯糰",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2289
+   },
+   {
+    "key": "F006",
+    "name": "一二三明治",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "玉苗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 3157
+   },
+   {
+    "key": "F122",
+    "name": "飛翔西式早午餐",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "勝利里",
+    "est_year": 2020,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 1703
+   },
+   {
+    "key": "F024",
+    "name": "呷尚寶",
+    "brand": "呷尚寶",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "建功里",
+    "est_year": 2008,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2409
+   },
+   {
+    "key": "F010",
+    "name": "中苗永和豆漿",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2026,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 3106
+   },
+   {
+    "key": "F067",
+    "name": "李記腸粉",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "青苗里",
+    "est_year": 2025,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 3106
+   },
+   {
+    "key": "F109",
+    "name": "蕃茄村苗栗為公店",
+    "brand": "蕃茄村",
+    "stype": "連鎖早餐",
+    "chain": "是",
+    "village": "清華里",
+    "est_year": 2015,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2236
+   },
+   {
+    "key": "F075",
+    "name": "油餅加蛋",
+    "brand": "",
+    "stype": "中式早點",
+    "chain": "否",
+    "village": "綠苗里",
+    "est_year": 2024,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2977
+   },
+   {
+    "key": "F032",
+    "name": "大豪複合式早午餐Dahao",
+    "brand": "",
+    "stype": "獨立早餐",
+    "chain": "否",
+    "village": "福安里",
+    "est_year": 2025,
+    "market_pop": 0,
+    "market_w": 0,
+    "pop_5min": 2196
+   }
+  ],
+  "bands": [
+   3,
+   5,
+   10
+  ],
+  "garbage": {
+   "street": {
+    "n": 114,
+    "bf": {
+     "rho": 0.514,
+     "p": 0.0,
+     "partial_biz": 0.184,
+     "p_partial": 0.0501,
+     "rho_precise": 0.47,
+     "p_precise": 0.0
+    },
+    "dr": {
+     "rho": 0.398,
+     "p": 0.0,
+     "partial_biz": 0.081,
+     "p_partial": 0.3899,
+     "rho_precise": 0.436,
+     "p_precise": 0.0
+    },
+    "cv": {
+     "rho": 0.456,
+     "p": 0.0,
+     "partial_biz": 0.244,
+     "p_partial": 0.0088,
+     "rho_precise": 0.447,
+     "p_precise": 0.0
+    },
+    "flow": {
+     "rho": 0.223,
+     "p": 0.0172
+    },
+    "bf_vs_flow": {
+     "rho": 0.351,
+     "p": 0.0001
+    }
+   },
+   "corridor": [
+    {
+     "corridor": "早餐軸線",
+     "n": 12,
+     "km": 15.368027321348755,
+     "hs": 33.0,
+     "biz": 1858.0,
+     "hs_per_km": 2.15,
+     "biz_per_km": 120.9,
+     "hs_per_100biz": 1.78
+    },
+    {
+     "corridor": "有早餐店",
+     "n": 40,
+     "km": 55.52270032675744,
+     "hs": 82.0,
+     "biz": 2297.0,
+     "hs_per_km": 1.48,
+     "biz_per_km": 41.4,
+     "hs_per_100biz": 3.57
+    },
+    {
+     "corridor": "無早餐店",
+     "n": 62,
+     "km": 87.15161168697573,
+     "hs": 30.0,
+     "biz": 436.0,
+     "hs_per_km": 0.34,
+     "biz_per_km": 5.0,
+     "hs_per_100biz": 6.88
+    }
+   ],
+   "grid": {
+    "n": 674,
+    "rho_bf": 0.292,
+    "p_bf": 0.0,
+    "base": {
+     "dp": {
+      "irr": 2.51,
+      "lo": 1.9,
+      "hi": 3.31,
+      "p": 0.0
+     },
+     "biz": {
+      "irr": 1.01,
+      "lo": 0.8,
+      "hi": 1.27,
+      "p": 0.9507
+     },
+     "flow": {
+      "irr": 1.02,
+      "lo": 0.88,
+      "hi": 1.18,
+      "p": 0.7968
+     },
+     "aic": 446.9
+    },
+    "bf": {
+     "bf": {
+      "irr": 0.93,
+      "lo": 0.58,
+      "hi": 1.48,
+      "p": 0.7505
+     },
+     "dp": {
+      "irr": 2.51,
+      "lo": 1.9,
+      "hi": 3.31,
+      "p": 0.0
+     },
+     "biz": {
+      "irr": 1.03,
+      "lo": 0.79,
+      "hi": 1.33,
+      "p": 0.8427
+     },
+     "flow": {
+      "irr": 1.02,
+      "lo": 0.88,
+      "hi": 1.18,
+      "p": 0.7897
+     },
+     "aic": 448.8
+    },
+    "dr": {
+     "dr": {
+      "irr": 1.17,
+      "lo": 0.69,
+      "hi": 1.97,
+      "p": 0.5663
+     },
+     "dp": {
+      "irr": 2.54,
+      "lo": 1.89,
+      "hi": 3.4,
+      "p": 0.0
+     },
+     "biz": {
+      "irr": 0.98,
+      "lo": 0.76,
+      "hi": 1.28,
+      "p": 0.8981
+     },
+     "flow": {
+      "irr": 1.03,
+      "lo": 0.88,
+      "hi": 1.2,
+      "p": 0.6988
+     },
+     "aic": 446.6
+    },
+    "cv": {
+     "cv": {
+      "irr": 0.48,
+      "lo": null,
+      "hi": null,
+      "p": null
+     },
+     "dp": {
+      "irr": 2.48,
+      "lo": null,
+      "hi": null,
+      "p": null
+     },
+     "biz": {
+      "irr": 1.05,
+      "lo": null,
+      "hi": null,
+      "p": null
+     },
+     "flow": {
+      "irr": 1.04,
+      "lo": null,
+      "hi": null,
+      "p": null
+     },
+     "aic": 445.7
+    }
+   },
+   "casecontrol": {
+    "all": {
+     "bf": {
+      "or_": 1.34,
+      "lo": 0.81,
+      "hi": 2.19,
+      "p": 0.2508,
+      "case_any": 60.4,
+      "ctrl_any": 56.4
+     },
+     "dr": {
+      "or_": 1.35,
+      "lo": 0.88,
+      "hi": 2.06,
+      "p": 0.1639,
+      "case_any": 30.2,
+      "ctrl_any": 27.6
+     },
+     "cv": {
+      "or_": 1.26,
+      "lo": 0.65,
+      "hi": 2.44,
+      "p": 0.4958,
+      "case_any": 34.4,
+      "ctrl_any": 33.9
+     }
+    },
+    "precise": {
+     "bf": {
+      "or_": 1.07,
+      "lo": 0.57,
+      "hi": 2.01,
+      "p": 0.8414,
+      "case_any": 69.8,
+      "ctrl_any": 56.4
+     },
+     "dr": {
+      "or_": 1.25,
+      "lo": 0.77,
+      "hi": 2.04,
+      "p": 0.3711,
+      "case_any": 43.4,
+      "ctrl_any": 27.6
+     },
+     "cv": {
+      "or_": 1.13,
+      "lo": 0.49,
+      "hi": 2.61,
+      "p": 0.7706,
+      "case_any": 41.5,
+      "ctrl_any": 33.9
+     }
+    },
+    "n_all": 96,
+    "n_precise": 53,
+    "radius": 150,
+    "controls": 3000
+   },
+   "generated": "2026-12-03（Asia/Taipei, UTC+8）"
+  }
+ }
+}

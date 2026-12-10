@@ -1,0 +1,29 @@
+/* 苗栗市地圖工作台 元件樣式（摘自 web/studio.css v7，2026-12-09 22:10 Asia/Taipei） */
+.mw{font-family:"Microsoft JhengHei Light","Microsoft JhengHei UI Light","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif;font-weight:300;font-size:14px;line-height:1.7;color:var(--ink)}
+.mw-btn{min-height:36px;padding:0 16px;border:0;border-radius:var(--radius-pill);font:inherit;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.mw-btn.primary{background:var(--accent);color:var(--on-accent);font-weight:700}
+.mw-btn.primary:hover{background:var(--accent-d)}
+.mw-btn.lg{min-height:44px;font-size:15px}
+.mw-btn.secondary{background:var(--surface);box-shadow:inset 0 0 0 1px var(--edge);color:var(--ink)}
+.mw-btn.text{background:none;padding:0 4px;color:var(--accent-d);font-weight:400}
+.mw-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mw-capsule{display:inline-flex;align-items:center;gap:2px;padding:5px 6px 5px 16px;border-radius:var(--radius-pill);background:rgba(255,255,255,.92);box-shadow:var(--shadow-float)}
+.mw-capsule b{font-size:13px;letter-spacing:.08em;color:var(--ink-2);margin-right:6px}
+.mw-tool{height:36px;padding:0 11px;border:0;border-radius:var(--radius-pill);background:none;display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:13px;color:var(--ink);cursor:grab}
+.mw-tool:hover{background:var(--tint)}
+.mw-tool[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);font-weight:700}
+.mw-hint{display:inline-block;padding:4px 12px;border-radius:var(--radius-pill);background:var(--ink);color:#FFFFFF;font-size:12px;font-weight:400}
+.mw-panel{background:var(--surface);border-radius:var(--radius-card);box-shadow:var(--shadow-float);overflow:hidden}
+.mw-panel h2{margin:0;font-size:16px;letter-spacing:.06em;font-weight:700}
+.mw-strip{width:44px;display:flex;flex-direction:column;align-items:center;gap:14px;padding-top:14px}
+.mw-strip span{writing-mode:vertical-rl;font-size:14px;font-weight:700;letter-spacing:.2em}
+.mw-strip .tcu{text-combine-upright:all}
+.mw-card{border-radius:16px;background:var(--paper-hi);box-shadow:0 0 0 1px var(--line);padding:10px 12px}
+.mw-row{display:flex;align-items:center;gap:8px}
+.mw-pill{height:28px;padding:0 10px;border:0;border-radius:var(--radius-pill);background:var(--paper);font:inherit;font-size:12px;font-weight:400;color:var(--ink-2)}
+.mw-dot{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 0 0 1.5px #FFFFFF,0 0 0 3px rgba(255,255,255,.9);flex-shrink:0}
+.mw-legend{display:inline-block;background:rgba(255,255,255,.94);border-radius:16px;box-shadow:var(--shadow-float);padding:12px 14px;font-size:12px;line-height:1.6;min-width:200px}
+.mw-legend h3{margin:0 0 4px;font-size:13px;letter-spacing:.08em}
+.mw-ramp{display:flex;border-radius:4px;overflow:hidden}.mw-ramp i{flex:1;height:8px}
+.mw-muted{color:var(--ink-3);font-weight:400}
+.mw-warn{color:var(--warn);font-weight:400}

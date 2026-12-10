@@ -1,0 +1,3454 @@
+{
+ "generated": "2026-12-01（Asia/Taipei, UTC+8）",
+ "stats": {
+  "n_doorplate_bldg": 25874,
+  "ctl_d_stop_median": 84,
+  "ctl_on_route_pct": 67.5,
+  "ctl_far150_pct": 23.5,
+  "ctl_far300_pct": 7.9,
+  "hs_d_stop_median": 70,
+  "hs_on_route_pct": 78.0,
+  "hs_far150_pct": 15.4,
+  "mw_p": 0.10798096910105583,
+  "n_hs": 91,
+  "ctl_early_pct": 43.8,
+  "hs_early_pct": 37.4,
+  "ctl_fixed400_pct": 35.0,
+  "hs_fixed400_pct": 41.8,
+  "hs_b_weighted_early_pct": 53.9,
+  "hs_b_weighted_onroute_pct": 81.8
+ },
+ "routes": [
+  {
+   "rno": 1,
+   "km": 17.3,
+   "t0": "15:39",
+   "t1": "20:40",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 2,
+   "km": 23.4,
+   "t0": "13:40",
+   "t1": "19:50",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 3,
+   "km": 16.0,
+   "t0": "15:41",
+   "t1": "19:32",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 4,
+   "km": 19.3,
+   "t0": "15:19",
+   "t1": "19:50",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 5,
+   "km": 19.8,
+   "t0": "15:38",
+   "t1": "20:27",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 6,
+   "km": 40.3,
+   "t0": "15:30",
+   "t1": "21:15",
+   "src": "環境部全國垃圾車清運路線查詢網"
+  },
+  {
+   "rno": 7,
+   "km": 20.6,
+   "t0": "15:29",
+   "t1": "20:02",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 8,
+   "km": 18.3,
+   "t0": "15:31",
+   "t1": "19:55",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 9,
+   "km": 25.9,
+   "t0": "15:38",
+   "t1": "19:58",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 10,
+   "km": 20.6,
+   "t0": "15:54",
+   "t1": "20:36",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 11,
+   "km": 26.0,
+   "t0": "15:40",
+   "t1": "20:20",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 12,
+   "km": 20.4,
+   "t0": "15:42",
+   "t1": "19:49",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 13,
+   "km": 28.9,
+   "t0": "15:23",
+   "t1": "19:48",
+   "src": "樂圾通（gup.com.tw）"
+  },
+  {
+   "rno": 14,
+   "km": 21.0,
+   "t0": "15:24",
+   "t1": "19:45",
+   "src": "樂圾通（gup.com.tw）"
+  }
+ ],
+ "n_stops": 871,
+ "stop_conf": {
+  "高": 570,
+  "中": 189,
+  "低": 112
+ },
+ "hs_by_tier": {
+  "B 市民通報": 81,
+  "A 公所認定": 10,
+  "C 新聞報導": 5
+ },
+ "hs_by_type": {
+  "沿線型": 77,
+  "服務缺口型": 11,
+  "集中產生型（市場）": 4,
+  "外來傾倒型": 4
+ },
+ "hs_by_wtype": {
+  "家戶垃圾包": 86,
+  "大型廢棄物": 7,
+  "營建／裝潢廢棄物": 3
+ },
+ "unlocated": [
+  {
+   "name": "中正路俊邦保全對面",
+   "tier": "A 公所認定",
+   "how": "公開資料查無俊邦保全地址，未定位"
+  },
+  {
+   "name": "嘉新江屋伙房",
+   "tier": "A 公所認定",
+   "how": "公開資料查無江屋伙房位置，未定位"
+  },
+  {
+   "name": "嘉盛東路橋頭",
+   "tier": "A 公所認定",
+   "how": "OSM：東路橋（嘉盛里）"
+  }
+ ],
+ "b_reports": 155,
+ "b_clusters": 81,
+ "b_timewords": {
+  "清晨／一早": 9,
+  "夜間": 7,
+  "假日／停收日": 11,
+  "長期反覆": 63
+ },
+ "b_by_year": {
+  "108": 1,
+  "109": 2,
+  "110": 11,
+  "111": 18,
+  "112": 23,
+  "113": 29,
+  "114": 41,
+  "115": 30
+ },
+ "top_hotspots": [
+  {
+   "hid": "H010",
+   "name": "玉華里復興路四段136號",
+   "n_reports": 38,
+   "first": "111/08/19",
+   "last": "115/11/30",
+   "htype": "沿線型",
+   "d_stop_m": 26.0,
+   "near_route": "路線3",
+   "stop_time": "16:37"
+  },
+  {
+   "hid": "H031",
+   "name": "清華里篤誠街7號",
+   "n_reports": 8,
+   "first": "109/12/25",
+   "last": "114/10/19",
+   "htype": "沿線型",
+   "d_stop_m": 57.0,
+   "near_route": "路線5",
+   "stop_time": "16:08"
+  },
+  {
+   "hid": "H026",
+   "name": "莊敬街43號附近",
+   "n_reports": 6,
+   "first": "114/03/30",
+   "last": "114/12/29",
+   "htype": "沿線型",
+   "d_stop_m": 32.0,
+   "near_route": "路線8",
+   "stop_time": "17:50"
+  },
+  {
+   "hid": "H030",
+   "name": "水源里陽明72號前、73號斜前方 永信水電行旁空地垃圾聚集處。",
+   "n_reports": 6,
+   "first": "113/12/12",
+   "last": "114/11/10",
+   "htype": "服務缺口型",
+   "d_stop_m": 282.0,
+   "near_route": "路線12",
+   "stop_time": "16:30"
+  },
+  {
+   "hid": "H020",
+   "name": "北苗里義民街19號",
+   "n_reports": 5,
+   "first": "112/03/13",
+   "last": "115/07/12",
+   "htype": "集中產生型（市場）",
+   "d_stop_m": 100.0,
+   "near_route": "路線1",
+   "stop_time": "19:14"
+  },
+  {
+   "hid": "H049",
+   "name": "育英街53巷24號",
+   "n_reports": 3,
+   "first": "111/09/18",
+   "last": "113/11/08",
+   "htype": "服務缺口型",
+   "d_stop_m": 208.0,
+   "near_route": "路線3",
+   "stop_time": "18:45"
+  },
+  {
+   "hid": "H061",
+   "name": "文山里8鄰文發路157-5號(幸福空間華廈)前文發路路邊",
+   "n_reports": 3,
+   "first": "110/11/07",
+   "last": "112/10/18",
+   "htype": "沿線型",
+   "d_stop_m": 135.0,
+   "near_route": "路線6",
+   "stop_time": "18:45"
+  },
+  {
+   "hid": "H024",
+   "name": "民族路159巷3號（前方路燈）",
+   "n_reports": 2,
+   "first": "114/12/12",
+   "last": "115/02/09",
+   "htype": "沿線型",
+   "d_stop_m": 29.0,
+   "near_route": "路線8",
+   "stop_time": "16:11"
+  },
+  {
+   "hid": "H028",
+   "name": "360中正路1415號旁小巷口(肥兒上菜餐廳旁,馮諺奇律師事務所對面",
+   "n_reports": 2,
+   "first": "114/08/27",
+   "last": "114/11/24",
+   "htype": "沿線型",
+   "d_stop_m": 45.0,
+   "near_route": "路線10",
+   "stop_time": "16:35"
+  },
+  {
+   "hid": "H023",
+   "name": "嘉盛街18號",
+   "n_reports": 2,
+   "first": "113/05/29",
+   "last": "115/02/19",
+   "htype": "沿線型",
+   "d_stop_m": 38.0,
+   "near_route": "路線4",
+   "stop_time": "19:45"
+  },
+  {
+   "hid": "H063",
+   "name": "育英街53巷67號～69號之間的T字路口處",
+   "n_reports": 2,
+   "first": "112/08/27",
+   "last": "112/09/01",
+   "htype": "沿線型",
+   "d_stop_m": 47.0,
+   "near_route": "路線3",
+   "stop_time": "19:23"
+  },
+  {
+   "hid": "H018",
+   "name": "恭敬路189號對面電桿下方",
+   "n_reports": 2,
+   "first": "115/08/26",
+   "last": "115/08/31",
+   "htype": "沿線型",
+   "d_stop_m": 101.0,
+   "near_route": "路線9",
+   "stop_time": "16:52"
+  }
+ ],
+ "villages": [
+  {
+   "village": "玉清里",
+   "bldg": 741,
+   "d_med": 98,
+   "far150": 27.0,
+   "hs": 4,
+   "hs_reports": 40,
+   "hsA": 0
+  },
+  {
+   "village": "建功里",
+   "bldg": 1290,
+   "d_med": 55,
+   "far150": 7.4,
+   "hs": 13,
+   "hs_reports": 17,
+   "hsA": 2
+  },
+  {
+   "village": "嘉盛里",
+   "bldg": 1237,
+   "d_med": 122,
+   "far150": 36.5,
+   "hs": 8,
+   "hs_reports": 10,
+   "hsA": 1
+  },
+  {
+   "village": "恭敬里",
+   "bldg": 483,
+   "d_med": 70,
+   "far150": 16.1,
+   "hs": 5,
+   "hs_reports": 3,
+   "hsA": 3
+  },
+  {
+   "village": "文山里",
+   "bldg": 1383,
+   "d_med": 79,
+   "far150": 12.4,
+   "hs": 8,
+   "hs_reports": 11,
+   "hsA": 0
+  },
+  {
+   "village": "福麗里",
+   "bldg": 1757,
+   "d_med": 88,
+   "far150": 27.9,
+   "hs": 10,
+   "hs_reports": 11,
+   "hsA": 0
+  },
+  {
+   "village": "勝利里",
+   "bldg": 1261,
+   "d_med": 76,
+   "far150": 17.4,
+   "hs": 6,
+   "hs_reports": 6,
+   "hsA": 1
+  },
+  {
+   "village": "清華里",
+   "bldg": 962,
+   "d_med": 83,
+   "far150": 11.2,
+   "hs": 1,
+   "hs_reports": 8,
+   "hsA": 0
+  },
+  {
+   "village": "福星里",
+   "bldg": 1515,
+   "d_med": 69,
+   "far150": 7.4,
+   "hs": 7,
+   "hs_reports": 7,
+   "hsA": 0
+  },
+  {
+   "village": "嘉新里",
+   "bldg": 906,
+   "d_med": 123,
+   "far150": 29.4,
+   "hs": 5,
+   "hs_reports": 4,
+   "hsA": 1
+  },
+  {
+   "village": "水源里",
+   "bldg": 849,
+   "d_med": 99,
+   "far150": 28.2,
+   "hs": 2,
+   "hs_reports": 6,
+   "hsA": 0
+  },
+  {
+   "village": "北苗里",
+   "bldg": 1784,
+   "d_med": 78,
+   "far150": 16.8,
+   "hs": 1,
+   "hs_reports": 5,
+   "hsA": 0
+  },
+  {
+   "village": "維新里",
+   "bldg": 1322,
+   "d_med": 65,
+   "far150": 13.1,
+   "hs": 3,
+   "hs_reports": 4,
+   "hsA": 0
+  },
+  {
+   "village": "高苗里",
+   "bldg": 1332,
+   "d_med": 132,
+   "far150": 46.7,
+   "hs": 2,
+   "hs_reports": 1,
+   "hsA": 1
+  },
+  {
+   "village": "維祥里",
+   "bldg": 1251,
+   "d_med": 75,
+   "far150": 17.3,
+   "hs": 2,
+   "hs_reports": 3,
+   "hsA": 0
+  },
+  {
+   "village": "新川里",
+   "bldg": 248,
+   "d_med": 593,
+   "far150": 97.6,
+   "hs": 2,
+   "hs_reports": 3,
+   "hsA": 0
+  },
+  {
+   "village": "福安里",
+   "bldg": 982,
+   "d_med": 111,
+   "far150": 34.5,
+   "hs": 3,
+   "hs_reports": 3,
+   "hsA": 0
+  },
+  {
+   "village": "南勢里",
+   "bldg": 754,
+   "d_med": 147,
+   "far150": 48.8,
+   "hs": 2,
+   "hs_reports": 0,
+   "hsA": 1
+  },
+  {
+   "village": "文聖里",
+   "bldg": 1363,
+   "d_med": 145,
+   "far150": 48.7,
+   "hs": 3,
+   "hs_reports": 3,
+   "hsA": 0
+  },
+  {
+   "village": "中苗里",
+   "bldg": 306,
+   "d_med": 47,
+   "far150": 0.3,
+   "hs": 2,
+   "hs_reports": 2,
+   "hsA": 0
+  },
+  {
+   "village": "玉華里",
+   "bldg": 1255,
+   "d_med": 85,
+   "far150": 25.5,
+   "hs": 2,
+   "hs_reports": 2,
+   "hsA": 0
+  },
+  {
+   "village": "大同里",
+   "bldg": 304,
+   "d_med": 50,
+   "far150": 9.5,
+   "hs": 1,
+   "hs_reports": 2,
+   "hsA": 0
+  },
+  {
+   "village": "青苗里",
+   "bldg": 403,
+   "d_med": 40,
+   "far150": 4.5,
+   "hs": 1,
+   "hs_reports": 1,
+   "hsA": 0
+  },
+  {
+   "village": "新苗里",
+   "bldg": 379,
+   "d_med": 49,
+   "far150": 10.0,
+   "hs": 1,
+   "hs_reports": 1,
+   "hsA": 0
+  },
+  {
+   "village": "上苗里",
+   "bldg": 566,
+   "d_med": 61,
+   "far150": 2.5,
+   "hs": 1,
+   "hs_reports": 1,
+   "hsA": 0
+  },
+  {
+   "village": "新英里",
+   "bldg": 582,
+   "d_med": 123,
+   "far150": 40.0,
+   "hs": 1,
+   "hs_reports": 1,
+   "hsA": 0
+  },
+  {
+   "village": "綠苗里",
+   "bldg": 327,
+   "d_med": 75,
+   "far150": 11.6,
+   "hs": 0,
+   "hs_reports": 0,
+   "hsA": 0
+  },
+  {
+   "village": "玉苗里",
+   "bldg": 329,
+   "d_med": 44,
+   "far150": 7.6,
+   "hs": 0,
+   "hs_reports": 0,
+   "hsA": 0
+  }
+ ],
+ "morning": {
+  "iso": [
+   {
+    "iid": "walk-5",
+    "label": "步行 5 分鐘",
+    "area_km2": 1.82
+   },
+   {
+    "iid": "walk-10",
+    "label": "步行 10 分鐘",
+    "area_km2": 6.64
+   },
+   {
+    "iid": "scooter-3",
+    "label": "機車 3 分鐘",
+    "area_km2": 10.61
+   },
+   {
+    "iid": "scooter-5",
+    "label": "機車 5 分鐘",
+    "area_km2": 17.21
+   }
+  ],
+  "compare": {
+   "walk5": {
+    "hs": 19.8,
+    "hs_w": 15.8,
+    "ctl": 16.1
+   },
+   "walk10": {
+    "hs": 59.3,
+    "hs_w": 70.3,
+    "ctl": 55.2
+   },
+   "scooter3": {
+    "hs": 86.8,
+    "hs_w": 89.1,
+    "ctl": 78.7
+   },
+   "scooter5": {
+    "hs": 95.6,
+    "hs_w": 97.0,
+    "ctl": 93.7
+   },
+   "apt_pct_150m": {
+    "hs": 30.2,
+    "ctl": 23.4,
+    "p": 0.008
+   },
+   "t_walk_median": {
+    "hs": 8.5,
+    "ctl": 9.4,
+    "p": 0.128
+   },
+   "t_scooter_median": {
+    "hs": 1.7,
+    "ctl": 1.9,
+    "p": 0.04
+   },
+   "units_150m": {
+    "hs": 312,
+    "ctl": 294
+   }
+  },
+  "crosstab": [
+   {
+    "htype": "外來傾倒型",
+    "機車5分外": 1,
+    "機車5分內": 0
+   },
+   {
+    "htype": "服務缺口型",
+    "機車5分外": 1,
+    "機車5分內": 10
+   },
+   {
+    "htype": "沿線型",
+    "機車5分外": 2,
+    "機車5分內": 73
+   },
+   {
+    "htype": "集中產生型（市場）",
+    "機車5分外": 0,
+    "機車5分內": 4
+   }
+  ],
+  "villages": [
+   {
+    "village": "玉清里",
+    "households": 1036,
+    "pop": 2452,
+    "density": 5894,
+    "work_pct": 63.1,
+    "elderly_pct": 27.1,
+    "child_pct": 9.9,
+    "apt_pct": 28.9,
+    "walk10_pct": 92.3,
+    "scooter5_pct": 100.0,
+    "hs": 3,
+    "reports": 40,
+    "hsA": 0,
+    "rate": 38.61
+   },
+   {
+    "village": "恭敬里",
+    "households": 707,
+    "pop": 1464,
+    "density": 3169,
+    "work_pct": 69.4,
+    "elderly_pct": 22.5,
+    "child_pct": 8.1,
+    "apt_pct": 72.1,
+    "walk10_pct": 82.6,
+    "scooter5_pct": 100.0,
+    "hs": 5,
+    "reports": 3,
+    "hsA": 3,
+    "rate": 16.97
+   },
+   {
+    "village": "建功里",
+    "households": 2027,
+    "pop": 4741,
+    "density": 9755,
+    "work_pct": 65.0,
+    "elderly_pct": 22.6,
+    "child_pct": 12.4,
+    "apt_pct": 56.2,
+    "walk10_pct": 91.9,
+    "scooter5_pct": 100.0,
+    "hs": 13,
+    "reports": 17,
+    "hsA": 2,
+    "rate": 11.35
+   },
+   {
+    "village": "嘉盛里",
+    "households": 1485,
+    "pop": 3752,
+    "density": 2012,
+    "work_pct": 67.3,
+    "elderly_pct": 23.8,
+    "child_pct": 8.9,
+    "apt_pct": 18.8,
+    "walk10_pct": 90.9,
+    "scooter5_pct": 100.0,
+    "hs": 7,
+    "reports": 10,
+    "hsA": 1,
+    "rate": 8.75
+   },
+   {
+    "village": "大同里",
+    "households": 262,
+    "pop": 516,
+    "density": 2400,
+    "work_pct": 63.6,
+    "elderly_pct": 30.2,
+    "child_pct": 6.2,
+    "apt_pct": 5.7,
+    "walk10_pct": 0.0,
+    "scooter5_pct": 99.7,
+    "hs": 1,
+    "reports": 2,
+    "hsA": 0,
+    "rate": 7.63
+   },
+   {
+    "village": "嘉新里",
+    "households": 1158,
+    "pop": 3013,
+    "density": 1696,
+    "work_pct": 62.3,
+    "elderly_pct": 29.1,
+    "child_pct": 8.6,
+    "apt_pct": 23.9,
+    "walk10_pct": 60.7,
+    "scooter5_pct": 97.0,
+    "hs": 5,
+    "reports": 4,
+    "hsA": 1,
+    "rate": 6.04
+   },
+   {
+    "village": "新川里",
+    "households": 523,
+    "pop": 1256,
+    "density": 164,
+    "work_pct": 64.6,
+    "elderly_pct": 25.7,
+    "child_pct": 9.6,
+    "apt_pct": 44.0,
+    "walk10_pct": 0.0,
+    "scooter5_pct": 36.3,
+    "hs": 2,
+    "reports": 3,
+    "hsA": 0,
+    "rate": 5.74
+   },
+   {
+    "village": "勝利里",
+    "households": 1712,
+    "pop": 4152,
+    "density": 3601,
+    "work_pct": 66.9,
+    "elderly_pct": 24.3,
+    "child_pct": 8.8,
+    "apt_pct": 27.9,
+    "walk10_pct": 77.7,
+    "scooter5_pct": 100.0,
+    "hs": 6,
+    "reports": 6,
+    "hsA": 1,
+    "rate": 5.26
+   },
+   {
+    "village": "清華里",
+    "households": 1544,
+    "pop": 3282,
+    "density": 11051,
+    "work_pct": 64.1,
+    "elderly_pct": 27.6,
+    "child_pct": 8.3,
+    "apt_pct": 49.4,
+    "walk10_pct": 100.0,
+    "scooter5_pct": 100.0,
+    "hs": 1,
+    "reports": 8,
+    "hsA": 0,
+    "rate": 5.18
+   },
+   {
+    "village": "水源里",
+    "households": 1232,
+    "pop": 2712,
+    "density": 1416,
+    "work_pct": 69.7,
+    "elderly_pct": 22.2,
+    "child_pct": 8.1,
+    "apt_pct": 49.1,
+    "walk10_pct": 68.2,
+    "scooter5_pct": 98.9,
+    "hs": 1,
+    "reports": 6,
+    "hsA": 0,
+    "rate": 4.87
+   },
+   {
+    "village": "文山里",
+    "households": 2413,
+    "pop": 6108,
+    "density": 9559,
+    "work_pct": 64.4,
+    "elderly_pct": 14.2,
+    "child_pct": 21.3,
+    "apt_pct": 47.6,
+    "walk10_pct": 21.0,
+    "scooter5_pct": 100.0,
+    "hs": 8,
+    "reports": 11,
+    "hsA": 0,
+    "rate": 4.56
+   },
+   {
+    "village": "福麗里",
+    "households": 2953,
+    "pop": 6883,
+    "density": 5390,
+    "work_pct": 65.9,
+    "elderly_pct": 18.9,
+    "child_pct": 15.2,
+    "apt_pct": 42.7,
+    "walk10_pct": 66.5,
+    "scooter5_pct": 99.9,
+    "hs": 9,
+    "reports": 11,
+    "hsA": 0,
+    "rate": 3.73
+   },
+   {
+    "village": "福星里",
+    "households": 1949,
+    "pop": 4715,
+    "density": 5204,
+    "work_pct": 68.4,
+    "elderly_pct": 21.8,
+    "child_pct": 9.8,
+    "apt_pct": 27.3,
+    "walk10_pct": 39.6,
+    "scooter5_pct": 100.0,
+    "hs": 7,
+    "reports": 7,
+    "hsA": 0,
+    "rate": 3.59
+   },
+   {
+    "village": "南勢里",
+    "households": 844,
+    "pop": 2041,
+    "density": 503,
+    "work_pct": 70.8,
+    "elderly_pct": 21.6,
+    "child_pct": 7.5,
+    "apt_pct": 18.4,
+    "walk10_pct": 0.0,
+    "scooter5_pct": 0.0,
+    "hs": 1,
+    "reports": 0,
+    "hsA": 1,
+    "rate": 3.55
+   },
+   {
+    "village": "中苗里",
+    "households": 587,
+    "pop": 1307,
+    "density": 11267,
+    "work_pct": 64.7,
+    "elderly_pct": 22.5,
+    "child_pct": 12.8,
+    "apt_pct": 63.3,
+    "walk10_pct": 23.9,
+    "scooter5_pct": 100.0,
+    "hs": 2,
+    "reports": 2,
+    "hsA": 0,
+    "rate": 3.41
+   },
+   {
+    "village": "高苗里",
+    "households": 1439,
+    "pop": 3521,
+    "density": 5081,
+    "work_pct": 70.0,
+    "elderly_pct": 20.5,
+    "child_pct": 9.5,
+    "apt_pct": 23.9,
+    "walk10_pct": 6.8,
+    "scooter5_pct": 99.6,
+    "hs": 2,
+    "reports": 1,
+    "hsA": 1,
+    "rate": 2.78
+   },
+   {
+    "village": "維新里",
+    "households": 1465,
+    "pop": 3918,
+    "density": 3372,
+    "work_pct": 62.8,
+    "elderly_pct": 27.6,
+    "child_pct": 9.6,
+    "apt_pct": 6.2,
+    "walk10_pct": 77.4,
+    "scooter5_pct": 100.0,
+    "hs": 3,
+    "reports": 4,
+    "hsA": 0,
+    "rate": 2.73
+   },
+   {
+    "village": "新苗里",
+    "households": 373,
+    "pop": 832,
+    "density": 12418,
+    "work_pct": 60.7,
+    "elderly_pct": 33.1,
+    "child_pct": 6.2,
+    "apt_pct": 27.7,
+    "walk10_pct": 91.8,
+    "scooter5_pct": 100.0,
+    "hs": 1,
+    "reports": 1,
+    "hsA": 0,
+    "rate": 2.68
+   },
+   {
+    "village": "青苗里",
+    "households": 494,
+    "pop": 1120,
+    "density": 13333,
+    "work_pct": 60.9,
+    "elderly_pct": 26.7,
+    "child_pct": 12.4,
+    "apt_pct": 38.6,
+    "walk10_pct": 5.0,
+    "scooter5_pct": 100.0,
+    "hs": 1,
+    "reports": 1,
+    "hsA": 0,
+    "rate": 2.02
+   },
+   {
+    "village": "維祥里",
+    "households": 1530,
+    "pop": 3798,
+    "density": 5781,
+    "work_pct": 66.9,
+    "elderly_pct": 23.2,
+    "child_pct": 9.8,
+    "apt_pct": 19.0,
+    "walk10_pct": 84.4,
+    "scooter5_pct": 100.0,
+    "hs": 2,
+    "reports": 3,
+    "hsA": 0,
+    "rate": 1.96
+   },
+   {
+    "village": "北苗里",
+    "households": 2549,
+    "pop": 6067,
+    "density": 7651,
+    "work_pct": 64.4,
+    "elderly_pct": 21.8,
+    "child_pct": 13.8,
+    "apt_pct": 38.3,
+    "walk10_pct": 70.2,
+    "scooter5_pct": 99.5,
+    "hs": 1,
+    "reports": 5,
+    "hsA": 0,
+    "rate": 1.96
+   },
+   {
+    "village": "文聖里",
+    "households": 1568,
+    "pop": 4400,
+    "density": 1487,
+    "work_pct": 71.3,
+    "elderly_pct": 16.0,
+    "child_pct": 12.7,
+    "apt_pct": 10.0,
+    "walk10_pct": 0.0,
+    "scooter5_pct": 81.7,
+    "hs": 3,
+    "reports": 3,
+    "hsA": 0,
+    "rate": 1.91
+   },
+   {
+    "village": "福安里",
+    "households": 1710,
+    "pop": 4096,
+    "density": 2201,
+    "work_pct": 72.1,
+    "elderly_pct": 18.4,
+    "child_pct": 9.4,
+    "apt_pct": 50.0,
+    "walk10_pct": 0.0,
+    "scooter5_pct": 99.2,
+    "hs": 3,
+    "reports": 3,
+    "hsA": 0,
+    "rate": 1.75
+   },
+   {
+    "village": "新英里",
+    "households": 749,
+    "pop": 1916,
+    "density": 444,
+    "work_pct": 68.4,
+    "elderly_pct": 19.8,
+    "child_pct": 11.8,
+    "apt_pct": 17.8,
+    "walk10_pct": 0.0,
+    "scooter5_pct": 31.8,
+    "hs": 1,
+    "reports": 1,
+    "hsA": 0,
+    "rate": 1.34
+   },
+   {
+    "village": "玉華里",
+    "households": 1529,
+    "pop": 3853,
+    "density": 2486,
+    "work_pct": 66.2,
+    "elderly_pct": 24.7,
+    "child_pct": 9.1,
+    "apt_pct": 16.2,
+    "walk10_pct": 91.2,
+    "scooter5_pct": 100.0,
+    "hs": 2,
+    "reports": 2,
+    "hsA": 0,
+    "rate": 1.31
+   },
+   {
+    "village": "上苗里",
+    "households": 777,
+    "pop": 1592,
+    "density": 10338,
+    "work_pct": 63.0,
+    "elderly_pct": 29.5,
+    "child_pct": 7.5,
+    "apt_pct": 47.5,
+    "walk10_pct": 96.8,
+    "scooter5_pct": 100.0,
+    "hs": 1,
+    "reports": 1,
+    "hsA": 0,
+    "rate": 1.29
+   },
+   {
+    "village": "玉苗里",
+    "households": 389,
+    "pop": 870,
+    "density": 10741,
+    "work_pct": 63.4,
+    "elderly_pct": 28.0,
+    "child_pct": 8.5,
+    "apt_pct": 22.6,
+    "walk10_pct": 2.4,
+    "scooter5_pct": 100.0,
+    "hs": 0,
+    "reports": 0,
+    "hsA": 0,
+    "rate": 0.0
+   },
+   {
+    "village": "綠苗里",
+    "households": 424,
+    "pop": 825,
+    "density": 16176,
+    "work_pct": 61.1,
+    "elderly_pct": 30.9,
+    "child_pct": 8.0,
+    "apt_pct": 39.2,
+    "walk10_pct": 62.7,
+    "scooter5_pct": 100.0,
+    "hs": 0,
+    "reports": 0,
+    "hsA": 0,
+    "rate": 0.0
+   }
+  ],
+  "spearman": {
+   "density": {
+    "rho": -0.24,
+    "p": 0.228
+   },
+   "work_pct": {
+    "rho": 0.06,
+    "p": 0.77
+   },
+   "elderly_pct": {
+    "rho": 0.01,
+    "p": 0.972
+   },
+   "child_pct": {
+    "rho": -0.0,
+    "p": 0.982
+   },
+   "apt_pct": {
+    "rho": 0.23,
+    "p": 0.229
+   },
+   "walk10_pct": {
+    "rho": 0.22,
+    "p": 0.254
+   },
+   "scooter5_pct": {
+    "rho": 0.03,
+    "p": 0.888
+   }
+  },
+  "spearman_robust": {
+   "density": {
+    "rho": -0.27,
+    "p": 0.159
+   },
+   "work_pct": {
+    "rho": 0.14,
+    "p": 0.48
+   },
+   "elderly_pct": {
+    "rho": -0.06,
+    "p": 0.775
+   },
+   "child_pct": {
+    "rho": -0.06,
+    "p": 0.757
+   },
+   "apt_pct": {
+    "rho": 0.24,
+    "p": 0.223
+   },
+   "walk10_pct": {
+    "rho": 0.1,
+    "p": 0.609
+   },
+   "scooter5_pct": {
+    "rho": -0.04,
+    "p": 0.846
+   }
+  },
+  "top_excluded": "玉華里復興路四段136號",
+  "method": "步行 4.5 km/h；機車依道路等級 22–40 km/h，未計單行道與號誌；集合住宅＝同一門牌號 4 個以上門牌單位；人口為 115 年 10 月村里資料",
+  "generated": "2026-12-01（Asia/Taipei, UTC+8）"
+ },
+ "hyp": {
+  "groups": [
+   {
+    "group": "反覆堆頭",
+    "n": 29,
+    "flow40_med": 17.7,
+    "on_top10_pct": 17.2,
+    "d_art_med": 81,
+    "art50_pct": 37.9,
+    "old_ma_med": 21.4,
+    "old300_med": 22.9
+   },
+   {
+    "group": "單次堆頭",
+    "n": 62,
+    "flow40_med": 11.8,
+    "on_top10_pct": 21.0,
+    "d_art_med": 72,
+    "art50_pct": 40.3,
+    "old_ma_med": 21.8,
+    "old300_med": 21.6
+   },
+   {
+    "group": "全部堆頭",
+    "n": 91,
+    "flow40_med": 14.3,
+    "on_top10_pct": 19.8,
+    "d_art_med": 76,
+    "art50_pct": 39.6,
+    "old_ma_med": 21.6,
+    "old300_med": 22.1
+   },
+   {
+    "group": "全市建物（抽樣）",
+    "n": 4000,
+    "flow40_med": 7.3,
+    "on_top10_pct": 16.4,
+    "d_art_med": 93,
+    "art50_pct": 30.0,
+    "old_ma_med": 22.7,
+    "old300_med": 22.8
+   }
+  ],
+  "tests": {
+   "flow_repeat_vs_bldg": 0.097,
+   "flow_all_vs_bldg": 0.001,
+   "dart_repeat_vs_bldg": 0.284,
+   "dart_all_vs_bldg": 0.102,
+   "old_repeat_vs_bldg": 0.219,
+   "old_all_vs_bldg": 0.083,
+   "old300_all_vs_bldg": 0.283,
+   "old300_repeat_vs_bldg": 0.625
+  },
+  "rho_in_hotspots": {
+   "flow40": {
+    "rho": -0.039,
+    "p": 0.714
+   },
+   "d_art": {
+    "rho": -0.001,
+    "p": 0.995
+   },
+   "old_ma": {
+    "rho": -0.018,
+    "p": 0.866
+   },
+   "old300": {
+    "rho": 0.173,
+    "p": 0.101
+   }
+  },
+  "nb_events": [
+   {
+    "var": "old_pct_10",
+    "irr": 1.414,
+    "lo": 1.071,
+    "hi": 1.868,
+    "p": 0.015
+   },
+   {
+    "var": "flow_100",
+    "irr": 0.849,
+    "lo": 0.713,
+    "hi": 1.011,
+    "p": 0.066
+   },
+   {
+    "var": "d_art_100m",
+    "irr": 0.698,
+    "lo": 0.547,
+    "hi": 0.889,
+    "p": 0.004
+   },
+   {
+    "var": "apt_pct_10",
+    "irr": 1.051,
+    "lo": 0.982,
+    "hi": 1.125,
+    "p": 0.149
+   },
+   {
+    "var": "d_stop_100m",
+    "irr": 1.031,
+    "lo": 0.877,
+    "hi": 1.213,
+    "p": 0.709
+   }
+  ],
+  "nb_repeat": [
+   {
+    "var": "old_pct_10",
+    "irr": 1.189,
+    "lo": 0.655,
+    "hi": 2.159,
+    "p": 0.569
+   },
+   {
+    "var": "flow_100",
+    "irr": 0.808,
+    "lo": 0.529,
+    "hi": 1.235,
+    "p": 0.325
+   },
+   {
+    "var": "d_art_100m",
+    "irr": 0.659,
+    "lo": 0.376,
+    "hi": 1.157,
+    "p": 0.147
+   },
+   {
+    "var": "apt_pct_10",
+    "irr": 1.072,
+    "lo": 0.931,
+    "hi": 1.233,
+    "p": 0.336
+   },
+   {
+    "var": "d_stop_100m",
+    "irr": 1.063,
+    "lo": 0.755,
+    "hi": 1.497,
+    "p": 0.727
+   }
+  ],
+  "top_flow": 65.3,
+  "n_ma": 505,
+  "dest": {
+   "出城": 20,
+   "購物": 13,
+   "車站": 1
+  },
+  "repeat_list": [
+   {
+    "hid": "H010",
+    "name": "玉華里復興路四段136號",
+    "n_reports": 38,
+    "tier": "B 市民通報",
+    "flow40": 15.7,
+    "d_art": 3.4,
+    "old_ma": 26.2,
+    "old300": 25.4
+   },
+   {
+    "hid": "H031",
+    "name": "清華里篤誠街7號",
+    "n_reports": 8,
+    "tier": "B 市民通報",
+    "flow40": 3.3,
+    "d_art": 76.2,
+    "old_ma": 26.4,
+    "old300": 24.7
+   },
+   {
+    "hid": "H026",
+    "name": "莊敬街43號附近",
+    "n_reports": 6,
+    "tier": "B 市民通報",
+    "flow40": 23.0,
+    "d_art": 86.4,
+    "old_ma": 20.6,
+    "old300": 22.8
+   },
+   {
+    "hid": "H030",
+    "name": "水源里陽明72號前、73號斜前方 永信水電行旁空地垃圾聚集處。",
+    "n_reports": 6,
+    "tier": "B 市民通報",
+    "flow40": 3.0,
+    "d_art": 87.3,
+    "old_ma": 17.3,
+    "old300": 16.5
+   },
+   {
+    "hid": "H020",
+    "name": "北苗里義民街19號",
+    "n_reports": 5,
+    "tier": "B 市民通報",
+    "flow40": 14.3,
+    "d_art": 96.9,
+    "old_ma": 24.7,
+    "old300": 26.8
+   },
+   {
+    "hid": "H061",
+    "name": "文山里8鄰文發路157-5號(幸福空間華廈)前文發路路邊",
+    "n_reports": 3,
+    "tier": "B 市民通報",
+    "flow40": 11.3,
+    "d_art": 8.4,
+    "old_ma": 14.8,
+    "old300": 15.5
+   },
+   {
+    "hid": "H049",
+    "name": "育英街53巷24號",
+    "n_reports": 3,
+    "tier": "B 市民通報",
+    "flow40": 5.0,
+    "d_art": 116.2,
+    "old_ma": 17.3,
+    "old300": 24.0
+   },
+   {
+    "hid": "H023",
+    "name": "嘉盛街18號",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 20.0,
+    "d_art": 31.3,
+    "old_ma": 25.1,
+    "old300": 24.6
+   },
+   {
+    "hid": "H063",
+    "name": "育英街53巷67號～69號之間的T字路口處",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 19.7,
+    "d_art": 37.6,
+    "old_ma": 12.5,
+    "old300": 22.1
+   },
+   {
+    "hid": "H060",
+    "name": "文山里8鄰文發路157巷56號(晴園八期社區內)",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 1.0,
+    "d_art": 75.6,
+    "old_ma": 14.8,
+    "old300": 15.6
+   },
+   {
+    "hid": "H056",
+    "name": "大同里西勢美南108巷左側、以及後側（尤其是後側）",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 4.0,
+    "d_art": 164.1,
+    "old_ma": 30.0,
+    "old300": 26.5
+   },
+   {
+    "hid": "H051",
+    "name": "新川里3鄰龍岡2號",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 0.0,
+    "d_art": 49.9,
+    "old_ma": 13.7,
+    "old300": 16.6
+   },
+   {
+    "hid": "H040",
+    "name": "維祥街41號騎樓柱子旁",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 83.7,
+    "d_art": 198.8,
+    "old_ma": 18.2,
+    "old300": 25.0
+   },
+   {
+    "hid": "H029",
+    "name": "維新里新庄街102巷巷尾",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 20.7,
+    "d_art": 179.1,
+    "old_ma": 30.5,
+    "old300": 25.6
+   },
+   {
+    "hid": "H028",
+    "name": "360中正路1415號旁小巷口(肥兒上菜餐廳旁,馮諺奇律師事務所對面",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 137.3,
+    "d_art": 4.5,
+    "old_ma": 15.9,
+    "old300": 19.9
+   },
+   {
+    "hid": "H080",
+    "name": "福麗里2鄰至公路141號",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 64.7,
+    "d_art": 30.0,
+    "old_ma": 24.8,
+    "old300": 22.9
+   },
+   {
+    "hid": "H024",
+    "name": "民族路159巷3號（前方路燈）",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 109.3,
+    "d_art": 38.0,
+    "old_ma": 10.0,
+    "old300": 15.9
+   },
+   {
+    "hid": "H018",
+    "name": "恭敬路189號對面電桿下方",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 4.0,
+    "d_art": 136.3,
+    "old_ma": 21.8,
+    "old300": 21.4
+   },
+   {
+    "hid": "H014",
+    "name": "縣府路94號",
+    "n_reports": 2,
+    "tier": "B 市民通報",
+    "flow40": 49.7,
+    "d_art": 14.1,
+    "old_ma": 21.8,
+    "old300": 21.6
+   },
+   {
+    "hid": "H001",
+    "name": "嘉新嘉盛活動中心",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 31.3,
+    "d_art": 196.4,
+    "old_ma": 26.7,
+    "old300": 25.4
+   },
+   {
+    "hid": "H009",
+    "name": "中正路1170巷內",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 25.7,
+    "d_art": 77.2,
+    "old_ma": 21.8,
+    "old300": 22.1
+   },
+   {
+    "hid": "H008",
+    "name": "大坪頂舊道（南、北向）",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 1.0,
+    "d_art": 81.3,
+    "old_ma": 21.4,
+    "old300": 21.3
+   },
+   {
+    "hid": "H007",
+    "name": "大埔街農會前",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 19.3,
+    "d_art": 207.1,
+    "old_ma": 17.5,
+    "old300": 22.0
+   },
+   {
+    "hid": "H006",
+    "name": "中正路949巷巷口",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 130.3,
+    "d_art": 32.4,
+    "old_ma": 32.5,
+    "old300": 27.1
+   },
+   {
+    "hid": "H005",
+    "name": "恭敬路76巷巷口",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 15.7,
+    "d_art": 88.9,
+    "old_ma": 17.8,
+    "old300": 23.7
+   },
+   {
+    "hid": "H004",
+    "name": "恭敬里活動中心",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 0.0,
+    "d_art": 134.6,
+    "old_ma": 24.2,
+    "old300": 23.0
+   },
+   {
+    "hid": "H003",
+    "name": "高苗三山社區88號路口",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 4.0,
+    "d_art": 179.2,
+    "old_ma": 20.4,
+    "old300": 18.9
+   },
+   {
+    "hid": "H002",
+    "name": "嘉盛街136巷口",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 17.7,
+    "d_art": 211.5,
+    "old_ma": 24.8,
+    "old300": 25.8
+   },
+   {
+    "hid": "H000",
+    "name": "中正路黃昏市場",
+    "n_reports": 0,
+    "tier": "A 公所認定",
+    "flow40": 151.7,
+    "d_art": 15.2,
+    "old_ma": 0.0,
+    "old300": 24.6
+   }
+  ],
+  "city_old_pct": 21.0,
+  "method": "最小統計區 113 年 12 月；通勤流量為 4,000 戶至出城、購物、車站三類目的地的最短路徑經過次數；負二項迴歸 alpha=1、以人口為 offset"
+ },
+ "timing": {
+  "scen": [
+   {
+    "group": "A 公所熱點",
+    "n": 10,
+    "S1": {
+     "pass_pct": 60.0,
+     "n_med": 40,
+     "dist_med": 214,
+     "far1k": 8.1,
+     "other_zone": 20.5,
+     "early": 54.7
+    },
+    "S2": {
+     "pass_pct": 40.0,
+     "n_med": 252,
+     "dist_med": 403,
+     "far1k": 10.3,
+     "other_zone": 9.0,
+     "early": 75.5
+    },
+    "S3": {
+     "pass_pct": 40.0,
+     "n_med": 105,
+     "dist_med": 539,
+     "far1k": 28.3,
+     "other_zone": 50.4,
+     "early": 60.7
+    }
+   },
+   {
+    "group": "B 反覆通報（≥2 筆）",
+    "n": 19,
+    "S1": {
+     "pass_pct": 63.2,
+     "n_med": 66,
+     "dist_med": 333,
+     "far1k": 4.7,
+     "other_zone": 36.9,
+     "early": 47.1
+    },
+    "S2": {
+     "pass_pct": 42.1,
+     "n_med": 52,
+     "dist_med": 256,
+     "far1k": 0.5,
+     "other_zone": 24.1,
+     "early": 30.0
+    },
+    "S3": {
+     "pass_pct": 52.6,
+     "n_med": 82,
+     "dist_med": 488,
+     "far1k": 16.1,
+     "other_zone": 38.5,
+     "early": 40.5
+    }
+   },
+   {
+    "group": "B 單次通報",
+    "n": 62,
+    "S1": {
+     "pass_pct": 71.0,
+     "n_med": 41,
+     "dist_med": 319,
+     "far1k": 11.5,
+     "other_zone": 34.2,
+     "early": 40.5
+    },
+    "S2": {
+     "pass_pct": 41.9,
+     "n_med": 34,
+     "dist_med": 299,
+     "far1k": 4.3,
+     "other_zone": 32.4,
+     "early": 37.5
+    },
+    "S3": {
+     "pass_pct": 48.4,
+     "n_med": 40,
+     "dist_med": 331,
+     "far1k": 11.1,
+     "other_zone": 42.1,
+     "early": 38.1
+    }
+   },
+   {
+    "group": "A＋B 全部",
+    "n": 91,
+    "S1": {
+     "pass_pct": 68.1,
+     "n_med": 55,
+     "dist_med": 316,
+     "far1k": 9.9,
+     "other_zone": 33.4,
+     "early": 43.1
+    },
+    "S2": {
+     "pass_pct": 41.8,
+     "n_med": 44,
+     "dist_med": 276,
+     "far1k": 4.2,
+     "other_zone": 28.2,
+     "early": 39.9
+    },
+    "S3": {
+     "pass_pct": 48.4,
+     "n_med": 47,
+     "dist_med": 355,
+     "far1k": 13.8,
+     "other_zone": 42.1,
+     "early": 40.7
+    }
+   },
+   {
+    "group": "配對路網點",
+    "n": 1820,
+    "S1": {
+     "pass_pct": 82.5,
+     "n_med": 57,
+     "dist_med": 476,
+     "far1k": 20.2,
+     "other_zone": 25.0,
+     "early": 49.9
+    },
+    "S2": {
+     "pass_pct": 65.6,
+     "n_med": 27,
+     "dist_med": 346,
+     "far1k": 19.7,
+     "other_zone": 22.2,
+     "early": 43.7
+    },
+    "S3": {
+     "pass_pct": 66.4,
+     "n_med": 23,
+     "dist_med": 398,
+     "far1k": 15.3,
+     "other_zone": 20.9,
+     "early": 53.3
+    }
+   }
+  ],
+  "edge": [
+   {
+    "band": "≤150 m",
+    "hs_n": 29,
+    "hs_ozone": 54.0,
+    "ct_n": 392,
+    "ct_ozone": 40.5,
+    "p": 0.113
+   },
+   {
+    "band": "150–400 m",
+    "hs_n": 19,
+    "hs_ozone": 17.5,
+    "ct_n": 449,
+    "ct_ozone": 32.1,
+    "p": 0.175
+   },
+   {
+    "band": ">400 m",
+    "hs_n": 14,
+    "hs_ozone": 12.4,
+    "ct_n": 660,
+    "ct_ozone": 11.1,
+    "p": 0.445
+   }
+  ],
+  "edge_share": {
+   "hs": 68.1,
+   "ct": 56.2
+  },
+  "north_exits": 5,
+  "rows": [
+   {
+    "group": "A 公所熱點",
+    "n": 10,
+    "t_last_med": "17:47",
+    "early18": 50.0,
+    "early1730": 50.0,
+    "multi_pass": 80.0,
+    "up_n_med": 40,
+    "up_dist_med": 214,
+    "up_far1k": 4.5,
+    "up_other_vil": 57.6,
+    "up_other_zone": 25.8,
+    "up_early": 50.1
+   },
+   {
+    "group": "└ 配對路網點（A）",
+    "n": 200,
+    "t_last_med": "18:19",
+    "early18": 48.5,
+    "early1730": 41.0,
+    "multi_pass": 62.5,
+    "up_n_med": 37,
+    "up_dist_med": 344,
+    "up_far1k": 0.0,
+    "up_other_vil": 41.8,
+    "up_other_zone": 5.3,
+    "up_early": 48.1
+   },
+   {
+    "group": "B 反覆通報（≥2 筆）",
+    "n": 19,
+    "t_last_med": "19:04",
+    "early18": 42.1,
+    "early1730": 26.3,
+    "multi_pass": 94.7,
+    "up_n_med": 66,
+    "up_dist_med": 333,
+    "up_far1k": 0.0,
+    "up_other_vil": 36.3,
+    "up_other_zone": 32.1,
+    "up_early": 51.8
+   },
+   {
+    "group": "└ 配對路網點（B反覆）",
+    "n": 380,
+    "t_last_med": "18:05",
+    "early18": 48.9,
+    "early1730": 45.8,
+    "multi_pass": 61.8,
+    "up_n_med": 83,
+    "up_dist_med": 523,
+    "up_far1k": 2.9,
+    "up_other_vil": 59.6,
+    "up_other_zone": 3.9,
+    "up_early": 49.2
+   },
+   {
+    "group": "B 單次通報",
+    "n": 62,
+    "t_last_med": "18:58",
+    "early18": 27.4,
+    "early1730": 17.7,
+    "multi_pass": 83.9,
+    "up_n_med": 41,
+    "up_dist_med": 319,
+    "up_far1k": 0.0,
+    "up_other_vil": 62.0,
+    "up_other_zone": 21.2,
+    "up_early": 41.4
+   },
+   {
+    "group": "└ 配對路網點（B單次）",
+    "n": 1240,
+    "t_last_med": "18:16",
+    "early18": 45.6,
+    "early1730": 40.5,
+    "multi_pass": 63.1,
+    "up_n_med": 57,
+    "up_dist_med": 481,
+    "up_far1k": 0.6,
+    "up_other_vil": 50.8,
+    "up_other_zone": 4.2,
+    "up_early": 46.8
+   },
+   {
+    "group": "C 新聞報導",
+    "n": 5,
+    "t_last_med": "17:45",
+    "early18": 60.0,
+    "early1730": 40.0,
+    "multi_pass": 40.0,
+    "up_n_med": 216,
+    "up_dist_med": 457,
+    "up_far1k": 13.9,
+    "up_other_vil": 39.9,
+    "up_other_zone": 100.0,
+    "up_early": 61.1
+   },
+   {
+    "group": "A＋B 全部",
+    "n": 91,
+    "t_last_med": "18:58",
+    "early18": 33.0,
+    "early1730": 23.1,
+    "multi_pass": 85.7,
+    "up_n_med": 55,
+    "up_dist_med": 316,
+    "up_far1k": 0.0,
+    "up_other_vil": 58.6,
+    "up_other_zone": 23.7,
+    "up_early": 45.3
+   },
+   {
+    "group": "└ 配對路網點（全部）",
+    "n": 1820,
+    "t_last_med": "18:14",
+    "early18": 46.6,
+    "early1730": 41.6,
+    "multi_pass": 62.7,
+    "up_n_med": 57,
+    "up_dist_med": 476,
+    "up_far1k": 0.0,
+    "up_other_vil": 50.9,
+    "up_other_zone": 4.2,
+    "up_early": 48.2
+   },
+   {
+    "group": "全市建物",
+    "n": 3000,
+    "t_last_med": "18:44",
+    "early18": 36.1,
+    "early1730": 28.5,
+    "multi_pass": 73.1
+   }
+  ],
+  "weighted_B": {
+   "group": "B 依通報次數加權",
+   "n": 81,
+   "t_last_med": "18:59",
+   "early18": 26.5,
+   "early1730": 16.1,
+   "multi_pass": 86.4,
+   "up_n_med": 59,
+   "up_dist_med": 331,
+   "up_far1k": 0.0,
+   "up_other_vil": 58.6,
+   "up_other_zone": 23.7,
+   "up_early": 42.1
+  },
+  "tests": {
+   "A 公所熱點": {
+    "t_last_vs_matched": 0.987,
+    "t_last_vs_bldg": 0.467,
+    "up_early_vs_matched": 0.726,
+    "up_dist_vs_matched": 0.2,
+    "up_n_vs_matched": 0.451
+   },
+   "B 反覆通報（≥2 筆）": {
+    "t_last_vs_matched": 0.19,
+    "t_last_vs_bldg": 0.884,
+    "up_early_vs_matched": 0.696,
+    "up_dist_vs_matched": 0.036,
+    "up_n_vs_matched": 0.192
+   },
+   "B 單次通報": {
+    "t_last_vs_matched": 0.007,
+    "t_last_vs_bldg": 0.258,
+    "up_early_vs_matched": 0.087,
+    "up_dist_vs_matched": 0.045,
+    "up_n_vs_matched": 0.082
+   },
+   "A＋B 全部": {
+    "t_last_vs_matched": 0.005,
+    "t_last_vs_bldg": 0.449,
+    "up_early_vs_matched": 0.136,
+    "up_dist_vs_matched": 0.003,
+    "up_n_vs_matched": 0.021,
+    "n_dist_vs_matched": 0.021,
+    "n_ozone_vs_matched": 0.201,
+    "n_early_vs_matched": 0.61,
+    "g_dist_vs_matched": 0.55,
+    "g_ozone_vs_matched": 0.0,
+    "g_early_vs_matched": 0.024,
+    "ozone_vs_matched": 0.031,
+    "ovil_vs_matched": 0.237,
+    "multi_pass_vs_matched": 0.0
+   }
+  },
+  "base_early18": 39.5,
+  "base_early1730": 31.6,
+  "transfer_segments": 38,
+  "n_origins": 6000,
+  "tier_counts": {
+   "B 單次通報": 62,
+   "B 反覆通報（≥2 筆）": 19,
+   "A 公所熱點": 10,
+   "C 新聞報導": 5
+  },
+  "list": [
+   {
+    "hid": "H000",
+    "name": "中正路黃昏市場",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "20:31",
+    "n_pass": 5,
+    "up_n": 590,
+    "up_dist_med": 466.0,
+    "up_other_vil_pct": 79.0,
+    "up_other_zone_pct": 31.0,
+    "up_early_pct": 44.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H001",
+    "name": "嘉新嘉盛活動中心",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "19:36",
+    "n_pass": 6,
+    "up_n": 56,
+    "up_dist_med": 217.0,
+    "up_other_vil_pct": 39.0,
+    "up_other_zone_pct": 36.0,
+    "up_early_pct": 46.0,
+    "zone": "北苗"
+   },
+   {
+    "hid": "H002",
+    "name": "嘉盛街136巷口",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "19:26",
+    "n_pass": 0,
+    "up_n": 13,
+    "up_dist_med": 190.0,
+    "up_other_vil_pct": 31.0,
+    "up_other_zone_pct": 31.0,
+    "up_early_pct": 54.0,
+    "zone": "北苗"
+   },
+   {
+    "hid": "H003",
+    "name": "高苗三山社區88號路口",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "16:53",
+    "n_pass": 2,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "南苗"
+   },
+   {
+    "hid": "H004",
+    "name": "恭敬里活動中心",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "17:06",
+    "n_pass": 3,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "南苗"
+   },
+   {
+    "hid": "H005",
+    "name": "恭敬路76巷巷口",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "17:06",
+    "n_pass": 8,
+    "up_n": 2,
+    "up_dist_med": 165.0,
+    "up_other_vil_pct": 0.0,
+    "up_other_zone_pct": 0.0,
+    "up_early_pct": 100.0,
+    "zone": "南苗"
+   },
+   {
+    "hid": "H006",
+    "name": "中正路949巷巷口",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "16:17",
+    "n_pass": 3,
+    "up_n": 506,
+    "up_dist_med": 695.0,
+    "up_other_vil_pct": 76.0,
+    "up_other_zone_pct": 5.0,
+    "up_early_pct": 79.0,
+    "zone": "南苗"
+   },
+   {
+    "hid": "H007",
+    "name": "大埔街農會前",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "19:09",
+    "n_pass": 4,
+    "up_n": 24,
+    "up_dist_med": 212.0,
+    "up_other_vil_pct": 92.0,
+    "up_other_zone_pct": 21.0,
+    "up_early_pct": 4.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H008",
+    "name": "大坪頂舊道（南、北向）",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "18:28",
+    "n_pass": 0,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H009",
+    "name": "中正路1170巷內",
+    "tier2": "A 公所熱點",
+    "n_reports": 0,
+    "t_last_pass": "16:52",
+    "n_pass": 2,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "南苗"
+   },
+   {
+    "hid": "H010",
+    "name": "玉華里復興路四段136號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 38,
+    "t_last_pass": "19:28",
+    "n_pass": 4,
+    "up_n": 55,
+    "up_dist_med": 293.0,
+    "up_other_vil_pct": 35.0,
+    "up_other_zone_pct": 87.0,
+    "up_early_pct": 76.0,
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H031",
+    "name": "清華里篤誠街7號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 8,
+    "t_last_pass": "19:31",
+    "n_pass": 4,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "北苗"
+   },
+   {
+    "hid": "H026",
+    "name": "莊敬街43號附近",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 6,
+    "t_last_pass": "17:57",
+    "n_pass": 6,
+    "up_n": 65,
+    "up_dist_med": 432.0,
+    "up_other_vil_pct": 72.0,
+    "up_other_zone_pct": 49.0,
+    "up_early_pct": 60.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H030",
+    "name": "水源里陽明72號前、73號斜前方 永信水電行旁空地垃圾聚集處。",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 6,
+    "t_last_pass": "16:18",
+    "n_pass": 0,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H020",
+    "name": "北苗里義民街19號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 5,
+    "t_last_pass": "19:18",
+    "n_pass": 2,
+    "up_n": 7,
+    "up_dist_med": 176.0,
+    "up_other_vil_pct": 0.0,
+    "up_other_zone_pct": 0.0,
+    "up_early_pct": 14.0,
+    "zone": "北苗"
+   },
+   {
+    "hid": "H049",
+    "name": "育英街53巷24號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 3,
+    "t_last_pass": "18:55",
+    "n_pass": 3,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "北苗"
+   },
+   {
+    "hid": "H061",
+    "name": "文山里8鄰文發路157-5號(幸福空間華廈)前文發路路邊",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 3,
+    "t_last_pass": "19:35",
+    "n_pass": 4,
+    "up_n": 8,
+    "up_dist_med": 338.0,
+    "up_other_vil_pct": 12.0,
+    "up_other_zone_pct": 0.0,
+    "up_early_pct": 88.0,
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H014",
+    "name": "縣府路94號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "17:45",
+    "n_pass": 2,
+    "up_n": 141,
+    "up_dist_med": 246.0,
+    "up_other_vil_pct": 28.0,
+    "up_other_zone_pct": 26.0,
+    "up_early_pct": 11.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H018",
+    "name": "恭敬路189號對面電桿下方",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "17:05",
+    "n_pass": 3,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "南苗"
+   },
+   {
+    "hid": "H023",
+    "name": "嘉盛街18號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "19:45",
+    "n_pass": 4,
+    "up_n": 63,
+    "up_dist_med": 328.0,
+    "up_other_vil_pct": 38.0,
+    "up_other_zone_pct": 6.0,
+    "up_early_pct": 17.0,
+    "zone": "北苗"
+   },
+   {
+    "hid": "H024",
+    "name": "民族路159巷3號（前方路燈）",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "17:45",
+    "n_pass": 3,
+    "up_n": 385,
+    "up_dist_med": 678.0,
+    "up_other_vil_pct": 46.0,
+    "up_other_zone_pct": 100.0,
+    "up_early_pct": 76.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H028",
+    "name": "360中正路1415號旁小巷口(肥兒上菜餐廳旁,馮諺奇律師事務所對面",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "16:39",
+    "n_pass": 6,
+    "up_n": 406,
+    "up_dist_med": 499.0,
+    "up_other_vil_pct": 79.0,
+    "up_other_zone_pct": 4.0,
+    "up_early_pct": 75.0,
+    "zone": "南苗"
+   },
+   {
+    "hid": "H029",
+    "name": "維新里新庄街102巷巷尾",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "19:55",
+    "n_pass": 6,
+    "up_n": 68,
+    "up_dist_med": 301.0,
+    "up_other_vil_pct": 10.0,
+    "up_other_zone_pct": 59.0,
+    "up_early_pct": 12.0,
+    "zone": "南苗"
+   },
+   {
+    "hid": "H040",
+    "name": "維祥街41號騎樓柱子旁",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "19:04",
+    "n_pass": 5,
+    "up_n": 261,
+    "up_dist_med": 666.0,
+    "up_other_vil_pct": 78.0,
+    "up_other_zone_pct": 48.0,
+    "up_early_pct": 32.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H051",
+    "name": "新川里3鄰龍岡2號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "15:54",
+    "n_pass": 2,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H056",
+    "name": "大同里西勢美南108巷左側、以及後側（尤其是後側）",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "20:18",
+    "n_pass": 5,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "南苗"
+   },
+   {
+    "hid": "H060",
+    "name": "文山里8鄰文發路157巷56號(晴園八期社區內)",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "16:28",
+    "n_pass": 2,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H063",
+    "name": "育英街53巷67號～69號之間的T字路口處",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "19:23",
+    "n_pass": 9,
+    "up_n": 25,
+    "up_dist_med": 194.0,
+    "up_other_vil_pct": 88.0,
+    "up_other_zone_pct": 28.0,
+    "up_early_pct": 52.0,
+    "zone": "北苗"
+   },
+   {
+    "hid": "H080",
+    "name": "福麗里2鄰至公路141號",
+    "tier2": "B 反覆通報（≥2 筆）",
+    "n_reports": 2,
+    "t_last_pass": "19:53",
+    "n_pass": 6,
+    "up_n": 213,
+    "up_dist_med": 488.0,
+    "up_other_vil_pct": 16.0,
+    "up_other_zone_pct": 36.0,
+    "up_early_pct": 52.0,
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H091",
+    "name": "玉清宮旁（為民街車庫旁）",
+    "tier2": "C 新聞報導",
+    "n_reports": 0,
+    "t_last_pass": "19:04",
+    "n_pass": 5,
+    "up_n": 48,
+    "up_dist_med": 237.0,
+    "up_other_vil_pct": 33.0,
+    "up_other_zone_pct": 100.0,
+    "up_early_pct": 46.0,
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H092",
+    "name": "民族路段（垃圾包堆頭）",
+    "tier2": "C 新聞報導",
+    "n_reports": 0,
+    "t_last_pass": "17:45",
+    "n_pass": 3,
+    "up_n": 385,
+    "up_dist_med": 678.0,
+    "up_other_vil_pct": 46.0,
+    "up_other_zone_pct": 100.0,
+    "up_early_pct": 76.0,
+    "zone": "中苗"
+   },
+   {
+    "hid": "H093",
+    "name": "模型飛機場旁高灘地",
+    "tier2": "C 新聞報導",
+    "n_reports": 0,
+    "t_last_pass": "16:04",
+    "n_pass": 0,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H094",
+    "name": "龜山橋下",
+    "tier2": "C 新聞報導",
+    "n_reports": 0,
+    "t_last_pass": "16:39",
+    "n_pass": 0,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   },
+   {
+    "hid": "H095",
+    "name": "舊台13線大坪頂路段",
+    "tier2": "C 新聞報導",
+    "n_reports": 0,
+    "t_last_pass": "18:28",
+    "n_pass": 0,
+    "up_n": 0,
+    "up_dist_med": "",
+    "up_other_vil_pct": "",
+    "up_other_zone_pct": "",
+    "up_early_pct": "",
+    "zone": "三苗以外"
+   }
+  ],
+  "generated": "2026-12-01（Asia/Taipei, UTC+8）"
+ },
+ "near_repeat": {
+  "n_events": 155,
+  "period": "108/11/11–115/11/30",
+  "knox": {
+   "all": [
+    {
+     "space": "同址（同群集）",
+     "time": "0–14 天",
+     "obs": 42,
+     "exp": 13.1,
+     "ratio": 3.2,
+     "p": 0.001
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "15–30 天",
+     "obs": 15,
+     "exp": 10.0,
+     "ratio": 1.5,
+     "p": 0.096
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "31–90 天",
+     "obs": 49,
+     "exp": 48.0,
+     "ratio": 1.02,
+     "p": 0.461
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "91–365 天",
+     "obs": 210,
+     "exp": 190.0,
+     "ratio": 1.11,
+     "p": 0.172
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "365 天以上",
+     "obs": 473,
+     "exp": 527.8,
+     "ratio": 0.9,
+     "p": 0.983
+    },
+    {
+     "space": "0–200 m",
+     "time": "0–14 天",
+     "obs": 3,
+     "exp": 1.5,
+     "ratio": 1.99,
+     "p": 0.207
+    },
+    {
+     "space": "0–200 m",
+     "time": "15–30 天",
+     "obs": 0,
+     "exp": 1.2,
+     "ratio": 0.0,
+     "p": 1.0
+    },
+    {
+     "space": "0–200 m",
+     "time": "31–90 天",
+     "obs": 6,
+     "exp": 5.8,
+     "ratio": 1.03,
+     "p": 0.528
+    },
+    {
+     "space": "0–200 m",
+     "time": "91–365 天",
+     "obs": 12,
+     "exp": 22.6,
+     "ratio": 0.53,
+     "p": 0.994
+    },
+    {
+     "space": "0–200 m",
+     "time": "365 天以上",
+     "obs": 73,
+     "exp": 62.8,
+     "ratio": 1.16,
+     "p": 0.012
+    },
+    {
+     "space": "200–400 m",
+     "time": "0–14 天",
+     "obs": 9,
+     "exp": 5.4,
+     "ratio": 1.68,
+     "p": 0.097
+    },
+    {
+     "space": "200–400 m",
+     "time": "15–30 天",
+     "obs": 3,
+     "exp": 4.1,
+     "ratio": 0.74,
+     "p": 0.781
+    },
+    {
+     "space": "200–400 m",
+     "time": "31–90 天",
+     "obs": 22,
+     "exp": 19.9,
+     "ratio": 1.11,
+     "p": 0.335
+    },
+    {
+     "space": "200–400 m",
+     "time": "91–365 天",
+     "obs": 76,
+     "exp": 76.4,
+     "ratio": 1.0,
+     "p": 0.54
+    },
+    {
+     "space": "200–400 m",
+     "time": "365 天以上",
+     "obs": 212,
+     "exp": 216.3,
+     "ratio": 0.98,
+     "p": 0.664
+    },
+    {
+     "space": "400–800 m",
+     "time": "0–14 天",
+     "obs": 23,
+     "exp": 23.7,
+     "ratio": 0.97,
+     "p": 0.574
+    },
+    {
+     "space": "400–800 m",
+     "time": "15–30 天",
+     "obs": 18,
+     "exp": 17.6,
+     "ratio": 1.03,
+     "p": 0.484
+    },
+    {
+     "space": "400–800 m",
+     "time": "31–90 天",
+     "obs": 86,
+     "exp": 86.9,
+     "ratio": 0.99,
+     "p": 0.554
+    },
+    {
+     "space": "400–800 m",
+     "time": "91–365 天",
+     "obs": 298,
+     "exp": 339.8,
+     "ratio": 0.88,
+     "p": 0.982
+    },
+    {
+     "space": "400–800 m",
+     "time": "365 天以上",
+     "obs": 993,
+     "exp": 950.1,
+     "ratio": 1.05,
+     "p": 0.03
+    },
+    {
+     "space": "800 m 以上",
+     "time": "0–14 天",
+     "obs": 121,
+     "exp": 154.3,
+     "ratio": 0.78,
+     "p": 1.0
+    },
+    {
+     "space": "800 m 以上",
+     "time": "15–30 天",
+     "obs": 113,
+     "exp": 116.2,
+     "ratio": 0.97,
+     "p": 0.759
+    },
+    {
+     "space": "800 m 以上",
+     "time": "31–90 天",
+     "obs": 571,
+     "exp": 573.4,
+     "ratio": 1.0,
+     "p": 0.612
+    },
+    {
+     "space": "800 m 以上",
+     "time": "91–365 天",
+     "obs": 2263,
+     "exp": 2230.2,
+     "ratio": 1.01,
+     "p": 0.096
+    },
+    {
+     "space": "800 m 以上",
+     "time": "365 天以上",
+     "obs": 6244,
+     "exp": 6237.9,
+     "ratio": 1.0,
+     "p": 0.389
+    }
+   ],
+   "no_sameday": [
+    {
+     "space": "同址（同群集）",
+     "time": "0–14 天",
+     "obs": 38,
+     "exp": 12.4,
+     "ratio": 3.06,
+     "p": 0.001
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "15–30 天",
+     "obs": 15,
+     "exp": 9.8,
+     "ratio": 1.52,
+     "p": 0.074
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "31–90 天",
+     "obs": 49,
+     "exp": 48.6,
+     "ratio": 1.01,
+     "p": 0.479
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "91–365 天",
+     "obs": 210,
+     "exp": 190.0,
+     "ratio": 1.11,
+     "p": 0.165
+    },
+    {
+     "space": "同址（同群集）",
+     "time": "365 天以上",
+     "obs": 473,
+     "exp": 527.4,
+     "ratio": 0.9,
+     "p": 0.985
+    },
+    {
+     "space": "0–200 m",
+     "time": "0–14 天",
+     "obs": 2,
+     "exp": 1.5,
+     "ratio": 1.3,
+     "p": 0.447
+    },
+    {
+     "space": "0–200 m",
+     "time": "15–30 天",
+     "obs": 0,
+     "exp": 1.2,
+     "ratio": 0.0,
+     "p": 1.0
+    },
+    {
+     "space": "0–200 m",
+     "time": "31–90 天",
+     "obs": 6,
+     "exp": 5.8,
+     "ratio": 1.03,
+     "p": 0.532
+    },
+    {
+     "space": "0–200 m",
+     "time": "91–365 天",
+     "obs": 12,
+     "exp": 22.6,
+     "ratio": 0.53,
+     "p": 0.997
+    },
+    {
+     "space": "0–200 m",
+     "time": "365 天以上",
+     "obs": 73,
+     "exp": 62.8,
+     "ratio": 1.16,
+     "p": 0.016
+    },
+    {
+     "space": "200–400 m",
+     "time": "0–14 天",
+     "obs": 8,
+     "exp": 4.9,
+     "ratio": 1.62,
+     "p": 0.137
+    },
+    {
+     "space": "200–400 m",
+     "time": "15–30 天",
+     "obs": 3,
+     "exp": 4.1,
+     "ratio": 0.73,
+     "p": 0.775
+    },
+    {
+     "space": "200–400 m",
+     "time": "31–90 天",
+     "obs": 22,
+     "exp": 20.0,
+     "ratio": 1.1,
+     "p": 0.361
+    },
+    {
+     "space": "200–400 m",
+     "time": "91–365 天",
+     "obs": 76,
+     "exp": 77.8,
+     "ratio": 0.98,
+     "p": 0.597
+    },
+    {
+     "space": "200–400 m",
+     "time": "365 天以上",
+     "obs": 212,
+     "exp": 214.9,
+     "ratio": 0.99,
+     "p": 0.636
+    },
+    {
+     "space": "400–800 m",
+     "time": "0–14 天",
+     "obs": 22,
+     "exp": 22.0,
+     "ratio": 1.0,
+     "p": 0.548
+    },
+    {
+     "space": "400–800 m",
+     "time": "15–30 天",
+     "obs": 18,
+     "exp": 17.5,
+     "ratio": 1.03,
+     "p": 0.497
+    },
+    {
+     "space": "400–800 m",
+     "time": "31–90 天",
+     "obs": 86,
+     "exp": 87.3,
+     "ratio": 0.99,
+     "p": 0.58
+    },
+    {
+     "space": "400–800 m",
+     "time": "91–365 天",
+     "obs": 298,
+     "exp": 340.6,
+     "ratio": 0.88,
+     "p": 0.983
+    },
+    {
+     "space": "400–800 m",
+     "time": "365 天以上",
+     "obs": 993,
+     "exp": 949.3,
+     "ratio": 1.05,
+     "p": 0.03
+    },
+    {
+     "space": "800 m 以上",
+     "time": "0–14 天",
+     "obs": 117,
+     "exp": 146.1,
+     "ratio": 0.8,
+     "p": 1.0
+    },
+    {
+     "space": "800 m 以上",
+     "time": "15–30 天",
+     "obs": 113,
+     "exp": 116.4,
+     "ratio": 0.97,
+     "p": 0.783
+    },
+    {
+     "space": "800 m 以上",
+     "time": "31–90 天",
+     "obs": 571,
+     "exp": 572.3,
+     "ratio": 1.0,
+     "p": 0.569
+    },
+    {
+     "space": "800 m 以上",
+     "time": "91–365 天",
+     "obs": 2263,
+     "exp": 2228.1,
+     "ratio": 1.02,
+     "p": 0.106
+    },
+    {
+     "space": "800 m 以上",
+     "time": "365 天以上",
+     "obs": 6244,
+     "exp": 6240.6,
+     "ratio": 1.0,
+     "p": 0.438
+    }
+   ]
+  },
+  "emergence": [
+   {
+    "radius": 200,
+    "window": 30,
+    "sites": 80,
+    "obs": 2,
+    "exp": 1.7,
+    "p": 0.526
+   },
+   {
+    "radius": 200,
+    "window": 90,
+    "sites": 80,
+    "obs": 6,
+    "exp": 4.6,
+    "p": 0.304
+   },
+   {
+    "radius": 400,
+    "window": 30,
+    "sites": 80,
+    "obs": 7,
+    "exp": 5.9,
+    "p": 0.374
+   },
+   {
+    "radius": 400,
+    "window": 90,
+    "sites": 80,
+    "obs": 21,
+    "exp": 14.3,
+    "p": 0.02
+   }
+  ],
+  "sites": {
+   "sites": 81,
+   "repeat_sites": 19,
+   "median_span_days": 152,
+   "sameday_pairs": 11
+  },
+  "generated": "2026-12-01（Asia/Taipei, UTC+8）"
+ },
+ "sv_audit": {
+  "n": {
+   "hs": 27,
+   "ctl": 53,
+   "strata": 27,
+   "na": 5,
+   "years": {
+    "2019": 2,
+    "2023": 41,
+    "2024": 25,
+    "2025": 12
+   }
+  },
+  "rows": [
+   {
+    "var": "litter_any",
+    "label": "街景可見垃圾袋或雜物（驗證用）",
+    "hs_pct": 25.9,
+    "ctl_pct": 9.4,
+    "or_matched": 3.12,
+    "ci": [
+     0.91,
+     10.76
+    ],
+    "p_matched": 0.071,
+    "p_fisher": 0.094
+   },
+   {
+    "var": "bulky",
+    "label": "大型廢棄物",
+    "hs_pct": 11.1,
+    "ctl_pct": 5.7,
+    "or_matched": 2.64,
+    "ci": [
+     0.43,
+     16.03
+    ],
+    "p_matched": 0.292,
+    "p_fisher": 0.4
+   },
+   {
+    "var": "vacant",
+    "label": "空地或雜草",
+    "hs_pct": 59.3,
+    "ctl_pct": 73.6,
+    "or_matched": 0.58,
+    "ci": [
+     0.23,
+     1.45
+    ],
+    "p_matched": 0.245,
+    "p_fisher": 0.211
+   },
+   {
+    "var": "dilap",
+    "label": "老舊破損",
+    "hs_pct": 40.7,
+    "ctl_pct": 24.5,
+    "or_matched": 1.91,
+    "ci": [
+     0.74,
+     4.9
+    ],
+    "p_matched": 0.178,
+    "p_fisher": 0.197
+   },
+   {
+    "var": "disorder_env",
+    "label": "環境失序（空地或破損）",
+    "hs_pct": 77.8,
+    "ctl_pct": 81.1,
+    "or_matched": 0.79,
+    "ci": [
+     0.28,
+     2.22
+    ],
+    "p_matched": 0.65,
+    "p_fisher": 0.772
+   },
+   {
+    "var": "front_active",
+    "label": "臨街活躍（門窗店面多）",
+    "hs_pct": 40.7,
+    "ctl_pct": 17.0,
+    "or_matched": 3.03,
+    "ci": [
+     1.02,
+     8.95
+    ],
+    "p_matched": 0.045,
+    "p_fisher": 0.029
+   },
+   {
+    "var": "front_none",
+    "label": "無臨街門窗",
+    "hs_pct": 3.7,
+    "ctl_pct": 32.1,
+    "or_matched": 0.09,
+    "ci": [
+     0.01,
+     0.73
+    ],
+    "p_matched": 0.024,
+    "p_fisher": 0.004
+   },
+   {
+    "var": "blank",
+    "label": "實牆或圍籬",
+    "hs_pct": 48.1,
+    "ctl_pct": 67.9,
+    "or_matched": 0.52,
+    "ci": [
+     0.21,
+     1.3
+    ],
+    "p_matched": 0.161,
+    "p_fisher": 0.096
+   },
+   {
+    "var": "unwatched",
+    "label": "實牆且臨街門窗少",
+    "hs_pct": 44.4,
+    "ctl_pct": 64.2,
+    "or_matched": 0.51,
+    "ci": [
+     0.21,
+     1.25
+    ],
+    "p_matched": 0.142,
+    "p_fisher": 0.102
+   },
+   {
+    "var": "corner",
+    "label": "轉角或巷口",
+    "hs_pct": 33.3,
+    "ctl_pct": 66.0,
+    "or_matched": 0.21,
+    "ci": [
+     0.07,
+     0.64
+    ],
+    "p_matched": 0.006,
+    "p_fisher": 0.009
+   },
+   {
+    "var": "arcade",
+    "label": "騎樓",
+    "hs_pct": 37.0,
+    "ctl_pct": 13.2,
+    "or_matched": 3.62,
+    "ci": [
+     1.1,
+     11.87
+    ],
+    "p_matched": 0.034,
+    "p_fisher": 0.021
+   },
+   {
+    "var": "light",
+    "label": "可見路燈",
+    "hs_pct": 22.2,
+    "ctl_pct": 22.6,
+    "or_matched": 0.94,
+    "ci": [
+     0.3,
+     2.98
+    ],
+    "p_matched": 0.922,
+    "p_fisher": 1.0
+   },
+   {
+    "var": "cctv",
+    "label": "可見監視器",
+    "hs_pct": 7.4,
+    "ctl_pct": 1.9,
+    "or_matched": 4.0,
+    "ci": [
+     0.36,
+     44.11
+    ],
+    "p_matched": 0.258,
+    "p_fisher": 0.262
+   }
+  ],
+  "generated": "2026-12-01（Asia/Taipei, UTC+8）",
+  "method": "Chrome 人工檢視 Google 街景，每點左右兩側各一視角；以代碼盲測編碼（單一編碼者，部分地點從街景路名可辨認，盲測不完全）；只記錄編碼，不存影像。"
+ },
+ "morning_opt": {
+  "plans": [
+   {
+    "plan": "現行 10 處",
+    "served_pct": 60.8,
+    "served_w_pct": 61.1,
+    "apt_served_pct": 62.0,
+    "hot400_pct": 48.3
+   },
+   {
+    "plan": "保留 7 處＋移設 3 處",
+    "served_pct": 80.4,
+    "served_w_pct": 82.3,
+    "apt_served_pct": 87.6,
+    "hot400_pct": 41.4
+   },
+   {
+    "plan": "全面重新配置 10 處",
+    "served_pct": 92.3,
+    "served_w_pct": 92.7,
+    "apt_served_pct": 93.9,
+    "hot400_pct": 55.2
+   }
+  ],
+  "drop": [
+   {
+    "name": "為公路148號（三媽臭臭鍋前）",
+    "marginal_w": 35
+   },
+   {
+    "name": "廣東同鄉會旁（復興路三段與玉維路口）",
+    "marginal_w": 54
+   },
+   {
+    "name": "為公路與國華路口",
+    "marginal_w": 99
+   }
+  ],
+  "swap": [
+   {
+    "cid": "S1",
+    "road": "府東路",
+    "gain_w": 1287
+   },
+   {
+    "cid": "S2",
+    "road": "中華路",
+    "gain_w": 530
+   },
+   {
+    "cid": "S3",
+    "road": "為公路",
+    "gain_w": 390
+   }
+  ],
+  "total_minutes": 190,
+  "n_cand": 1836,
+  "n_origins": 6000,
+  "generated": "2026-12-01（Asia/Taipei, UTC+8）",
+  "sensitivity_500m": [
+   {
+    "plan": "現行 10 處",
+    "served_w_pct": 38.9,
+    "apt_served_pct": 43.6
+   },
+   {
+    "plan": "保留 7 處＋移設 3 處",
+    "served_w_pct": 56.8,
+    "apt_served_pct": 62.6
+   },
+   {
+    "plan": "全面重新配置 10 處",
+    "served_w_pct": 69.0,
+    "apt_served_pct": 76.2
+   }
+  ],
+  "sensitivity_drop_500m": [
+   "為公路148號（三媽臭臭鍋前）",
+   "英才路文觀局前",
+   "廣東同鄉會旁（復興路三段與玉維路口）"
+  ]
+ },
+ "sv_a": [
+  {
+   "hid": "H000",
+   "name": "中正路黃昏市場",
+   "latest": "2026-10",
+   "history": "未比對",
+   "cues": "市場攤棚、對側大型平面停車場與 LED 看板、停車場出入口電箱、整排機車格",
+   "visible_waste": "最新影像未見堆置",
+   "reading": "市場與停車場交界的邊角；垃圾來源以攤商與商業為主，屬集中產生型"
+  },
+  {
+   "hid": "H001",
+   "name": "嘉新嘉盛活動中心",
+   "latest": "2026-10",
+   "history": "2019-03／2022-10／2023-05／2026-10",
+   "cues": "活動中心夜間無人、對側大片空地被零星耕作與網籬分割、停放舊貨車、空地內立牌",
+   "visible_waste": "未見堆置",
+   "reading": "空地邊緣是最可能的放置處；空地長期無建築臨街，夜間無人看顧"
+  },
+  {
+   "hid": "H002",
+   "name": "嘉盛街136巷口",
+   "latest": "2026-10",
+   "history": "2019-02 老屋臨巷 → 2022-10 拆除成瓦礫空地 → 2026-10 擺放貨櫃屋、雜草空地",
+   "cues": "巷口貨櫃屋、雜草瓦礫空地、閒置老倉庫的凹入矮牆、巷中電線桿",
+   "visible_waste": "未見堆置",
+   "reading": "拆屋後臨街守望消失，形成「空地＋貨櫃＋凹牆」的死角；2022 年後才具備窳陋條件"
+  },
+  {
+   "hid": "H003",
+   "name": "高苗三山社區88號路口",
+   "latest": "2026-03",
+   "history": "未比對",
+   "cues": "坡地住宅區巷道、植栽遮蔽圍牆、建物背面網籬",
+   "visible_waste": "未見堆置",
+   "reading": "定位僅到聚落門牌，實際路口可能不在此視野，判讀保留"
+  },
+  {
+   "hid": "H004",
+   "name": "恭敬里活動中心",
+   "latest": "2026-03",
+   "history": "未比對",
+   "cues": "活動中心旁開放式車棚（有頂、無人）、對側草地空地、路邊三角錐",
+   "visible_waste": "未見堆置",
+   "reading": "有頂開放空間可遮雨又無人看管，是典型放置點"
+  },
+  {
+   "hid": "H005",
+   "name": "恭敬路76巷巷口",
+   "latest": "2026-03",
+   "history": "2022-12 巷底乾淨 → 2026-03 巷底丁字口堆放多袋垃圾",
+   "cues": "窄巷、凸面鏡、牆面殘留撕除廣告、外露管線、整排鐵捲門",
+   "visible_waste": "2026-03 巷底丁字口有成堆垃圾袋",
+   "reading": "巷弄型堆置；鐵捲門臨街、夜間無人，牆面雜亂廣告痕跡屬既有失序訊號"
+  },
+  {
+   "hid": "H006",
+   "name": "中正路949巷巷口",
+   "latest": "2019-03",
+   "history": "僅 2019 舊影像",
+   "cues": "老舊窄巷、屋簷低矮、沿牆堆放雜物與桶子、晾衣",
+   "visible_waste": "沿牆堆放家用雜物（2019）",
+   "reading": "老舊巷弄的日常堆物與垃圾界線模糊；影像過舊，僅供參考"
+  },
+  {
+   "hid": "H007",
+   "name": "大埔街農會前",
+   "latest": "2026-10",
+   "history": "未比對",
+   "cues": "公共自行車站、整排電箱、停車場出入口、對側店面",
+   "visible_waste": "未見堆置",
+   "reading": "電箱群與自行車站形成遮蔽帶，路邊有可倚靠的固定物"
+  },
+  {
+   "hid": "H008",
+   "name": "大坪頂舊道",
+   "latest": "—",
+   "history": "—",
+   "cues": "定位概略（舊台 13 線一帶）",
+   "visible_waste": "—",
+   "reading": "郊區舊道傾倒，屬外來型，街景無法精準對位"
+  },
+  {
+   "hid": "H009",
+   "name": "中正路1170巷內",
+   "latest": "2024-07",
+   "history": "2015-06 店面與車庫 → 2019-03 藍色鐵捲門車庫 → 2022-11 玻璃店門 → 2024-07 兩間改為鐵捲門",
+   "cues": "花台、兩間拉下鐵捲門的店面、騎樓",
+   "visible_waste": "2022-11 花台旁零星袋物；2024-07 花台旁 4–5 袋垃圾",
+   "reading": "店面歇業、鐵捲門拉下後，花台成為倚靠點；臨街活動消失與堆置出現同時發生"
+  }
+ ],
+ "hotspotA": {
+  "rows": [
+   {
+    "aid": "A01",
+    "name": "嘉盛街136巷口",
+    "status": "已核實",
+    "basis": "使用者現地指認；公所照片（2025/04/09 09:38）比對",
+    "photo": "有：上午 09:38 垃圾與廢椅、紙板",
+    "cues": "巷東端臨田野與溪側道路；荒廢老屋殘牆與樹叢、矮牆、電線桿與凸面鏡；公所監視器照片中的電桿與樹叢疑為同一處",
+    "service": "路線 4 約 16:11",
+    "reading": "聚落邊緣的荒廢角地；收運在下午四點，上午已有堆置",
+    "stop_dist_m": 97.0,
+    "type": "邊緣角地型"
+   },
+   {
+    "aid": "A02",
+    "name": "中正路1170巷口",
+    "status": "已核實",
+    "basis": "使用者現地指認（兩處）",
+    "photo": "—",
+    "cues": "集合住宅社區車道入口（囊底社區出入口）；花台矮牆、木造圍屏、舊衣回收櫃、電線桿；2015-06 白天已有成堆垃圾袋與竹簍",
+    "service": "路線 9 約 16:51",
+    "reading": "社區對外唯一出口的固定集中點，至少延續十年；舊衣回收櫃屬合法投放設施",
+    "stop_dist_m": 40.0,
+    "type": "清運點旁提前置放型"
+   },
+   {
+    "aid": "A03",
+    "name": "恭敬路76巷底丁字口",
+    "status": "已核實",
+    "basis": "使用者現地指認",
+    "photo": "—",
+    "cues": "窄巷丁字口、凸面鏡、黃色欄杆；巷內大型「套房出租」招牌；2026-03 白天十餘袋彩色垃圾袋，2022-12 未見",
+    "service": "路線 14 約 15:26、路線 9 約 15:56–17:07",
+    "reading": "租屋密集巷弄的集中點；最晚一班 17:07",
+    "stop_dist_m": 36.0,
+    "type": "清運點旁提前置放型"
+   },
+   {
+    "aid": "A04",
+    "name": "嘉盛里東路橋頭",
+    "status": "已核實（照片比對）",
+    "basis": "公所照片（2025/10/13 10:04）與街景比對：東路橋橋頭石碑、磚紅色護欄",
+    "photo": "有：上午 10:04 約二十袋垃圾，旁貼告示",
+    "cues": "為公路 471 巷跨溝渠橋頭；電箱、橋護欄、告示牌；兩側農地、住宅稀少",
+    "service": "路線 4 約 15:39",
+    "reading": "農地邊緣的橋頭；告示牌在旁仍持續堆置",
+    "stop_dist_m": 114.0,
+    "type": "邊緣角地型"
+   },
+   {
+    "aid": "A05",
+    "name": "中正路俊邦保全對面",
+    "status": "已核實",
+    "basis": "使用者現地指認；街景 2016–2026 逐年比對",
+    "photo": "2017-06 街景：電桿腳白色垃圾袋，對側另有黑色袋",
+    "cues": "中正路與新民街口（中正路 311 號中央食堂轉角），俊邦保全斜對面；電線桿＋路名牌，紅線；2019 起住戶在電桿周圍擺放盆栽與廢輪胎花台，2020 立「此路不通」牌，2022–2026 盆栽成牆並種樹，街景未再見垃圾",
+    "service": "官方清運點「中正路315號」17:22（距 11 m）；路線 1 至 20:13 仍有經過",
+    "reading": "就在官方清運點旁；收運不算早，仍有堆置。住戶以盆栽占據電桿腳後，街景未再見垃圾，但 115 年仍列熱點",
+    "stop_dist_m": 11.0,
+    "type": "清運點旁提前置放型"
+   },
+   {
+    "aid": "A06",
+    "name": "中正路黃昏市場",
+    "status": "位置待核實",
+    "basis": "公所照片：電線桿貼公告、桿腳排水格柵旁成堆垃圾袋、紅線路緣、機車停放",
+    "photo": "有：照片未標時間",
+    "cues": "電線桿＋公告、排水格柵、紅線",
+    "service": "—",
+    "reading": "照片位置未比對出來",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A07",
+    "name": "嘉新江屋伙房",
+    "status": "位置待核實",
+    "basis": "公所照片（2025/12/16 08:59）：牆角路燈桿下大量混合垃圾與紙箱、浪板",
+    "photo": "有：上午 08:59",
+    "cues": "牆角、路燈桿、排水格柵、大型雜物",
+    "service": "—",
+    "reading": "網路查無「江屋伙房」位置",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A08",
+    "name": "嘉新嘉盛活動中心",
+    "status": "位置待核實",
+    "basis": "活動中心位置確定，堆置點未確認",
+    "photo": "—",
+    "cues": "對側大片空地與菜園",
+    "service": "—",
+    "reading": "堆置點未確認",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A09",
+    "name": "高苗三山社區88號路口",
+    "status": "位置待核實",
+    "basis": "僅有聚落門牌",
+    "photo": "—",
+    "cues": "—",
+    "service": "—",
+    "reading": "定位不足",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A10",
+    "name": "恭敬里活動中心",
+    "status": "位置待核實",
+    "basis": "活動中心位置確定，堆置點未確認",
+    "photo": "—",
+    "cues": "旁有開放式車棚",
+    "service": "—",
+    "reading": "堆置點未確認",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A11",
+    "name": "中正路949巷巷口",
+    "status": "位置待核實",
+    "basis": "949 巷為老舊窄巷，巷口在中正路店面之間，未能從街景確認",
+    "photo": "—",
+    "cues": "—",
+    "service": "—",
+    "reading": "定位不足",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A12",
+    "name": "大埔街農會前",
+    "status": "位置待核實",
+    "basis": "農會與大埔街相對位置未確認",
+    "photo": "—",
+    "cues": "—",
+    "service": "—",
+    "reading": "定位不足",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "A13",
+    "name": "大坪頂舊道（南、北向）",
+    "status": "位置待核實",
+    "basis": "僅知舊台 13 線一帶",
+    "photo": "—",
+    "cues": "—",
+    "service": "—",
+    "reading": "屬郊區傾倒",
+    "stop_dist_m": "",
+    "type": ""
+   },
+   {
+    "aid": "X01",
+    "name": "長安街1號（中油北苗站旁）",
+    "status": "已核實（非公所名單）",
+    "basis": "使用者現地發現；街景 2015–2024 逐年比對",
+    "photo": "2016-08 街景約 5 袋、2020-12 街景 3 袋；2019、2022–2024 未見",
+    "cues": "加油站圍牆轉角、電線桿、電表箱、24 小時加水站；機車臨停；2024 轉角長出雜草並有機車停放",
+    "service": "官方清運點「為公路98號」15:41（距 30 m）；路線 5 約 16:34–16:38、路線 1 約 17:39–17:43",
+    "reading": "間歇出現的清運點旁置放；24 小時設施與圍牆轉角提供倚放處",
+    "stop_dist_m": 30.0,
+    "type": "清運點旁提前置放型"
+   }
+  ],
+  "generated": "2026-12-01 13:08（Asia/Taipei, UTC+8）",
+  "n_verified": 5,
+  "n_extra": 1,
+  "n_total": 14
+ }
+}
