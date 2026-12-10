@@ -1,0 +1,72 @@
+{
+ "note": "苗圖紙導覽與任務卡內容。改文字直接改這個檔，不必動程式。element 用 CSS 選擇器；before 為每步開始前的介面動作：cat（切到資料分頁）、lay（切到圖層分頁）、open（展開左側或手機抽屜）、fold（收起手機抽屜）、kid（打開第一個分析步驟的結果）、kidN（打開第 N 個分析步驟）、toolbox（打開工具箱）、close（關閉工具箱與右側）。need 為開始前要先開啟的主題圖資代號。更新 2026-12-10 22:20（Asia/Taipei，UTC+8）",
+ "welcome": {
+  "title": "歡迎來到苗圖紙",
+  "lead": "用公開資料看苗栗市：公園走不走得到、垃圾車幾點來、早餐店開在哪條街。",
+  "themes": ["park", "garbage", "bfast"],
+  "tour": "60 秒導覽",
+  "skip": "先自己逛逛"
+ },
+ "tours": {
+  "desktop": {
+   "title": "60 秒導覽",
+   "need": "park",
+   "steps": [
+    {"element": "#brandBox", "before": "open", "title": "標頭小卡", "text": "目前開的主題名稱在這裡。「許願池」可以回報錯誤或許願；「?」隨時重看導覽與操作說明。"},
+    {"element": "[data-ai=\"catalog\"]", "before": "cat", "title": "資料：主題圖資", "text": "整理好的成套地圖。按一下主題，整組圖層加到地圖上；也可以往下加入單一圖資。"},
+    {"element": "[data-ai=\"layers\"]", "before": "lay", "title": "圖層", "text": "地圖上正在顯示的圖層。眼睛開關顯示、調色盤改顏色、拖曳改上下順序；群組標頭的眼睛可以整組隱藏。"},
+    {"element": "#legend", "before": "close", "title": "圖例", "text": "顏色與符號的意思。標著虛線框「推估」的，是依模型推算的結果，不是實測。按 × 可收成膠囊。"},
+    {"element": "#cards [data-act=\"kopen\"]", "before": "lay", "title": "分析步驟", "text": "主題底下的分析步驟。點一下，右側會出現這一步的數字與表格。"},
+    {"element": "#toolboxBtn", "before": "close", "title": "工具箱", "text": "想自己分析時從這裡開始：用「離多遠？」「夠不夠用？」這類問題找方法，對任何圖層加一步分析。"}
+   ]
+  },
+  "mobile": {
+   "title": "60 秒導覽",
+   "need": "park",
+   "steps": [
+    {"element": ".col-cat .tabs", "before": "fold", "title": "資料與圖層", "text": "下方抽屜。點「資料」挑主題，點「圖層」看地圖上有哪些圖層；再按右邊箭頭收起。"},
+    {"element": "[data-ai=\"catalog\"]", "before": "cat", "title": "開一組主題", "text": "按一下主題，地圖就會換成這組資料。"},
+    {"element": "#cards [data-act=\"kopen\"]", "before": "lay", "title": "看分析結果", "text": "點分析步驟，結果會從下方升起；往下滑看表格。"},
+    {"element": "#wishBtn", "before": "fold", "title": "許願池", "text": "看不懂、發現錯誤或想要新功能，都可以在這裡告訴我們。"}
+   ]
+  }
+ },
+ "tasks": [
+  {
+   "id": "park",
+   "title": "公園夠不夠用？",
+   "lead": "看苗栗市每個地方的人，平均分到多少公園面積。",
+   "need": "park",
+   "steps": [
+    {"element": "#cards [data-act=\"kopen\"]", "before": "lay", "title": "第 1 步：打開分析", "text": "「每人分到多少面積」把每座公園的面積，依步行時間分給走得到的人。點它看結果。"},
+    {"element": "#sideBox", "before": "kid", "title": "第 2 步：讀數字", "text": "全市平均每人分到幾平方公尺、多少人低於標準、每座公園分給多少人，都在這裡。"},
+    {"element": "#legend", "before": "close", "title": "第 3 步：找缺口", "text": "地圖上顏色越淺，每人分到的公園面積越少。找找看你家附近是深還是淺。"}
+   ]
+  },
+  {
+   "id": "bfast",
+   "title": "哪幾條街是早餐街？",
+   "lead": "早餐店沿街成排的路，很可能是早上通勤的幹道。",
+   "need": "bfast",
+   "steps": [
+    {"element": "#cards [data-act=\"kopen\"]", "before": "lay", "title": "第 1 步：沿街密度", "text": "把早餐店依街道統計，每公里幾家。點它看結果。"},
+    {"element": "#sideBox", "before": "kid", "title": "第 2 步：看排行", "text": "表格列出每條街的家數與每公里家數。家數多、密度又高的，就是候選的早餐街。"},
+    {"element": "#map", "before": "close", "title": "第 3 步：對照地圖", "text": "地圖上的虛線是推估結果，越粗越密。對照看看是不是你早上會經過的路。"}
+   ]
+  },
+  {
+   "id": "addstep",
+   "title": "自己加一步分析",
+   "lead": "對任何圖層加上「走得到的範圍」，看幾分鐘內走得到哪裡。",
+   "need": "park",
+   "steps": [
+    {"element": "[data-ai=\"add-step\"]", "before": "lay", "title": "第 1 步：加一步分析", "text": "每個圖層都可以加分析。也可以從上方的「工具箱」開始。"},
+    {"element": "#fxMenu", "before": "toolbox", "title": "第 2 步：選工具", "text": "上方選要分析的圖層，再找「遠近」裡的「走得到的範圍」。工具都用白話問題寫成。"},
+    {"element": "#toolboxBtn", "before": "close", "title": "第 3 步：設定與套用", "text": "選好工具後，右側會出現條件（例如幾分鐘），按「套用」就會算出結果，出現在圖層的分析步驟裡。"}
+   ]
+  }
+ ],
+ "hints": {
+  "side": {"title": "這一步的結果", "text": "數字與表格在上方；計算條件、產製紀錄與樣式收在下方的折疊區。"}
+ }
+}

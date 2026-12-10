@@ -1,9 +1,9 @@
 # HANDOFF｜苗圖紙（苗栗市地圖工作台）
 
-- 更新時間：2026-12-10 21:22（Asia/Taipei，UTC+08:00）
-- 目前版本：studio v10.15.0（2026-12-10 21:22；主題群組整組隱藏／顯示；見 `notes/DEV-NOTE-studio-v10.15.md`、上線步驟 `notes/上線單-第一波-2026-12-10.md`）
-- 下一步（依序）：⓪ 使用者依上線單建 repo、推送、開 Pages，上線驗收 → 樂圾車車賽① 公園「合理使用面積」數據與逐園可用比例、手搖飲的檢視工具（待使用者決定）② 幼兒園、公園、餐飲另找乾淨來源 ② 互動體驗 MVP（ADR-36）③ V11。
-- 規格：`SPEC.md`（ADR-01～53；36 待開發；35 已由 39 取代）。改決策請新增 ADR 取代。
+- 更新時間：2026-12-10 22:22（Asia/Taipei，UTC+08:00）
+- 目前版本：studio v10.16.0（2026-12-10 22:22；操作說明與新手引導；見 `notes/DEV-NOTE-studio-v10.16.md`）。線上 https://gongfa-miaoli.github.io/miaoli-gis/ ，推送 main 即自動部署
+- 下一步（依序）：① 整合「超不精準地圖」文史軌跡與糖鐵（`notes/分析單-超不精準地圖整合評估-2026-12-10.md`）③ 手機實機、歷史圖、維修切換手動驗收 ④ 樂圾車車賽
+- 規格：`SPEC.md`（ADR-01～54；36 待開發；35 已由 39 取代）。改決策請新增 ADR 取代。
 - AI 協作入口：`AGENTS.md`（檔案地圖、段落索引、`window.STUDIO` 狀態介面、測試方式）。
 - 規劃歷程：`notes/規劃單-改版規劃歷程-2026-12-05至12-09.md`（原 Claude 文件轉存，不再更新）
 - 進度：`progress/milestones.json`、`progress/log.json`。**每次發版都要更新**。
@@ -49,3 +49,5 @@
 - 產生效果資料：`python3 scripts/34_pop_points.py`、`python3 scripts/35_entries.py`、`python3 scripts/36_geo_export.py`（需 geopandas；不要加 -I）。
 - 上下游追溯、河道分級依線段數化方向判斷流向，圳路分合處可能中斷（DEV-NOTE v9.0）。
 - 水圳與水路圖層含先前工作遺留的推估與雜訊，站上專案尚未純化（ADR-37）。
+
+- 版本控制（2026-12-10 21:32 起）：專案已是 git repo，遠端 gongfa-miaoli/miaoli-gis。`.github/workflows/` 為受保護位置，AI 無法代改，需由使用者在終端機修改。

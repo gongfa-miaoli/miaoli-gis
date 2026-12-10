@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>操作說明｜苗圖紙</title>
+<meta name="description" content="苗圖紙操作說明：快速上手、名詞表、常見問題。">
+<!-- 苗圖紙操作說明。2026-12-10 22:20（Asia/Taipei，UTC+8）建立；可直接列印成 A4（瀏覽器列印 → 另存 PDF） -->
+<script src="site-status.js?v=1"></script>
+<style>
+:root{--paper:#F5F3EF;--ink:#2A2825;--ink2:#5A564F;--ink3:#77726A;--line:#EBE8E3;--accent:#F08A24;--green:#33684B;--font:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.8}
+header{max-width:760px;margin:0 auto;padding:28px 20px 8px}
+header a.back{display:inline-block;margin-bottom:12px;color:var(--ink2);text-decoration:none;font-size:14px}
+header h1{margin:0;font-size:26px;letter-spacing:.08em}
+header p{margin:6px 0 0;color:var(--ink2)}
+nav.toc{max-width:760px;margin:12px auto 0;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px}
+nav.toc a{padding:4px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:8px 20px 48px}
+section{background:#fff;border-radius:20px;padding:20px 24px;margin:16px 0;box-shadow:0 1px 3px rgba(42,40,37,.06)}
+h2{margin:0 0 8px;font-size:20px;letter-spacing:.06em}
+h3{margin:16px 0 4px;font-size:16px}
+ol,ul{padding-left:22px;margin:6px 0}
+li{margin:4px 0}
+dl{margin:0}
+dt{font-weight:700;margin-top:10px}
+dd{margin:2px 0 0;color:var(--ink2)}
+.tag{display:inline-block;padding:0 8px;border-radius:999px;border:1px dashed var(--ink3);font-size:12px;color:var(--ink2);line-height:20px;vertical-align:1px}
+.key{display:inline-block;min-width:24px;padding:0 6px;border-radius:8px;border:1px solid var(--line);background:var(--paper);font-size:13px;text-align:center;line-height:22px}
+.note{color:var(--ink3);font-size:14px}
+a{color:var(--green)}
+@media print{
+  body{background:#fff;font-size:11pt}
+  header a.back,nav.toc{display:none}
+  section{box-shadow:none;border:1px solid var(--line);break-inside:avoid;page-break-inside:avoid}
+  @page{size:A4;margin:14mm}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="studio.html">← 回到苗圖紙</a>
+  <h1>苗圖紙操作說明</h1>
+  <p>用公開資料看苗栗市：公園走不走得到、垃圾車幾點來、早餐店開在哪條街。</p>
+</header>
+<nav class="toc" aria-label="目錄"><a href="#start">快速上手</a><a href="#tasks">三個練習</a><a href="#phone">手機</a><a href="#words">名詞表</a><a href="#faq">常見問題</a><a href="#data">資料與授權</a></nav>
+<main>
+<section id="start">
+  <h2>快速上手</h2>
+  <ol>
+    <li><b>挑一組主題：</b>左側「資料」分頁最上面是主題圖資，按一下就會把整組地圖打開，例如「公園近用」。</li>
+    <li><b>看圖例：</b>地圖左下的圖例說明顏色與符號。標著 <span class="tag">推估</span> 的是依模型推算的結果。圖例按 × 收成膠囊，按膠囊再展開。</li>
+    <li><b>開關圖層：</b>「圖層」分頁列出地圖上的圖層。眼睛按鈕開關顯示，調色盤改顏色與分類，拖曳可以調上下順序；主題標頭的眼睛可以整組隱藏。</li>
+    <li><b>看分析結果：</b>圖層底下的「分析步驟」，點一下，右側會出現這一步的數字與表格；計算條件收在下方折疊區。</li>
+    <li><b>自己分析：</b>上方「工具箱」用白話問題分類（離多遠？這裡有多少？夠不夠用？），選一個圖層、選一個工具、設定條件後按「套用」。</li>
+  </ol>
+  <p class="note">標頭的 <span class="key">?</span> 可以隨時重看 60 秒導覽與任務卡。</p>
+</section>
+
+<section id="tasks">
+  <h2>三個練習</h2>
+  <h3>公園夠不夠用？</h3>
+  <ol><li>開「公園近用」。</li><li>點分析步驟「每人分到多少面積」。</li><li>右側看全市平均、低於標準的人口比例；地圖上顏色越淺，每人分到越少。</li></ol>
+  <h3>哪幾條街是早餐街？</h3>
+  <ol><li>開「早餐店」。</li><li>點分析步驟「沿街密度」。</li><li>右側表格依每公里家數排序，地圖上的虛線越粗越密。</li></ol>
+  <h3>自己加一步分析</h3>
+  <ol><li>在任一圖層按「＋ 加一步分析」，或從上方「工具箱」開始。</li><li>選「走得到的範圍」，設定分鐘數，按「套用」。</li><li>結果會出現在這個圖層的分析步驟裡，可以再加下一步。</li></ol>
+</section>
+
+<section id="phone">
+  <h2>在手機上</h2>
+  <ul>
+    <li>下方抽屜有「資料」「圖層」兩個分頁，點分頁拉開，按右邊箭頭收起。</li>
+    <li>開主題後抽屜會自動收起，先看地圖。</li>
+    <li>點分析步驟，結果從下方升起；往下滑看表格，按上方箭頭收起。</li>
+    <li>畫圖、量測、輸出等功能建議用電腦操作。</li>
+  </ul>
+</section>
+
+<section id="words">
+  <h2>名詞表</h2>
+  <dl>
+    <dt>圖資</dt><dd>一份整理好的地圖資料，例如「公園」「垃圾車清運點」。</dd>
+    <dt>主題圖資</dt><dd>為了回答一個問題整理好的一組圖資與分析步驟，例如「公園近用」。</dd>
+    <dt>圖層</dt><dd>加到地圖上的圖資。可以開關、改顏色、調順序。</dd>
+    <dt>分析步驟／分析結果</dt><dd>對圖層做的一次分析（例如「走得到的範圍」）以及它算出來的地圖與數字。</dd>
+    <dt>資料等級</dt><dd>每份圖資都標有等級：<b>既有圖資</b>（政府或 OSM 原始資料）、<b>研究繪製</b>（我們依文獻與舊圖整理）、<b>推估</b>（依模型推算）、<b>工作資料</b>（調查中）。</dd>
+    <dt>推估 <span class="tag">推估</span></dt><dd>依人口推估、路網最短路徑等方法算出的結果，用來比較與討論，不是實際量測。</dd>
+    <dt>門牌推估人口</dt><dd>把最小統計區的人口平均分給區內的門牌點，用來估計「走得到的人有多少」。</dd>
+  </dl>
+</section>
+
+<section id="faq">
+  <h2>常見問題</h2>
+  <h3>我改了地圖，下次還在嗎？</h3>
+  <p>網站不會自動保存你改過的內容，關閉或離開前會提醒你。要保存，請用標頭的「我的專案 → 儲存專案檔」，下次再「開啟專案檔」。只開主題沒有改動的話，用分享連結就能回到同一個畫面。</p>
+  <h3>怎麼把地圖分享給別人？</h3>
+  <p>「我的專案 → 複製分享連結」會帶著主題與視角；含自己上傳或繪製的內容，請分享專案檔。上方「輸出」可以下載地圖圖片。</p>
+  <h3>為什麼位置有點誤差？</h3>
+  <p>舊圖與現況疊合、地址轉成座標、推估方法都有誤差。每個圖層的「⋯ → 圖資說明」寫有來源、方法與限制。</p>
+  <h3>資料多久更新？</h3>
+  <p>各圖資的資料版本寫在圖資說明裡。發現過時或錯誤，請到許願池告訴我們。</p>
+  <h3>看不懂、發現錯誤、想要新功能？</h3>
+  <p>按標頭的「許願池」填表，我們一則一則看。</p>
+</section>
+
+<section id="data">
+  <h2>資料與授權</h2>
+  <p>程式碼以 MIT 授權開源；圖資依各來源授權使用，包括 OpenStreetMap（ODbL）、內政部國土測繪中心、內政部戶政司、環境部、苗栗市公所、樂圾通（垃圾車清運點與時刻）、國土管理署、交通部 TDX、中央研究院人社中心臺灣百年歷史地圖等。完整清單請見苗圖紙標頭的「©」。</p>
+</section>
+</main>
+</body>
+</html>

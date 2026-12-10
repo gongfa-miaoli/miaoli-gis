@@ -499,7 +499,7 @@ function renderCards(){
   const gHTML = G => { const fold = groupFold.has(G.id), on = groupMembers(G.id).some(L => L.visible);
     return `<section class="lgroup${fold ? " fold" : ""}${on ? "" : " hid"}" data-group="${esc(G.id)}" data-ai="layer-group"><div class="lg-head" draggable="true" data-gdrag="${esc(G.id)}" title="拖曳標題可移動整組"><span class="grip" aria-hidden="true">⋮⋮</span><button class="caret" type="button" data-gfold="${esc(G.id)}" aria-expanded="${!fold}" aria-label="${fold ? "展開" : "收合"}群組">${CHEV}</button><button class="eye geye" type="button" data-gvis="${esc(G.id)}" aria-pressed="${on}" aria-label="${on ? "隱藏" : "顯示"}整組：${esc(gTitle(G.id))}" title="${on ? "隱藏" : "顯示"}整組">${on ? EYE : EYE_OFF}</button><b>${esc(gTitle(G.id))}</b><span class="n">${G.items.length}</span>${G.id !== "_own" ? `<button class="lg-rm" type="button" data-theme-rm="${esc(G.id)}" title="把這組圖層從地圖移除">移除整組</button>` : ""}</div><div class="lg-body">${G.items.map(([L, i]) => cardHTML(L, i, tops.length)).join("")}</div></section>`; };
   $("#layCount").textContent = tops.length ? `地圖上的圖層（${tops.length}）` : "地圖上的圖層";
-  $("#cards").innerHTML = (tops.length ? groups.map(gHTML).join("") : `<p class="empty">地圖上還沒有圖層。到「資料」開啟一組主題圖資，或加入單一圖資。</p>`) + `<section class="lgroup basegroup"><div class="lg-head"><b>範圍與底圖</b></div><div class="lg-body">${fixed}${refVilCard()}${basemapCard()}</div></section>`;
+  $("#cards").innerHTML = (tops.length ? groups.map(gHTML).join("") : `<div class="empty"><p>地圖上還沒有圖層。先開一組主題圖資看看。</p><button class="btn secondary" type="button" data-help-go="cat">到「資料」挑主題</button></div>`) + `<section class="lgroup basegroup"><div class="lg-head"><b>範圍與底圖</b></div><div class="lg-body">${fixed}${refVilCard()}${basemapCard()}</div></section>`;
   if(justUid != null){ const el = $(`#cards [data-uid="${justUid}"]`); if(el){ el.classList.add("just"); el.scrollIntoView({block:"nearest"}); } justUid = null; }
   placeMenus();
 }
@@ -2144,7 +2144,14 @@ window.STUDIO = Object.freeze({
   project(){ return projectJSON(); },
   async openProject(p){ await loadProject(p); return this.state(); },
   select(uid, i){ const L = byUid(uid); if(!L) return false; selectItem(L, +i, true); return true; },
-  open(uid){ const L = byUid(uid); if(!L) return false; if(L.analysis) openEffect(L); else { L.open = true; setActive(L); } return true; }
+  open(uid){ const L = byUid(uid); if(!L) return false; if(L.analysis) openEffect(L); else { L.open = true; setActive(L); } return true; },
+  // 第十版之十六：新手引導（studio-help.js）用的介面動作
+  ui:Object.freeze({
+    showTab:t => showTab(t), unfold:() => { if($("#colCat").classList.contains("folded")) fold("colCat", false); }, fold:() => fold("colCat", true), narrow:() => NARROW.matches,
+    themes:() => Object.fromEntries(stations.map(s => [s.id, {title:s.title, desc:s.desc}])), hasTheme:id => layers.some(L => L.theme === id),
+    openTheme:id => openStation(id, true), openKid:n => { const K = layers.filter(L => L.parent && L.visible !== false)[n] || layers.filter(L => L.parent)[n]; if(K) openEffect(K); return !!K; },
+    openToolbox:() => { if(!fxMenuFor) $("#toolboxBtn")?.click(); }, closeMenus:() => closeFxMenu()
+  })
 });
 
 map.on("load", async () => {
@@ -2153,11 +2160,13 @@ map.on("load", async () => {
   if(ui0.fold){ fold("colCat", !!ui0.fold.cat); $("#rowsBox").classList.toggle("folded", !!ui0.fold.rows); $("#rowsToggle").setAttribute("aria-expanded", String(!ui0.fold.rows)); }
   else { if(innerWidth < 1000) fold("colCat", true); $("#rowsBox").classList.add("folded"); $("#rowsToggle").setAttribute("aria-expanded", "false"); }   // 資料列預設收起
   if(NARROW.matches) fold("colCat", true);
-  legendOn = ui0.lg2 !== false;   // 第十版之十一：改用新鍵，舊版預設關閉的紀錄不沿用 if(ui0.refVil === false) refVil = false; renderTools(); renderLegend();
+  legendOn = ui0.lg2 !== false;   // 第十版之十一：改用新鍵，舊版預設關閉的紀錄不沿用
+  if(ui0.refVil === false) refVil = false; renderTools(); renderLegend();   // 第十版之十六：修正上一行註解吃掉這段程式
   setBasemap(ui0.basemap || "street");
   await loadStations(); showTab("cat");
   await restore(); if(layers.length) showTab("lay");
   layout();
+  document.dispatchEvent(new Event("studio-ready"));   // 第十版之十六：通知新手引導
   if(!location.hash) map.fitBounds(BOUNDS, {padding:24, duration:0});
 });
 })();

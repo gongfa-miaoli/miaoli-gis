@@ -490,6 +490,41 @@
      "href": "../notes/DEV-NOTE-studio-v10.15.md"
     }
    ]
+  },
+  {
+   "time": "2026-12-10 21:32 Asia/Taipei (UTC+08:00)",
+   "version": "10.15",
+   "milestone": "D1",
+   "title": "第一波上線",
+   "points": [
+    "https://gongfa-miaoli.github.io/miaoli-gis/",
+    "部署流程版本對齊後成功",
+    "線上驗收：主題、圖磚、底圖、分析皆正常"
+   ],
+   "links": [
+    {
+     "text": "上線單",
+     "href": "../notes/上線單-第一波-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 22:22 Asia/Taipei (UTC+08:00)",
+   "version": "10.16",
+   "milestone": "D1",
+   "title": "操作說明與新手引導",
+   "points": [
+    "歡迎卡與 60 秒導覽（電腦、手機）",
+    "三張任務卡",
+    "操作說明頁 help.html",
+    "空白狀態與一次性提示"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.16.md"
+    }
+   ]
   }
  ]
 }

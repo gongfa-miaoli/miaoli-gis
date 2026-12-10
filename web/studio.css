@@ -734,3 +734,36 @@ dialog.wish .about-head .btn.text{height:30px;padding:0 10px;font-size:12px}
 .lgroup.hid .lg-head b{color:var(--ink-3)}
 .lgroup.hid .lg-body{opacity:.55}
 @media (max-width:720px){ .lg-head .geye{width:40px;height:40px} }
+
+/* ---------- 第十版之十六：新手引導 2026-12-10 22:20（Asia/Taipei，UTC+8） ---------- */
+.bb-help{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:14px;font-weight:700;line-height:1;padding:0;flex-shrink:0;cursor:pointer}
+.bb-help:hover,.bb-help[aria-expanded="true"]{background:var(--tint);color:var(--ink)}
+#stage:has(#colCat.folded) .brandbox .bb-help{display:inline-grid;place-items:center}
+.help-menu{position:fixed;z-index:80;min-width:220px}
+.help-menu a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14px}
+.help-menu a:hover{background:var(--paper-hi)}
+.help-menu .hm-h{display:block;padding:6px 12px 2px;font-size:12px;color:var(--ink-3);letter-spacing:.08em}
+.help-menu .hm-ok{margin-left:6px;color:var(--accent-ink, #33684B);font-weight:700}
+#cards .empty{padding:18px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+#cards .empty p{margin:0;color:var(--ink-2);font-size:14px;line-height:1.6}
+dialog.welcome{max-width:560px}
+.wl-lead{font-size:16px;line-height:1.7;margin:6px 0 14px;color:var(--ink)}
+.wl-themes{display:grid;gap:8px}
+.wl-theme{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer}
+.wl-theme:hover{background:var(--paper-hi);border-color:var(--accent)}
+.wl-theme b{font-size:15px}
+.wl-theme span{font-size:13px;color:var(--ink-3);line-height:1.5}
+.wl-acts{display:flex;gap:8px;margin:16px 0 6px;flex-wrap:wrap}
+.driver-popover.mg-pop{font-family:var(--font);border-radius:16px;padding:16px 18px;max-width:320px;color:var(--ink);box-shadow:var(--shadow-pop)}
+.driver-popover.mg-pop .driver-popover-title{font-size:16px;font-weight:700;letter-spacing:.04em}
+.driver-popover.mg-pop .driver-popover-description{font-size:14px;line-height:1.65;color:var(--ink-2)}
+.driver-popover.mg-pop .driver-popover-progress-text{font-size:12px;color:var(--ink-3)}
+.driver-popover.mg-pop .driver-popover-footer button{border-radius:999px;padding:6px 14px;font-size:13px;text-shadow:none;border:1px solid var(--line);background:var(--surface)}
+.driver-popover.mg-pop .driver-popover-next-btn{background:var(--accent);border-color:var(--accent);color:#2B2118;font-weight:700}
+@media (max-width:720px){
+  .brandbox .bb-help,#stage:has(#colCat.folded) .brandbox .bb-help{order:4;display:inline-grid;place-items:center;width:32px;height:32px}
+  .brandbox .bb-wish,#stage:has(#colCat.folded) .brandbox .bb-wish{order:5}
+  .brandbox .bb-cc,#stage:has(#colCat.folded) .brandbox .bb-cc{order:6}
+  dialog.welcome{width:calc(100% - 16px)}
+  .driver-popover.mg-pop{max-width:calc(100vw - 24px)}
+}
