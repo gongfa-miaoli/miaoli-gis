@@ -132,8 +132,13 @@ const SINICA_ATTR = "中央研究院人社中心 臺灣百年歷史地圖";
 [["ref_irr1979", "1979 土地灌溉利用圖", "1979_Landuse_25K_Miaoli", "png", "判讀水圳、埤塘與農地；水圳研究常用"],
  ["ref_pao1904", "1904 臺灣堡圖（明治版）", "JM20K_1904", "jpg", "日治初期的聚落、道路與水路"],
  ["ref_pao1921", "1921 臺灣堡圖（大正版）", "JM20K_1921", "jpg", "大正年間的街庄與水圳"],
- ["ref_jm1921", "1921 地形圖（二萬五千分之一）", "JM25K_1921", "png", "地形、道路與聚落"]].forEach(([id, name, img, ext, desc]) =>
-  CATALOG.push({id, name, group:"參考圖與歷史圖", geom:"raster", desc, cat:[], num:[], style:{opacity:.75}, url:SINICA(img, ext), max:17, attr:SINICA_ATTR, src:SINICA_ATTR, note:"舊圖與現況有套疊誤差，判讀時請對照多個地標"}));
+ ["ref_jm1921", "1921 地形圖（二萬五千分之一）", "JM25K_1921", "png", "地形、道路與聚落"],
+ ["ref_am1944", "1944 美軍地形圖（二萬五千分之一）", "AM25K_1944A", "png", "美軍繪製，可辨識糖鐵與支線"],
+ ["ref_am1944air", "1944 美軍航照圖（二萬五千分之一）", "AM25K_1944B", "png", "航照，可比對水圳與軌道路基"],
+ ["ref_tm1950", "1950 臺灣地形圖（二萬五千分之一）", "TM25K_1950", "png", "戰後初期的軌道與市街"],
+ ["ref_tm1955", "1955 二萬五千分一臺灣省圖", "TM25K_1955", "png", "1955 年仍有糖鐵"],
+ ["ref_sugar1953", "1953 臺糖鐵道網圖（十五萬分之一）", "TM150K_1953", "png", "臺糖鐵道的全網示意"]].forEach(([id, name, img, ext, desc]) =>
+  CATALOG.push({id, name, group:"參考圖與歷史圖", geom:"raster", desc, cat:[], num:[], style:{opacity:.75}, url:SINICA(img, ext), max:/^(AM25K|TM25K_1955|TM150K)/.test(img) ? 15 : 17, attr:SINICA_ATTR, src:SINICA_ATTR, note:"舊圖與現況有套疊誤差，判讀時請對照多個地標"}));
 CATALOG.push({id:"ref_photo", name:"正射影像（疊圖）", group:"參考圖與歷史圖", geom:"raster", desc:"可疊在資料下方調透明度；要當底圖請用圖層清單最下方的「底圖」", cat:[], num:[], style:{opacity:.6}, url:"https://wmts.nlsc.gov.tw/wmts/PHOTO2/default/GoogleMapsCompatible/{z}/{y}/{x}", max:20, attr:"正射影像：內政部國土測繪中心", src:"內政部國土測繪中心"});
 CATALOG.forEach(c => CATI[c.id] = c);
 // 類別的預設顏色與圖示：依意義對應，資料筆數變動時顏色不會跟著換
@@ -1906,7 +1911,7 @@ async function restore(){
 
 /* ---------- 專案分頁：站上專案（我們做好的）與我的專案（第八版） ---------- */
 let stations = [], stationId = null;
-const PROJ_VER = "20261210-2350";   // 主題圖資檔更新時改這裡，避免瀏覽器快取舊檔
+const PROJ_VER = "20261211-0010";   // 主題圖資檔更新時改這裡，避免瀏覽器快取舊檔
 function showTab(t){
   ["lay", "cat"].forEach(k => { const on = k === t; $(`#tab${k[0].toUpperCase() + k.slice(1)}`).setAttribute("aria-selected", String(on)); $(`#${k}Pane`).hidden = !on; });
 }

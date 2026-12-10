@@ -1624,6 +1624,314 @@
     "rumor": 0,
     "has_photo": 1
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8217,
+     24.5601
+    ]
+   },
+   "properties": {
+    "id": "off-ting",
+    "name": "苗栗郡役所（原苗栗廳舍）",
+    "kind": "官署",
+    "year": "1906–1945",
+    "summary": "1906 年落成的苗栗廳舍，1909 年廢廳後改為苗栗支廳，1920 年起為苗栗郡役所，是郡的行政中心。位置依機關位置圖標示，誤差約 60 至 100 公尺；論文文字記為中正路 142 號，與圖上位置不一致。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖；文字見第二章第二節",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8231,
+     24.5623
+    ]
+   },
+   "properties": {
+    "id": "off-yakuba",
+    "name": "苗栗街役場",
+    "kind": "官署",
+    "year": "1920–1945",
+    "summary": "1920 年由區役場改稱街役場，1923 年原地改建為磚造，是苗栗街的自治行政機關。位置在今中正路 350 號、第一銀行北側，點位由門牌鄰號推算，誤差約 30 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）第二章第二節；中正路門牌資料",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82416,
+     24.56245
+    ]
+   },
+   "properties": {
+    "id": "off-red1",
+    "name": "官署類符號（1921 堡圖，北）",
+    "kind": "官署",
+    "year": "1921",
+    "summary": "1921 年臺灣堡圖在苗栗街舊市區東側標有紅色圓圈符號，位置接近街役場，屬官署類標示，確切用途以現有文獻無法判定。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：1921 臺灣堡圖（中研院臺灣百年歷史地圖）",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82402,
+     24.56181
+    ]
+   },
+   "properties": {
+    "id": "off-red2",
+    "name": "官署類符號（1921 堡圖，南）",
+    "kind": "官署",
+    "year": "1921",
+    "summary": "1921 年臺灣堡圖在上一處紅圈南側相鄰標有另一個圓圈符號，同屬官署類標示，確切用途以現有文獻無法判定。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：1921 臺灣堡圖（中研院臺灣百年歷史地圖）",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.81703,
+     24.54608
+    ]
+   },
+   "properties": {
+    "id": "off-sugar",
+    "name": "苗栗製糖所（今南苗法院一帶）",
+    "kind": "製糖所",
+    "year": "1920–1952",
+    "summary": "1920 年前後設立，先後由新竹製糖、昭和製糖、大日本製糖經營，戰後 1952 年廢廠。1944 年美軍二萬五千分之一地形圖在此標註 Sugar Refinery，舊址在今臺灣苗栗地方法院一帶。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：1944 美軍二萬五千分之一地形圖；日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82495,
+     24.56386
+    ]
+   },
+   "properties": {
+    "id": "off-school1",
+    "name": "苗栗公學校（第一公學校）",
+    "kind": "學校",
+    "year": "1898起",
+    "summary": "日治時期苗栗街供臺灣人子弟就讀的公學校，圖 2-15 標為「第一公校」，位置在今建功國小一帶，誤差約 100 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82341,
+     24.56062
+    ]
+   },
+   "properties": {
+    "id": "off-school-elem",
+    "name": "苗栗小學校",
+    "kind": "學校",
+    "year": "日治時期",
+    "summary": "供日本籍學童就讀的小學校，位在中正路東側，鄰近郡役所與警察直轄所。位置誤差約 60 至 100 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.81472,
+     24.55313
+    ]
+   },
+   "properties": {
+    "id": "off-school2",
+    "name": "苗栗第二公學校",
+    "kind": "學校",
+    "year": "日治時期",
+    "summary": "南苗的公學校，圖 2-15 標為「第二公校」，位置在今大同國小一帶，誤差約 100 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82257,
+     24.55966
+    ]
+   },
+   "properties": {
+    "id": "off-police",
+    "name": "苗栗警察直轄所",
+    "kind": "官署",
+    "year": "日治時期",
+    "summary": "市街內的警察機構，圖 2-15 標在郡役所東南側。位置誤差約 60 至 100 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.82048,
+     24.55898
+    ]
+   },
+   "properties": {
+    "id": "off-post",
+    "name": "苗栗二等郵便電信局",
+    "kind": "官署",
+    "year": "日治時期",
+    "summary": "辦理郵政與電信業務的二等局，圖 2-15 標在郡役所西側的中正路邊。位置誤差約 60 至 100 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8191,
+     24.55519
+    ]
+   },
+   "properties": {
+    "id": "off-market",
+    "name": "苗栗市場",
+    "kind": "官署",
+    "year": "日治時期",
+    "summary": "南苗市街內的公有市場，圖 2-15 標在南苗街區東緣。位置誤差約 60 至 100 公尺。",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "資料來源：日治時期苗栗街聚落發展與變遷（陳鸞鳳指導）圖 2-15，底圖為 1927 年陸地測量部二萬五千分之一地形圖",
+    "link": "",
+    "link_label": "",
+    "rumor": 0,
+    "has_photo": 0
+   }
   }
  ]
 }

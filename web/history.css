@@ -21,3 +21,9 @@
 .hist-thumb:hover,.hist-thumb:focus-visible{border-color:var(--seal);outline:none}
 .hist-far .hist-thumb{width:30px;height:30px;border-width:2px}
 @media (max-width:720px){.hc-photo img{max-height:150px}}
+/* 舊鐵道路網（rail.js）小視窗 */
+.rail-pop .maplibregl-popup-content{padding:12px 14px 12px;border-radius:14px;box-shadow:var(--shadow-float);font-family:var(--font);color:var(--ink)}
+.rail-card h3{margin:0 0 4px;font-size:14px;line-height:1.4}
+.rail-card p{margin:0 0 6px;font-size:12.5px;line-height:1.6}
+.rc-tag{display:flex;gap:6px}.rc-tag span{padding:0 9px;border-radius:999px;background:var(--tint);font-size:12px;line-height:20px}
+.rail-card .rc-note{font-size:11px;color:var(--ink-3)}

@@ -94,6 +94,12 @@ def main():
                                      "thumb": th, "credit": credit, "link": link,
                                      "link_label": "看原始資料" if link else "", "rumor": 0 if r["status"] == "OK" else 1,
                                      "has_photo": 1 if photo else 0}})
+    # 官署與舊址（2026-12-11 加入）：位置由文獻、門牌或使用者指認，沒有照片
+    for o in json.loads((SRC / "officials.json").read_text(encoding="utf-8")):
+        feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [o["lon"], o["lat"]]},
+                      "properties": {"id": o["id"], "name": o["name"], "kind": o["kind"], "year": o["year"], "summary": o["summary"],
+                                     "photo": "", "photo_src": "", "asis": 0, "lic": "", "nc": 0, "thumb": "", "credit": "資料來源：" + o["source"],
+                                     "link": "", "link_label": "", "rumor": 0, "has_photo": 0}})
     OUT.write_text(json.dumps({"type": "FeatureCollection", "features": feats}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"寫入 {OUT.relative_to(ROOT)}：{len(feats)} 筆，其中有照片 {sum(f['properties']['has_photo'] for f in feats)} 筆")
     if nosum:

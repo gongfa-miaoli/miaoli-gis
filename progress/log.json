@@ -1,586 +1,626 @@
 {
-  "entries": [
+ "entries": [
+  {
+   "time": "2026-12-09 18:30 Asia/Taipei (UTC+08:00)",
+   "version": "",
+   "milestone": "",
+   "title": "第二版工具列收斂",
+   "points": [
+    "定位為比較好用的 Google urmap",
+    "垃圾車動線模擬列為下一階段構想"
+   ]
+  },
+  {
+   "time": "2026-12-09 21:00 Asia/Taipei (UTC+08:00)",
+   "version": "5.0",
+   "milestone": "V5",
+   "title": "第五版：章來聊視覺準則、效果膠囊列",
+   "points": [
+    "拖曳時版面不動",
+    "右側細部資訊常駐"
+   ],
+   "links": [
     {
-      "time": "2026-12-09 18:30 Asia/Taipei (UTC+08:00)",
-      "version": "",
-      "milestone": "",
-      "title": "第二版工具列收斂",
-      "points": [
-        "定位為比較好用的 Google urmap",
-        "垃圾車動線模擬列為下一階段構想"
-      ]
-    },
-    {
-      "time": "2026-12-09 21:00 Asia/Taipei (UTC+08:00)",
-      "version": "5.0",
-      "milestone": "V5",
-      "title": "第五版：章來聊視覺準則、效果膠囊列",
-      "points": [
-        "拖曳時版面不動",
-        "右側細部資訊常駐"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v5.0.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-09 21:40 Asia/Taipei (UTC+08:00)",
-      "version": "6.1",
-      "milestone": "V6",
-      "title": "浮動面板、可調尺寸、細部資訊三態、樣式分工",
-      "points": [
-        "地圖全幅、面板浮動",
-        "符號編輯器與右側微調"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v6.1.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-09 21:43 Asia/Taipei (UTC+08:00)",
-      "version": "",
-      "milestone": "M0",
-      "title": "制定 M0～M5 規格；規劃改用 repo 內 Markdown",
-      "points": [
-        "專案＝使用者匯出的 JSON 或 PNG，不保存上傳資料",
-        "新專案為空白地圖；拿掉頂端列",
-        "模擬與 Shapefile 匯入延後",
-        "建立 SPEC、HANDOFF、notes、progress、version.json"
-      ],
-      "links": [
-        {
-          "text": "SPEC",
-          "href": "../SPEC.md"
-        },
-        {
-          "text": "規劃歷程",
-          "href": "../notes/規劃單-改版規劃歷程-2026-12-05至12-09.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-09 21:48 Asia/Taipei (UTC+08:00)",
-      "version": "7.0",
-      "milestone": "M0、M1",
-      "title": "拿掉頂端列、正圓與直排數字、專案檔",
-      "points": [
-        "專案選單移到圖層欄標題",
-        "專案以 JSON 匯出保存，開檔完整還原",
-        "地圖圖片選項比照第一代截圖",
-        "瀏覽器只記介面偏好"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v7.0.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-09 22:10 Asia/Taipei (UTC+08:00)",
-      "version": "7.5",
-      "milestone": "M2～M5",
-      "title": "圖資目錄 47 層、門牌人口、四個效果、方案比對、設計系統與列印排版",
-      "points": [
-        "全部公園步行 10 分鐘 50.0%（第一代 50.3%）",
-        "公園與手搖飲服務人口與第一代相差 1% 以內",
-        "方案比對、比對圖卡、PDF 列印",
-        "設計系統改依章來聊準則"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v7.5.md"
-        },
-        {
-          "text": "驗收單",
-          "href": "../notes/驗收單-第一代重現-2026-12-09.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-09 22:45 Asia/Taipei (UTC+08:00)",
-      "version": "8.0",
-      "milestone": "V8",
-      "title": "專案分頁與站上專案、三個效果、新增圖層與繪圖、底圖卡片",
-      "points": [
-        "效果對應成熟 GIS 的服務範圍、最近設施、路徑疊加",
-        "圖層是容器：空白圖層、匯入 CSV（含 TWD97）",
-        "底圖是圖層清單最下方的卡片",
-        "六份站上專案由第一代專區改寫"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v8.0.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 00:30 Asia/Taipei (UTC+08:00)",
-      "version": "9.0",
-      "milestone": "V9",
-      "title": "效果七大類×基本／進階、效果串接、Turf.js 一般效果、量測、AI 狀態介面",
-      "points": [
-        "13 個一般效果（Turf.js 7.5.1）與 4 個路網效果分入七大類",
-        "子圖層可再套效果，專案檔保存輸入關係",
-        "量測距離、方位與面積",
-        "AGENTS.md、data-ai 標記、window.STUDIO 狀態介面"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v9.0.md"
-        },
-        {
-          "text": "分析單",
-          "href": "../notes/分析單-效果分組與進階分層-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 01:08 Asia/Taipei (UTC+08:00)",
-      "version": "10.0",
-      "milestone": "V10",
-      "title": "左右兩面板、工具箱、右側工作區與專案說明",
-      "points": [
-        "左側分頁：專案｜圖層｜圖資",
-        "上方只留工具箱、量測、圖例、輸出",
-        "條件與結果都在右側工作區",
-        "專案說明：用到的圖資、方法與限制"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.0.md"
-        },
-        {
-          "text": "診斷分析單",
-          "href": "../notes/分析單-資訊服務視覺設計診斷-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 01:24 Asia/Taipei (UTC+08:00)",
-      "version": "10.0",
-      "milestone": "紀錄",
-      "title": "規格紀錄：左側上下分割、互動體驗提案 A、資料純化前置；進度與缺口盤點",
-      "points": [
-        "ADR-35～37",
-        "提案 A「在苗栗市醒來的一天」已接受",
-        "水圳圖層與站上專案待純化"
-      ],
-      "links": [
-        {
-          "text": "盤點單",
-          "href": "../notes/盤點單-開發進度與缺口-2026-12-10.md"
-        },
-        {
-          "text": "探討單",
-          "href": "../notes/探討單-苗栗市隨機出生互動體驗-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 09:56 Asia/Taipei (UTC+08:00)",
-      "version": "10.0",
-      "milestone": "D1",
-      "title": "站上專案與圖資純化：討論單",
-      "points": [
-        "水圳圖層重疊量化：整合網與 OSM 重疊 67%、與電子地圖 63%",
-        "建議整併為「研究繪製水路」",
-        "專案回到預設圖層組合，移除跨研究圖層"
-      ],
-      "links": [
-        {
-          "text": "討論單",
-          "href": "../notes/討論單-站上專案與圖資純化-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 10:30 Asia/Taipei (UTC+08:00)",
-      "version": "10.1",
-      "milestone": "D1",
-      "title": "資料純化：研究繪製水路、退役圖層、專案預設組合、沿街密度",
-      "points": [
-        "水圳壓成一層：實線已確認、虛線待查證",
-        "目錄只留現役圖層並標資料等級",
-        "專案只放主題圖資",
-        "早餐軸線改由工具箱沿街密度產生"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.1.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 11:55 Asia/Taipei (UTC+08:00)",
-      "version": "10.2",
-      "milestone": "V10.2",
-      "title": "苗圖紙：資料｜圖層、左上專案區、版權聲明、再設一處放哪裡",
-      "points": [
-        "主題圖資可開啟或整組加入",
-        "程式 MIT，圖資依來源授權",
-        "選址：路口候選、最大涵蓋貪婪法"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.2.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 12:25 Asia/Taipei (UTC+08:00)",
-      "version": "10.3",
-      "milestone": "L1",
-      "title": "人行道（淨寬）、公共設施地標、YouBike 站點",
-      "points": [
-        "國土署人行道 121 段、地標 132 處",
-        "TDX YouBike 50 站",
-        "苗栗市沒有樹穴逐點資料",
-        "主題圖資：人行環境"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.3.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 15:12 Asia/Taipei (UTC+08:00)",
-      "version": "10.4",
-      "milestone": "D1",
-      "title": "清單只留名稱、三組主題圖資、公共設施校正",
-      "points": [
-        "說明改懸停或 ⓘ",
-        "人行道／YouBike／公共設施各一組",
-        "電信門市移除",
-        "OSM × 國土署校正 901 筆，待決純化規則"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.4.md"
-        },
-        {
-          "text": "討論單",
-          "href": "../notes/討論單-公共設施純化-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 15:24 Asia/Taipei (UTC+08:00)",
-      "version": "10.5",
-      "milestone": "D1",
-      "title": "圖層分頁群組結構、公共設施整理表",
-      "points": [
-        "圖層一律在群組裡、一次展開一張",
-        "範圍與底圖移到最下方",
-        "Claude Sheets 整理表 729 筆、31 細類"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.5.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 15:41 Asia/Taipei (UTC+08:00)",
-      "version": "10.6",
-      "milestone": "D1",
-      "title": "圖層拖曳排序、主題圖資純化、公共設施取捨頁",
-      "points": [
-        "卡片與整組可拖曳",
-        "主題不帶村里界等通用資料",
-        "村里界改為參考界線",
-        "取捨頁 750 處逐筆勾選"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.6.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 15:57 Asia/Taipei (UTC+08:00)",
-      "version": "10.7",
-      "milestone": "D1",
-      "title": "生活設施與公共服務 17 個細類圖資",
-      "points": [
-        "取捨 571 要、179 不要",
-        "信仰拆成宮廟、土地公、教會",
-        "市場補上北苗、南苗、中苗",
-        "舊公共設施圖層退出"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.7.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 16:33 Asia/Taipei (UTC+08:00)",
-      "version": "10.8",
-      "milestone": "D1",
-      "title": "樣式移到右側，左側只留快捷按鈕",
-      "points": [
-        "卡片標題列加樣式快捷鈕",
-        "左側展開只剩分析步驟",
-        "右側整合分類、符號、大小與透明度"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.8.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 16:38 Asia/Taipei (UTC+08:00)",
-      "version": "10.8.1",
-      "milestone": "D1",
-      "title": "早餐店主題改為路網流量；SPEC 檢視",
-      "points": [
-        "移除每處服務多少人",
-        "改為走去吃早餐最常經過的路段（前 25%）",
-        "SPEC 排序與時間更正"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.8.1.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 16:44 Asia/Taipei (UTC+08:00)",
-      "version": "10.9",
-      "milestone": "D1",
-      "title": "主題圖資分析步驟重訂；卡片選單不被裁切",
-      "points": [
-        "早餐店：沿街密度找可能的通勤幹道",
-        "手搖飲店退回單一圖資",
-        "公園：未涵蓋人口的冷熱點與各里涵蓋比例",
-        "「⋯」選單固定定位"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.9.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 16:53 Asia/Taipei (UTC+08:00)",
-      "version": "10.10",
-      "milestone": "D1",
-      "title": "公園近用：每人分到多少面積（E2SFCA）",
-      "points": [
-        "工具箱新增「每人分到多少面積」",
-        "公園面積依等時圈分段權重分給走得到的人",
-        "全市平均每人 2.4 m²，88% 人口未達 5 m²"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 17:15 Asia/Taipei (UTC+08:00)",
-      "version": "10.11",
-      "milestone": "D1",
-      "title": "介面減字、用詞統一、圖例常駐",
-      "points": [
-        "效果／子圖層改稱分析步驟",
-        "右側預設收合、細節折疊",
-        "圖例預設顯示，收起留膠囊",
-        "推估標示"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.11.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 17:33 Asia/Taipei (UTC+08:00)",
-      "version": "10.12",
-      "milestone": "D1",
-      "title": "第一波上線準備",
-      "points": [
-        "GitHub Pages 部署流程與組站腳本",
-        "維修關站與公告",
-        "許願池常駐標頭小卡",
-        "手機底部抽屜版面、窄頻省字型"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.12.md"
-        },
-        {
-          "text": "上線單",
-          "href": "../notes/上線單-第一波-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 20:51 Asia/Taipei (UTC+08:00)",
-      "version": "10.13",
-      "milestone": "D1",
-      "title": "許願池改 GitHub、拿掉左上紅圈",
-      "points": [
-        "GitHub Issue 表單自動帶入主題與位置",
-        "標頭小卡拿掉紅圈",
-        "垃圾清運標註樂圾通"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.13.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 21:15 Asia/Taipei (UTC+08:00)",
-      "version": "10.14",
-      "milestone": "D1",
-      "title": "許願池改用 Google 表單站內嵌入",
-      "points": [
-        "站內小視窗嵌入表單",
-        "自動帶入主題、位置、版本",
-        "左側收合時許願池仍常駐"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.14.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 21:22 Asia/Taipei (UTC+08:00)",
-      "version": "10.15",
-      "milestone": "D1",
-      "title": "主題群組整組隱藏／顯示",
-      "points": [
-        "群組標頭加眼睛",
-        "顯示時還原各層原本的開關"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.15.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 21:32 Asia/Taipei (UTC+08:00)",
-      "version": "10.15",
-      "milestone": "D1",
-      "title": "第一波上線",
-      "points": [
-        "https://gongfa-miaoli.github.io/miaoli-gis/",
-        "部署流程版本對齊後成功",
-        "線上驗收：主題、圖磚、底圖、分析皆正常"
-      ],
-      "links": [
-        {
-          "text": "上線單",
-          "href": "../notes/上線單-第一波-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 22:22 Asia/Taipei (UTC+08:00)",
-      "version": "10.16",
-      "milestone": "D1",
-      "title": "操作說明與新手引導",
-      "points": [
-        "歡迎卡與 60 秒導覽（電腦、手機）",
-        "三張任務卡",
-        "操作說明頁 help.html",
-        "空白狀態與一次性提示"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.16.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 23:10 Asia/Taipei (UTC+08:00)",
-      "version": "10.17",
-      "milestone": "D2",
-      "title": "文史軌跡與老照片卡（試做）",
-      "points": [
-        "照片卡小視窗：照片、出處、授權、原始連結",
-        "依授權決定顯示照片或只放連結",
-        "授權檢查腳本與判斷指南",
-        "投稿入口（表單網址待填）"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.17.md"
-        },
-        {
-          "text": "指南",
-          "href": "../notes/指南-文史軌跡照片授權判斷-2026-12-10.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 23:55 Asia/Taipei (UTC+08:00)",
-      "version": "10.17",
-      "milestone": "D2",
-      "title": "文史軌跡改用縮圖標記；30 筆改為「傳聞有照片」",
-      "points": [
-        "有照片的點在地圖上顯示圓形縮圖，沒照片的才用圓點",
-        "31 筆舊資料不再說「找不到」，改寫「傳聞有照片，歡迎提供」並連到投稿",
-        "縮圖由 43 腳本產生（128 px，共約 200 KB）"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.17.md"
-        }
-      ]
-    },
-    {
-      "time": "2026-12-10 23:58 Asia/Taipei (UTC+08:00)",
-      "version": "10.17",
-      "milestone": "D2",
-      "title": "文史軌跡改為主題圖資",
-      "points": [
-        "資料分頁的主題圖資清單可開關文史軌跡",
-        "圖層分頁出現「文史軌跡」群組，可整組移除",
-        "移除地圖右上浮動切換鈕"
-      ],
-      "links": [
-        {
-          "text": "DEV-NOTE",
-          "href": "../notes/DEV-NOTE-studio-v10.17.md"
-        }
-      ]
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v5.0.md"
     }
-  ]
+   ]
+  },
+  {
+   "time": "2026-12-09 21:40 Asia/Taipei (UTC+08:00)",
+   "version": "6.1",
+   "milestone": "V6",
+   "title": "浮動面板、可調尺寸、細部資訊三態、樣式分工",
+   "points": [
+    "地圖全幅、面板浮動",
+    "符號編輯器與右側微調"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v6.1.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-09 21:43 Asia/Taipei (UTC+08:00)",
+   "version": "",
+   "milestone": "M0",
+   "title": "制定 M0～M5 規格；規劃改用 repo 內 Markdown",
+   "points": [
+    "專案＝使用者匯出的 JSON 或 PNG，不保存上傳資料",
+    "新專案為空白地圖；拿掉頂端列",
+    "模擬與 Shapefile 匯入延後",
+    "建立 SPEC、HANDOFF、notes、progress、version.json"
+   ],
+   "links": [
+    {
+     "text": "SPEC",
+     "href": "../SPEC.md"
+    },
+    {
+     "text": "規劃歷程",
+     "href": "../notes/規劃單-改版規劃歷程-2026-12-05至12-09.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-09 21:48 Asia/Taipei (UTC+08:00)",
+   "version": "7.0",
+   "milestone": "M0、M1",
+   "title": "拿掉頂端列、正圓與直排數字、專案檔",
+   "points": [
+    "專案選單移到圖層欄標題",
+    "專案以 JSON 匯出保存，開檔完整還原",
+    "地圖圖片選項比照第一代截圖",
+    "瀏覽器只記介面偏好"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v7.0.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-09 22:10 Asia/Taipei (UTC+08:00)",
+   "version": "7.5",
+   "milestone": "M2～M5",
+   "title": "圖資目錄 47 層、門牌人口、四個效果、方案比對、設計系統與列印排版",
+   "points": [
+    "全部公園步行 10 分鐘 50.0%（第一代 50.3%）",
+    "公園與手搖飲服務人口與第一代相差 1% 以內",
+    "方案比對、比對圖卡、PDF 列印",
+    "設計系統改依章來聊準則"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v7.5.md"
+    },
+    {
+     "text": "驗收單",
+     "href": "../notes/驗收單-第一代重現-2026-12-09.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-09 22:45 Asia/Taipei (UTC+08:00)",
+   "version": "8.0",
+   "milestone": "V8",
+   "title": "專案分頁與站上專案、三個效果、新增圖層與繪圖、底圖卡片",
+   "points": [
+    "效果對應成熟 GIS 的服務範圍、最近設施、路徑疊加",
+    "圖層是容器：空白圖層、匯入 CSV（含 TWD97）",
+    "底圖是圖層清單最下方的卡片",
+    "六份站上專案由第一代專區改寫"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v8.0.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 00:30 Asia/Taipei (UTC+08:00)",
+   "version": "9.0",
+   "milestone": "V9",
+   "title": "效果七大類×基本／進階、效果串接、Turf.js 一般效果、量測、AI 狀態介面",
+   "points": [
+    "13 個一般效果（Turf.js 7.5.1）與 4 個路網效果分入七大類",
+    "子圖層可再套效果，專案檔保存輸入關係",
+    "量測距離、方位與面積",
+    "AGENTS.md、data-ai 標記、window.STUDIO 狀態介面"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v9.0.md"
+    },
+    {
+     "text": "分析單",
+     "href": "../notes/分析單-效果分組與進階分層-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 01:08 Asia/Taipei (UTC+08:00)",
+   "version": "10.0",
+   "milestone": "V10",
+   "title": "左右兩面板、工具箱、右側工作區與專案說明",
+   "points": [
+    "左側分頁：專案｜圖層｜圖資",
+    "上方只留工具箱、量測、圖例、輸出",
+    "條件與結果都在右側工作區",
+    "專案說明：用到的圖資、方法與限制"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.0.md"
+    },
+    {
+     "text": "診斷分析單",
+     "href": "../notes/分析單-資訊服務視覺設計診斷-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 01:24 Asia/Taipei (UTC+08:00)",
+   "version": "10.0",
+   "milestone": "紀錄",
+   "title": "規格紀錄：左側上下分割、互動體驗提案 A、資料純化前置；進度與缺口盤點",
+   "points": [
+    "ADR-35～37",
+    "提案 A「在苗栗市醒來的一天」已接受",
+    "水圳圖層與站上專案待純化"
+   ],
+   "links": [
+    {
+     "text": "盤點單",
+     "href": "../notes/盤點單-開發進度與缺口-2026-12-10.md"
+    },
+    {
+     "text": "探討單",
+     "href": "../notes/探討單-苗栗市隨機出生互動體驗-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 09:56 Asia/Taipei (UTC+08:00)",
+   "version": "10.0",
+   "milestone": "D1",
+   "title": "站上專案與圖資純化：討論單",
+   "points": [
+    "水圳圖層重疊量化：整合網與 OSM 重疊 67%、與電子地圖 63%",
+    "建議整併為「研究繪製水路」",
+    "專案回到預設圖層組合，移除跨研究圖層"
+   ],
+   "links": [
+    {
+     "text": "討論單",
+     "href": "../notes/討論單-站上專案與圖資純化-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 10:30 Asia/Taipei (UTC+08:00)",
+   "version": "10.1",
+   "milestone": "D1",
+   "title": "資料純化：研究繪製水路、退役圖層、專案預設組合、沿街密度",
+   "points": [
+    "水圳壓成一層：實線已確認、虛線待查證",
+    "目錄只留現役圖層並標資料等級",
+    "專案只放主題圖資",
+    "早餐軸線改由工具箱沿街密度產生"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.1.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 11:55 Asia/Taipei (UTC+08:00)",
+   "version": "10.2",
+   "milestone": "V10.2",
+   "title": "苗圖紙：資料｜圖層、左上專案區、版權聲明、再設一處放哪裡",
+   "points": [
+    "主題圖資可開啟或整組加入",
+    "程式 MIT，圖資依來源授權",
+    "選址：路口候選、最大涵蓋貪婪法"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.2.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 12:25 Asia/Taipei (UTC+08:00)",
+   "version": "10.3",
+   "milestone": "L1",
+   "title": "人行道（淨寬）、公共設施地標、YouBike 站點",
+   "points": [
+    "國土署人行道 121 段、地標 132 處",
+    "TDX YouBike 50 站",
+    "苗栗市沒有樹穴逐點資料",
+    "主題圖資：人行環境"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.3.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 15:12 Asia/Taipei (UTC+08:00)",
+   "version": "10.4",
+   "milestone": "D1",
+   "title": "清單只留名稱、三組主題圖資、公共設施校正",
+   "points": [
+    "說明改懸停或 ⓘ",
+    "人行道／YouBike／公共設施各一組",
+    "電信門市移除",
+    "OSM × 國土署校正 901 筆，待決純化規則"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.4.md"
+    },
+    {
+     "text": "討論單",
+     "href": "../notes/討論單-公共設施純化-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 15:24 Asia/Taipei (UTC+08:00)",
+   "version": "10.5",
+   "milestone": "D1",
+   "title": "圖層分頁群組結構、公共設施整理表",
+   "points": [
+    "圖層一律在群組裡、一次展開一張",
+    "範圍與底圖移到最下方",
+    "Claude Sheets 整理表 729 筆、31 細類"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.5.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 15:41 Asia/Taipei (UTC+08:00)",
+   "version": "10.6",
+   "milestone": "D1",
+   "title": "圖層拖曳排序、主題圖資純化、公共設施取捨頁",
+   "points": [
+    "卡片與整組可拖曳",
+    "主題不帶村里界等通用資料",
+    "村里界改為參考界線",
+    "取捨頁 750 處逐筆勾選"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.6.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 15:57 Asia/Taipei (UTC+08:00)",
+   "version": "10.7",
+   "milestone": "D1",
+   "title": "生活設施與公共服務 17 個細類圖資",
+   "points": [
+    "取捨 571 要、179 不要",
+    "信仰拆成宮廟、土地公、教會",
+    "市場補上北苗、南苗、中苗",
+    "舊公共設施圖層退出"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.7.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 16:33 Asia/Taipei (UTC+08:00)",
+   "version": "10.8",
+   "milestone": "D1",
+   "title": "樣式移到右側，左側只留快捷按鈕",
+   "points": [
+    "卡片標題列加樣式快捷鈕",
+    "左側展開只剩分析步驟",
+    "右側整合分類、符號、大小與透明度"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.8.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 16:38 Asia/Taipei (UTC+08:00)",
+   "version": "10.8.1",
+   "milestone": "D1",
+   "title": "早餐店主題改為路網流量；SPEC 檢視",
+   "points": [
+    "移除每處服務多少人",
+    "改為走去吃早餐最常經過的路段（前 25%）",
+    "SPEC 排序與時間更正"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.8.1.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 16:44 Asia/Taipei (UTC+08:00)",
+   "version": "10.9",
+   "milestone": "D1",
+   "title": "主題圖資分析步驟重訂；卡片選單不被裁切",
+   "points": [
+    "早餐店：沿街密度找可能的通勤幹道",
+    "手搖飲店退回單一圖資",
+    "公園：未涵蓋人口的冷熱點與各里涵蓋比例",
+    "「⋯」選單固定定位"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.9.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 16:53 Asia/Taipei (UTC+08:00)",
+   "version": "10.10",
+   "milestone": "D1",
+   "title": "公園近用：每人分到多少面積（E2SFCA）",
+   "points": [
+    "工具箱新增「每人分到多少面積」",
+    "公園面積依等時圈分段權重分給走得到的人",
+    "全市平均每人 2.4 m²，88% 人口未達 5 m²"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 17:15 Asia/Taipei (UTC+08:00)",
+   "version": "10.11",
+   "milestone": "D1",
+   "title": "介面減字、用詞統一、圖例常駐",
+   "points": [
+    "效果／子圖層改稱分析步驟",
+    "右側預設收合、細節折疊",
+    "圖例預設顯示，收起留膠囊",
+    "推估標示"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.11.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 17:33 Asia/Taipei (UTC+08:00)",
+   "version": "10.12",
+   "milestone": "D1",
+   "title": "第一波上線準備",
+   "points": [
+    "GitHub Pages 部署流程與組站腳本",
+    "維修關站與公告",
+    "許願池常駐標頭小卡",
+    "手機底部抽屜版面、窄頻省字型"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.12.md"
+    },
+    {
+     "text": "上線單",
+     "href": "../notes/上線單-第一波-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 20:51 Asia/Taipei (UTC+08:00)",
+   "version": "10.13",
+   "milestone": "D1",
+   "title": "許願池改 GitHub、拿掉左上紅圈",
+   "points": [
+    "GitHub Issue 表單自動帶入主題與位置",
+    "標頭小卡拿掉紅圈",
+    "垃圾清運標註樂圾通"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.13.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 21:15 Asia/Taipei (UTC+08:00)",
+   "version": "10.14",
+   "milestone": "D1",
+   "title": "許願池改用 Google 表單站內嵌入",
+   "points": [
+    "站內小視窗嵌入表單",
+    "自動帶入主題、位置、版本",
+    "左側收合時許願池仍常駐"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.14.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 21:22 Asia/Taipei (UTC+08:00)",
+   "version": "10.15",
+   "milestone": "D1",
+   "title": "主題群組整組隱藏／顯示",
+   "points": [
+    "群組標頭加眼睛",
+    "顯示時還原各層原本的開關"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.15.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 21:32 Asia/Taipei (UTC+08:00)",
+   "version": "10.15",
+   "milestone": "D1",
+   "title": "第一波上線",
+   "points": [
+    "https://gongfa-miaoli.github.io/miaoli-gis/",
+    "部署流程版本對齊後成功",
+    "線上驗收：主題、圖磚、底圖、分析皆正常"
+   ],
+   "links": [
+    {
+     "text": "上線單",
+     "href": "../notes/上線單-第一波-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 22:22 Asia/Taipei (UTC+08:00)",
+   "version": "10.16",
+   "milestone": "D1",
+   "title": "操作說明與新手引導",
+   "points": [
+    "歡迎卡與 60 秒導覽（電腦、手機）",
+    "三張任務卡",
+    "操作說明頁 help.html",
+    "空白狀態與一次性提示"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.16.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 23:10 Asia/Taipei (UTC+08:00)",
+   "version": "10.17",
+   "milestone": "D2",
+   "title": "文史軌跡與老照片卡（試做）",
+   "points": [
+    "照片卡小視窗：照片、出處、授權、原始連結",
+    "依授權決定顯示照片或只放連結",
+    "授權檢查腳本與判斷指南",
+    "投稿入口（表單網址待填）"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.17.md"
+    },
+    {
+     "text": "指南",
+     "href": "../notes/指南-文史軌跡照片授權判斷-2026-12-10.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 23:55 Asia/Taipei (UTC+08:00)",
+   "version": "10.17",
+   "milestone": "D2",
+   "title": "文史軌跡改用縮圖標記；30 筆改為「傳聞有照片」",
+   "points": [
+    "有照片的點在地圖上顯示圓形縮圖，沒照片的才用圓點",
+    "31 筆舊資料不再說「找不到」，改寫「傳聞有照片，歡迎提供」並連到投稿",
+    "縮圖由 43 腳本產生（128 px，共約 200 KB）"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.17.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-10 23:58 Asia/Taipei (UTC+08:00)",
+   "version": "10.17",
+   "milestone": "D2",
+   "title": "文史軌跡改為主題圖資",
+   "points": [
+    "資料分頁的主題圖資清單可開關文史軌跡",
+    "圖層分頁出現「文史軌跡」群組，可整組移除",
+    "移除地圖右上浮動切換鈕"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.17.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11 00:12 Asia/Taipei (UTC+08:00)",
+   "version": "10.17",
+   "milestone": "D2",
+   "title": "舊鐵道路網（1921 堡圖描圖初稿）",
+   "points": [
+    "縱貫鐵道市區段、舊苗栗驛、疑似官署符號，全部待查證",
+    "列在主題圖資「舊鐵道路網」",
+    "1921 堡圖上沒有糖廠鐵路，需要更晚的圖"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.17.md"
+    }
+   ]
+  },
+  {
+   "time": "2026-12-11 01:05 Asia/Taipei (UTC+08:00)",
+   "version": "10.17",
+   "milestone": "D2",
+   "title": "舊鐵道路網改版：糖鐵依 1944 美軍圖描線",
+   "points": [
+    "使用者核對後撤回 1921 堡圖的市區縱貫鐵道，改用 OSM 現行線形",
+    "新增苗栗製糖所專用線（1944 美軍圖，推定）、北端支線、驛北連絡線",
+    "新增製糖所（今南苗法院）、廳舍／郡役所、街役場點位",
+    "工作台參考圖新增 1944 美軍地形圖與航照、1950／1955 地形圖、1953 臺糖鐵道網圖"
+   ],
+   "links": [
+    {
+     "text": "DEV-NOTE",
+     "href": "../notes/DEV-NOTE-studio-v10.17.md"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "輕便軌道與官署學校標定",
+   "note": "v10.17.6，未推送"
+  }
+ ]
 }

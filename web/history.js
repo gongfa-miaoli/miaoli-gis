@@ -5,7 +5,8 @@
    本檔獨立於 studio.js，只透過 window.STUDIO.ui.map() 取得地圖。 */
 (() => {
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const SRC = "history", L_HALO = "history-halo", L_DOT = "history-dot";
+  const SRC = "history", L_HALO = "history-halo", L_DOT = "history-dot", L_SQ = "history-sq";
+  const OFFICIAL = ["in", ["get", "kind"], ["literal", ["官署", "學校", "製糖所"]]];   // 辨識出的舊官署、學校、製糖所：正方形標記
   let map, on = false, popup = null, loaded = null, markers = [];
 
   async function load(){
@@ -17,14 +18,21 @@
     if(map.getSource(SRC)) return;
     map.addSource(SRC, {type:"geojson", data:g});
     // 有照片的點用縮圖標記（下面 addThumbs）；沒照片的點留圓點：傳聞有照片＝空心圈，其餘＝實心印章紅
-    const noPhoto = ["!=", ["get", "has_photo"], 1];
+    const noPhoto = ["all", ["!=", ["get", "has_photo"], 1], ["!", OFFICIAL]];
     map.addLayer({id:L_HALO, type:"circle", source:SRC, filter:noPhoto, layout:{visibility:"none"}, paint:{"circle-radius":11, "circle-color":"#FFFFFF", "circle-opacity":.85}});
     map.addLayer({id:L_DOT, type:"circle", source:SRC, filter:noPhoto, layout:{visibility:"none"},
       paint:{"circle-radius":6.5, "circle-color":["case", ["==", ["get", "rumor"], 1], "#FFFFFF", "#B93A2E"], "circle-stroke-color":"#B93A2E", "circle-stroke-width":2}});
+    if(!map.hasImage("hist-sq")){
+      const c = document.createElement("canvas"); c.width = c.height = 32; const x = c.getContext("2d");
+      x.fillStyle = "#FFFFFF"; x.fillRect(2, 2, 28, 28); x.fillStyle = "#2F5D50"; x.fillRect(6, 6, 20, 20);
+      map.addImage("hist-sq", x.getImageData(0, 0, 32, 32), {pixelRatio:2});
+    }
+    map.addLayer({id:L_SQ, type:"symbol", source:SRC, filter:["all", ["!=", ["get", "has_photo"], 1], OFFICIAL], layout:{visibility:"none", "icon-image":"hist-sq", "icon-allow-overlap":true, "icon-size":1}});
     addThumbs(g);
   }
   // 縮圖標記：像相簿牆，一張照片一顆圓形縮圖；縮小地圖時變小，避免擠成一團
   function addThumbs(g){
+    if(markers.length) return;   // 樣式重建後補回圖層時，縮圖標記不重複建立
     g.features.filter(f => f.properties.has_photo && (f.properties.thumb || f.properties.photo)).forEach(f => {
       const p = f.properties, el = document.createElement("button");
       el.type = "button"; el.className = "hist-thumb"; el.setAttribute("aria-label", `${p.name}的老照片`);
@@ -36,7 +44,7 @@
   function sizeThumbs(){ const el = map.getContainer(); el.classList.toggle("hist-far", map.getZoom() < 14.2); }
   function setOn(v){
     on = v;
-    [L_HALO, L_DOT].forEach(id => map.getLayer(id) && map.setLayoutProperty(id, "visibility", v ? "visible" : "none"));
+    [L_HALO, L_DOT, L_SQ].forEach(id => map.getLayer(id) && map.setLayoutProperty(id, "visibility", v ? "visible" : "none"));
     markers.forEach(m => v ? m.addTo(map) : m.remove());
     if(v) sizeThumbs(); else map.getContainer().classList.remove("hist-far");
     if(!v && popup){ popup.remove(); popup = null; }
@@ -56,14 +64,12 @@
   }
   function openCard(f){
     if(popup) popup.remove();
-    // 卡片往上展開；底部有資料列會擋住，所以把地點移到畫面偏下，讓整張卡片看得到
+    // 卡片就地往上展開，點擊時地圖不移動
     const p0 = f.properties, c = f.geometry.coordinates.slice(), h = map.getContainer().clientHeight;
     popup = new maplibregl.Popup({maxWidth:"300px", offset:p0.photo ? 30 : 12, anchor:"bottom", className:"hist-pop", closeButton:true, focusAfterOpen:false})
       .setLngLat(c).setHTML(card(f.properties)).addTo(map);
     popup.on("close", () => { popup = null; });
     popup.getElement().querySelector("[data-give]")?.addEventListener("click", e => give(e.currentTarget.dataset.give));
-    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    map.easeTo({center:c, offset:[0, Math.round(Math.min(190, h * .24))], duration:reduced ? 0 : 350});
   }
   async function set(v){
     if(v === on) return;
@@ -77,14 +83,16 @@
     map = window.STUDIO && window.STUDIO.ui && window.STUDIO.ui.map && window.STUDIO.ui.map(); if(!map) return;
     map.on("click", e => {
       if(!on) return;
-      const hit = map.queryRenderedFeatures([[e.point.x - 8, e.point.y - 8], [e.point.x + 8, e.point.y + 8]], {layers:[L_DOT]});
+      const hit = map.queryRenderedFeatures([[e.point.x - 8, e.point.y - 8], [e.point.x + 8, e.point.y + 8]], {layers:[L_DOT, L_SQ]});
       if(hit.length) openCard(hit[0]);
     });
     map.on("mousemove", e => {
       if(!on) return;
-      if(map.queryRenderedFeatures([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], {layers:[L_DOT]}).length) map.getCanvas().style.cursor = "pointer";
+      if(map.queryRenderedFeatures([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], {layers:[L_DOT, L_SQ]}).length) map.getCanvas().style.cursor = "pointer";
     });
     map.on("zoom", () => on && sizeThumbs());
+    // 加入其他圖層時地圖樣式可能重建，自己的圖層會被清掉：樣式載入後補回
+    map.on("styledata", () => { if(on && loaded && !map.getSource(SRC)) loaded.then(g => { addLayers(g); setOn(true); }); });
     if(location.hash.includes("history")) set(true);
   }
   document.addEventListener("studio-ready", mount, {once:true});
