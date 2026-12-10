@@ -1,0 +1,1629 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8181987,
+     24.5536994
+    ]
+   },
+   "properties": {
+    "id": "509910",
+    "name": "樟腦專賣局苗栗支局廳舍及用地",
+    "kind": "地點",
+    "year": "日治時期",
+    "summary": "樟腦專賣局苗栗支局的廳舍與官舍用地，一處位在今中山路，現為同心公園。",
+    "photo": "data/history/photos/Culture_Place_509910.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_509910.jpg",
+    "credit": "專賣局苗栗支局廳舍及用地 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=509910",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8204576,
+     24.5469879
+    ]
+   },
+   "properties": {
+    "id": "504737",
+    "name": "英才書院學田",
+    "kind": "地點",
+    "year": "清代",
+    "summary": "清代英才書院的學租地，位在今勝利路與復興路之間，曾因圳水灌溉起爭訟。",
+    "photo": "data/history/photos/Culture_Place_504737.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_504737.jpg",
+    "credit": "英才書院學田 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=504737",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8175762,
+     24.5565986
+    ]
+   },
+   "properties": {
+    "id": "509909",
+    "name": "苗栗郵便電信局廳舍與官舍",
+    "kind": "地點",
+    "year": "日治時期",
+    "summary": "日治時期辦理苗栗郵政與電信的廳舍，位在今中正路，現為中苗郵局一帶。",
+    "photo": "data/history/photos/Culture_Place_509909.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_509909.jpg",
+    "credit": "苗栗郵便電信局廳舍與官舍 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=509909",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8217028,
+     24.5532076
+    ]
+   },
+   "properties": {
+    "id": "202174",
+    "name": "苗栗設縣城池",
+    "kind": "史料",
+    "year": "1889",
+    "summary": "苗栗設縣後規劃東西南北四門，因經費不足，改以環植荊竹代替城牆。",
+    "photo": "data/history/photos/Culture_Place_202174.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Place_202174.jpg",
+    "credit": "苗栗設縣城池 / 創作者見原始頁面 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=202174",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8113147,
+     24.5559537
+    ]
+   },
+   "properties": {
+    "id": "57733",
+    "name": "苗栗神社",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8235983,
+     24.5639288
+    ]
+   },
+   "properties": {
+    "id": "504552",
+    "name": "嘉盛庄公圳之建物",
+    "kind": "地點",
+    "year": "日治時期",
+    "summary": "嘉盛庄公圳的建物用地，位在今建功街一帶，現已改建為民宅。",
+    "photo": "data/history/photos/Culture_Place_504552.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_504552.jpg",
+    "credit": "嘉盛庄公圳之建物 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=504552",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8151849,
+     24.5551581
+    ]
+   },
+   "properties": {
+    "id": "509941",
+    "name": "苗栗病院",
+    "kind": "地點",
+    "year": "日治時期",
+    "summary": "苗栗病院舊址，約在今中山路與公園路以北、光復路以西一帶。",
+    "photo": "data/history/photos/Culture_Place_509941.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_509941.jpg",
+    "credit": "苗栗病院 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=509941",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8231839,
+     24.5617875
+    ]
+   },
+   "properties": {
+    "id": "509940",
+    "name": "苗栗辨務署官舍",
+    "kind": "地點",
+    "year": "日治時期",
+    "summary": "辨務署官舍與廳舍用地，位在今中正路建功里，由四十多位地主讓售。",
+    "photo": "data/history/photos/Culture_Place_509940.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_509940.jpg",
+    "credit": "苗栗辨務署官舍 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=509940",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8176357,
+     24.5532453
+    ]
+   },
+   "properties": {
+    "id": "507784",
+    "name": "苗栗天后宮",
+    "kind": "地點",
+    "year": "清嘉慶年間",
+    "summary": "位在今中正路794號，建廟年代有多種說法，最遲約在1818年。",
+    "photo": "data/history/photos/Culture_Place_507784.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_507784.jpg",
+    "credit": "苗栗天后宮 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=507784",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8165556,
+     24.5523749
+    ]
+   },
+   "properties": {
+    "id": "509908",
+    "name": "天雲宮",
+    "kind": "地點",
+    "year": "日治時期",
+    "summary": "今稱天雲廟，位在苗栗市；賴氏節孝坊在1909年曾遷到廟旁。",
+    "photo": "data/history/photos/Culture_Place_509908.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_509908.jpg",
+    "credit": "天雲宮 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=509908",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8291537,
+     24.5462822
+    ]
+   },
+   "properties": {
+    "id": "203003",
+    "name": "郊遊登山活動",
+    "kind": "老照片",
+    "year": "1970",
+    "summary": "苗栗農工師生假日健行，行經後龍溪、鳴鳳古道，前往石觀音寺。",
+    "photo": "data/history/photos/Culture_Object_203003.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Object_203003.jpg",
+    "credit": "郊遊登山活動 / 陳雲錦 / CC BY-NC 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=203003",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8127939,
+     24.5394255
+    ]
+   },
+   "properties": {
+    "id": "57300",
+    "name": "苗栗街水源池",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8244474,
+     24.5648589
+    ]
+   },
+   "properties": {
+    "id": "615931",
+    "name": "苗栗典史衙門",
+    "kind": "地點",
+    "year": "清代",
+    "summary": "清代苗栗縣典史署，位在今建功國小一帶，部分建物日後沿用為小學校舍。",
+    "photo": "data/history/photos/Culture_Place_615931.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Place_615931.jpg",
+    "credit": "苗栗縣典史衙門 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 國立彰化師範大學 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=615931",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8177002,
+     24.5532571
+    ]
+   },
+   "properties": {
+    "id": "328933",
+    "name": "媽祖廟(未改建前)",
+    "kind": "老照片",
+    "year": "1961",
+    "summary": "中正路媽祖廟前的春聯攤，寫手現場客製春聯，擺在地上晾乾。",
+    "photo": "data/history/photos/Culture_Object_328933.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_328933.jpg",
+    "credit": "選買春聯過好年 / 邱德雲 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=328933",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.823213,
+     24.5655506
+    ]
+   },
+   "properties": {
+    "id": "332759",
+    "name": "佐佐木製陶工場",
+    "kind": "地點",
+    "year": "1928",
+    "summary": "日本陶師佐佐木丈一創立，現址在中山路，保存全臺唯一的日治瓦斯式登窯。",
+    "photo": "data/history/photos/Culture_Organization_332759.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Organization_332759.jpg",
+    "credit": "佐佐木製陶工場 / 創作者見原始頁面 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=332759",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8171041,
+     24.5322995
+    ]
+   },
+   "properties": {
+    "id": "332756",
+    "name": "丸利陶器股份有限公司",
+    "kind": "地點",
+    "year": "1969",
+    "summary": "1969年中日合資成立，生產外銷歐美的裝飾陶瓷，1994年關廠。",
+    "photo": "data/history/photos/Culture_Organization_332756.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Organization_332756.jpg",
+    "credit": "丸利陶器股份有限公司 / 創作者見原始頁面 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=332756",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8234483,
+     24.5724853
+    ]
+   },
+   "properties": {
+    "id": "203795",
+    "name": "苗栗義塚",
+    "kind": "地點",
+    "year": "清乾隆年間",
+    "summary": "傳為客家義勇軍平定林爽文事件的史證，縣定古蹟，後方有義民廟。",
+    "photo": "data/history/photos/Culture_Place_203795.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Place_203795.jpg",
+    "credit": "苗栗義塚 / 創作者見原始頁面 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=203795",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8105125,
+     24.5555534
+    ]
+   },
+   "properties": {
+    "id": "203797",
+    "name": "賴氏節孝坊",
+    "kind": "地點",
+    "year": "1883",
+    "summary": "1883年為旌表賴四娘守節而立，縣定古蹟，現移至貓貍山公園。",
+    "photo": "data/history/photos/Culture_Place_203797.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Place_203797.jpg",
+    "credit": "賴氏節孝坊 / 創作者見原始頁面 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=203797",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8192657,
+     24.5555136
+    ]
+   },
+   "properties": {
+    "id": "508305",
+    "name": "詹顯麟",
+    "kind": "人物",
+    "year": "1901至1971",
+    "summary": "苗栗中醫師，曾任縣中醫師公會理事與苗栗電信局特約醫師。",
+    "photo": "data/history/photos/Culture_People_508305.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_People_508305.jpg",
+    "credit": "詹顯麟 / 創作者見原始頁面 / CC BY-NC 3.0 TW / 衛生福利部國家中醫藥研究所 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=508305",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8208189,
+     24.5571813
+    ]
+   },
+   "properties": {
+    "id": "55764",
+    "name": "苗栗鎮公所",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8150254,
+     24.5499713
+    ]
+   },
+   "properties": {
+    "id": "56826",
+    "name": "丸光冰店",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8218433,
+     24.5599576
+    ]
+   },
+   "properties": {
+    "id": "203002",
+    "name": "武德殿",
+    "kind": "老照片",
+    "year": "1959",
+    "summary": "苗栗農工學生參加慶典遊行，行經中正路，掌旗手與樂隊走在最前方。",
+    "photo": "data/history/photos/Culture_Object_203002.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Object_203002.jpg",
+    "credit": "苗栗農工慶典遊行 / 陳雲錦 / CC BY-NC 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=203002",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8215507,
+     24.5598586
+    ]
+   },
+   "properties": {
+    "id": "202961",
+    "name": "消防隊眺望塔樓",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "中正路消防隊的訓練高塔，兼作眺望，位置在今中苗加油站。",
+    "photo": "data/history/photos/Culture_Object_202961.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Object_202961.jpg",
+    "credit": "50年代的消防塔樓 / 謝其煚 / CC BY-NC 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=202961",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8198874,
+     24.5579421
+    ]
+   },
+   "properties": {
+    "id": "56165",
+    "name": "苗栗中學院",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8256428,
+     24.5697172
+    ]
+   },
+   "properties": {
+    "id": "56454",
+    "name": "玫瑰天主堂",
+    "kind": "老照片",
+    "year": "1958",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8216216,
+     24.5600787
+    ]
+   },
+   "properties": {
+    "id": "57222",
+    "name": "苗栗縣警察局",
+    "kind": "老照片",
+    "year": "1952",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8161426,
+     24.5519247
+    ]
+   },
+   "properties": {
+    "id": "57545",
+    "name": "三角公園",
+    "kind": "老照片",
+    "year": "1950年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8166104,
+     24.534487
+    ]
+   },
+   "properties": {
+    "id": "328936",
+    "name": "龜山大橋",
+    "kind": "老照片",
+    "year": "1965",
+    "summary": "摩托車行駛在龜山大橋上，這是1956年完工的鋼筋水泥橋。",
+    "photo": "data/history/photos/Culture_Object_328936.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_328936.jpg",
+    "credit": "風神騎車過新橋 / 邱德雲 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=328936",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8239958,
+     24.56563
+    ]
+   },
+   "properties": {
+    "id": "203138",
+    "name": "農糧署苗栗辦事處",
+    "kind": "老照片",
+    "year": "1959",
+    "summary": "糧食局苗栗分所新廈落成，大門裝飾喜氣，建物至今仍在使用。",
+    "photo": "data/history/photos/Culture_Object_203138.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_203138.jpg",
+    "credit": "臺灣省糧食局新竹事務所苗栗分所 / 徐志榮 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=203138",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8213228,
+     24.5594063
+    ]
+   },
+   "properties": {
+    "id": "3404449",
+    "name": "苗栗郡署辦公廳",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8151247,
+     24.5552776
+    ]
+   },
+   "properties": {
+    "id": "56096",
+    "name": "考後放鬆出遊(1953年，同仁堂醫院)",
+    "kind": "",
+    "year": "",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8222497,
+     24.5605904
+    ]
+   },
+   "properties": {
+    "id": "56445",
+    "name": "中苗街景",
+    "kind": "老照片",
+    "year": "1965",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8099126,
+     24.5825643
+    ]
+   },
+   "properties": {
+    "id": "56545",
+    "name": "西山玫瑰公園",
+    "kind": "老照片",
+    "year": "1968",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8122112,
+     24.556594
+    ]
+   },
+   "properties": {
+    "id": "203004",
+    "name": "勞動服務時間",
+    "kind": "老照片",
+    "year": "1961",
+    "summary": "苗栗農工學生帶著鋤頭與十字鎬，到將軍山開闢山路。",
+    "photo": "data/history/photos/Culture_Object_203004.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Object_203004.jpg",
+    "credit": "勞動服務時間 / 陳雲錦 / CC BY-NC 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=203004",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8200001,
+     24.5586494
+    ]
+   },
+   "properties": {
+    "id": "203108",
+    "name": "苗栗縣農會交接典禮",
+    "kind": "老照片",
+    "year": "1968",
+    "summary": "縣農會新舊總幹事交接典禮合影，地點在中山路，今農會寶鎮大樓處。",
+    "photo": "data/history/photos/Culture_Object_203108.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_203108.jpg",
+    "credit": "苗栗縣農會交接典禮 / 徐志榮 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=203108",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8234708,
+     24.5696465
+    ]
+   },
+   "properties": {
+    "id": "56267",
+    "name": "中山路醮壇",
+    "kind": "老照片",
+    "year": "1968",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8220235,
+     24.5732237
+    ]
+   },
+   "properties": {
+    "id": "56264",
+    "name": "北苗醮壇",
+    "kind": "老照片",
+    "year": "1968",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8147489,
+     24.5536219
+    ]
+   },
+   "properties": {
+    "id": "56266",
+    "name": "南苗醮壇",
+    "kind": "老照片",
+    "year": "1958",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8267067,
+     24.5646206
+    ]
+   },
+   "properties": {
+    "id": "56265",
+    "name": "玉清宮前醮壇",
+    "kind": "老照片",
+    "year": "1958",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8163963,
+     24.5350381
+    ]
+   },
+   "properties": {
+    "id": "56665",
+    "name": "日政時期龜山橋行車",
+    "kind": "老照片",
+    "year": "1910年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8425902,
+     24.5748469
+    ]
+   },
+   "properties": {
+    "id": "56831",
+    "name": "人約頭屋橋",
+    "kind": "老照片",
+    "year": "1959",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8199597,
+     24.5578143
+    ]
+   },
+   "properties": {
+    "id": "56166",
+    "name": "建台中學園本堂",
+    "kind": "老照片",
+    "year": "1940年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8199792,
+     24.5649082
+    ]
+   },
+   "properties": {
+    "id": "56188",
+    "name": "圓球狀屋頂鋼樑",
+    "kind": "老照片",
+    "year": "1969",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.822467,
+     24.5607261
+    ]
+   },
+   "properties": {
+    "id": "56185",
+    "name": "縣議會",
+    "kind": "老照片",
+    "year": "1950年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8191031,
+     24.5552158
+    ]
+   },
+   "properties": {
+    "id": "202995",
+    "name": "中正路景觀",
+    "kind": "老照片",
+    "year": "1959",
+    "summary": "國慶遊行行經南苗中正路，街上可見銀行、牙科與信用合作社。",
+    "photo": "data/history/photos/Culture_Object_202995.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Object_202995.jpg",
+    "credit": "1950年代苗栗市中正路景觀 / 陳雲錦 / CC BY-NC 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=202995",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8130972,
+     24.5562296
+    ]
+   },
+   "properties": {
+    "id": "202965",
+    "name": "俯瞰苗栗市街景",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "從貓裏山公園俯瞰市街，煙囪處就是現在的苗栗地方法院。",
+    "photo": "data/history/photos/Culture_Object_202965.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY-NC 3.0 TW",
+    "nc": 1,
+    "thumb": "data/history/thumbs/Culture_Object_202965.jpg",
+    "credit": "俯瞰50年代苗栗市街景5之1 / 謝其煚 / CC BY-NC 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=202965",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8244312,
+     24.5637337
+    ]
+   },
+   "properties": {
+    "id": "56192",
+    "name": "玉清街街景",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8101289,
+     24.5822186
+    ]
+   },
+   "properties": {
+    "id": "56232",
+    "name": "新竹玻璃苗栗廠",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8245249,
+     24.5693858
+    ]
+   },
+   "properties": {
+    "id": "56440",
+    "name": "苗栗鎮街景",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8145621,
+     24.5538747
+    ]
+   },
+   "properties": {
+    "id": "56469",
+    "name": "大同國小操場",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8103442,
+     24.5824466
+    ]
+   },
+   "properties": {
+    "id": "56549",
+    "name": "西山玫瑰公園玫瑰花",
+    "kind": "老照片",
+    "year": "1969",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8144237,
+     24.5444318
+    ]
+   },
+   "properties": {
+    "id": "56832",
+    "name": "神社階梯",
+    "kind": "老照片",
+    "year": "1959",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8422958,
+     24.5747422
+    ]
+   },
+   "properties": {
+    "id": "56927",
+    "name": "頭屋大橋",
+    "kind": "老照片",
+    "year": "1957",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8222142,
+     24.5700718
+    ]
+   },
+   "properties": {
+    "id": "57396",
+    "name": "苗栗火車站月台",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8228257,
+     24.5698571
+    ]
+   },
+   "properties": {
+    "id": "57397",
+    "name": "車站外三輪車",
+    "kind": "老照片",
+    "year": "1960年代",
+    "summary": "",
+    "photo": "",
+    "photo_src": "",
+    "asis": 0,
+    "lic": "",
+    "nc": 0,
+    "thumb": "",
+    "credit": "",
+    "link": "",
+    "link_label": "",
+    "rumor": 1,
+    "has_photo": 0
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8168095,
+     24.5458609
+    ]
+   },
+   "properties": {
+    "id": "328929",
+    "name": "苗栗糖廠",
+    "kind": "老照片",
+    "year": "1930年代",
+    "summary": "日治時期的苗栗製糖所，位置在今苗栗地方法院，是當時的地標。",
+    "photo": "data/history/photos/Culture_Object_328929.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_328929.jpg",
+    "credit": "老糖廠 / 不詳 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=328929",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8215097,
+     24.5595706
+    ]
+   },
+   "properties": {
+    "id": "328931",
+    "name": "苗栗縣政府舊址",
+    "kind": "老照片",
+    "year": "1961",
+    "summary": "國慶遊行列車經過中正路的舊縣政府，門前貼著標語。",
+    "photo": "data/history/photos/Culture_Object_328931.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_328931.jpg",
+    "credit": "日治衙門老縣府 / 邱德雲 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=328931",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.8246463,
+     24.5939711
+    ]
+   },
+   "properties": {
+    "id": "328938",
+    "name": "北勢大橋原面貌",
+    "kind": "老照片",
+    "year": "1959",
+    "summary": "北勢大橋改建前的樣貌，前方是通行腳踏車的臨時便橋。",
+    "photo": "data/history/photos/Culture_Object_328938.jpg",
+    "photo_src": "local",
+    "asis": 0,
+    "lic": "CC BY 3.0 TW",
+    "nc": 0,
+    "thumb": "data/history/thumbs/Culture_Object_328938.jpg",
+    "credit": "北勢大橋原面貌 / 邱德雲 / CC BY 3.0 TW / 苗栗縣政府文化觀光局 @ 國家文化記憶庫",
+    "link": "https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=328938",
+    "link_label": "看原始資料",
+    "rumor": 0,
+    "has_photo": 1
+   }
+  }
+ ]
+}

@@ -460,7 +460,7 @@ function renderCatalog(){
 }
 $("#catSearch").oninput = renderCatalog;
 var justUid = null;
-$("#catList").addEventListener("click", async e => { const inf = e.target.closest("[data-info]"); if(inf){ const row = inf.closest(".cat-item,.st-row"), on = !row.classList.contains("info-on"); row.classList.toggle("info-on", on); inf.setAttribute("aria-expanded", String(on)); return; } const st = e.target.closest("[data-station]"); if(st){ if(st.getAttribute("aria-disabled") !== "true") useTheme(st.dataset.station); return; } const b = e.target.closest("[data-add]"); if(!b) return; b.disabled = true; const L = await addSite(b.dataset.add); if(L){ justUid = L.uid; setActive(L); toast(`已加入「${L.name}」，在「圖層」分頁的「自己加入的」群組。`); } });
+$("#catList").addEventListener("click", async e => { const inf = e.target.closest("[data-info]"); if(inf){ const row = inf.closest(".cat-item,.st-row"), on = !row.classList.contains("info-on"); row.classList.toggle("info-on", on); inf.setAttribute("aria-expanded", String(on)); return; } const st = e.target.closest("[data-station]"); if(st){ const mod = stations.find(x => x.id === st.dataset.station)?.module; if(mod){ window.STUDIO_MODULES?.[mod]?.toggle(); return; } if(st.getAttribute("aria-disabled") !== "true") useTheme(st.dataset.station); return; } const b = e.target.closest("[data-add]"); if(!b) return; b.disabled = true; const L = await addSite(b.dataset.add); if(L){ justUid = L.uid; setActive(L); toast(`已加入「${L.name}」，在「圖層」分頁的「自己加入的」群組。`); } });
 document.querySelectorAll("[data-col]").forEach(b => b.onclick = () => { const c = $("#" + b.dataset.col); fold(b.dataset.col, !c.classList.contains("folded")); saveUI(); });
 
 /* ---------- 圖層卡片 §CARDS ---------- */
@@ -498,8 +498,10 @@ function renderCards(){
   const gTitle = id => id === "_own" ? "自己加入的" : (stations.find(s => s.id === id)?.title || id);
   const gHTML = G => { const fold = groupFold.has(G.id), on = groupMembers(G.id).some(L => L.visible);
     return `<section class="lgroup${fold ? " fold" : ""}${on ? "" : " hid"}" data-group="${esc(G.id)}" data-ai="layer-group"><div class="lg-head" draggable="true" data-gdrag="${esc(G.id)}" title="拖曳標題可移動整組"><span class="grip" aria-hidden="true">⋮⋮</span><button class="caret" type="button" data-gfold="${esc(G.id)}" aria-expanded="${!fold}" aria-label="${fold ? "展開" : "收合"}群組">${CHEV}</button><button class="eye geye" type="button" data-gvis="${esc(G.id)}" aria-pressed="${on}" aria-label="${on ? "隱藏" : "顯示"}整組：${esc(gTitle(G.id))}" title="${on ? "隱藏" : "顯示"}整組">${on ? EYE : EYE_OFF}</button><b>${esc(gTitle(G.id))}</b><span class="n">${G.items.length}</span>${G.id !== "_own" ? `<button class="lg-rm" type="button" data-theme-rm="${esc(G.id)}" title="把這組圖層從地圖移除">移除整組</button>` : ""}</div><div class="lg-body">${G.items.map(([L, i]) => cardHTML(L, i, tops.length)).join("")}</div></section>`; };
-  $("#layCount").textContent = tops.length ? `地圖上的圖層（${tops.length}）` : "地圖上的圖層";
-  $("#cards").innerHTML = (tops.length ? groups.map(gHTML).join("") : `<div class="empty"><p>地圖上還沒有圖層。先開一組主題圖資看看。</p><button class="btn secondary" type="button" data-help-go="cat">到「資料」挑主題</button></div>`) + `<section class="lgroup basegroup"><div class="lg-head"><b>範圍與底圖</b></div><div class="lg-body">${fixed}${refVilCard()}${basemapCard()}</div></section>`;
+  const modOn = stations.filter(x => x.module && window.STUDIO_MODULES?.[x.module]?.isOn());
+  const modHTML = modOn.map(x => `<section class="lgroup" data-group="${esc(x.id)}"><div class="lg-head"><b>${esc(x.title)}</b><span class="n">${esc(window.STUDIO_MODULES[x.module].count?.() || "")}</span><button class="lg-rm" type="button" data-module-rm="${esc(x.module)}" title="把這組從地圖移除">移除整組</button></div><div class="lg-body"><p class="hint" style="margin:6px 10px 10px">${esc(window.STUDIO_MODULES[x.module].hint?.() || "")}</p></div></section>`).join("");
+  $("#layCount").textContent = (tops.length || modOn.length) ? `地圖上的圖層（${tops.length + modOn.length}）` : "地圖上的圖層";
+  $("#cards").innerHTML = modHTML + (tops.length ? groups.map(gHTML).join("") : (modOn.length ? "" : `<div class="empty"><p>地圖上還沒有圖層。先開一組主題圖資看看。</p><button class="btn secondary" type="button" data-help-go="cat">到「資料」挑主題</button></div>`)) + `<section class="lgroup basegroup"><div class="lg-head"><b>範圍與底圖</b></div><div class="lg-body">${fixed}${refVilCard()}${basemapCard()}</div></section>`;
   if(justUid != null){ const el = $(`#cards [data-uid="${justUid}"]`); if(el){ el.classList.add("just"); el.scrollIntoView({block:"nearest"}); } justUid = null; }
   placeMenus();
 }
@@ -1904,7 +1906,7 @@ async function restore(){
 
 /* ---------- 專案分頁：站上專案（我們做好的）與我的專案（第八版） ---------- */
 let stations = [], stationId = null;
-const PROJ_VER = "20261210-1715";   // 主題圖資檔更新時改這裡，避免瀏覽器快取舊檔
+const PROJ_VER = "20261210-2350";   // 主題圖資檔更新時改這裡，避免瀏覽器快取舊檔
 function showTab(t){
   ["lay", "cat"].forEach(k => { const on = k === t; $(`#tab${k[0].toUpperCase() + k.slice(1)}`).setAttribute("aria-selected", String(on)); $(`#${k}Pane`).hidden = !on; });
 }
@@ -1925,10 +1927,11 @@ function renderProjectsOld(){
 function themeHTML(q){
   const list = stations.filter(s => !q || (s.title + s.desc).includes(q)); if(!list.length) return "";
   const empty = !layers.some(L => !L.parent);
-  return `<h3>主題圖資</h3>${list.map(s => { const on = layers.some(L => L.theme === s.id);
-    return `<div class="st-row"><button class="station${on ? " on" : ""}" type="button" data-station="${esc(s.id)}" ${on ? `aria-disabled="true"` : ""} title="${esc(s.desc)}"><span class="st-thumb" style="--c1:${s.colors?.[0] || T.cat[0]};--c2:${s.colors?.[1] || T.cat[1]};--c3:${s.colors?.[2] || T.seq[1]}">${s.icon && ICONS[s.icon] ? iconSVG(s.icon, 18, "#FFFFFF") : ""}</span><span class="st-txt"><b>${esc(s.title)}${on ? `<small class="added">已加入</small>` : ""}</b><span class="meta">${esc(s.desc)}</span></span></button><button class="info" type="button" data-info aria-expanded="false" aria-label="說明">i</button></div>`; }).join("")}<h3 class="sub">單一圖資</h3>`;
+  return `<h3>主題圖資</h3>${list.map(s => { const on = s.module ? !!(window.STUDIO_MODULES?.[s.module]?.isOn()) : layers.some(L => L.theme === s.id);
+    return `<div class="st-row"><button class="station${on ? " on" : ""}" type="button" data-station="${esc(s.id)}" ${on && !s.module ? `aria-disabled="true"` : ""} title="${esc(s.desc)}"><span class="st-thumb" style="--c1:${s.colors?.[0] || T.cat[0]};--c2:${s.colors?.[1] || T.cat[1]};--c3:${s.colors?.[2] || T.seq[1]}">${s.icon && ICONS[s.icon] ? iconSVG(s.icon, 18, "#FFFFFF") : ""}</span><span class="st-txt"><b>${esc(s.title)}${on ? `<small class="added">已加入</small>` : ""}</b><span class="meta">${esc(s.desc)}</span></span></button><button class="info" type="button" data-info aria-expanded="false" aria-label="說明">i</button></div>`; }).join("")}<h3 class="sub">單一圖資</h3>`;
 }
 async function useTheme(id){
+  { const m = stations.find(x => x.id === id)?.module; if(m){ window.STUDIO_MODULES?.[m]?.set(true); return; } }
   if(layers.some(L => L.theme === id)){ showTab("lay"); return; }
   if(!layers.some(L => !L.parent)) return openStation(id, true);
   const meta = stations.find(x => x.id === id); if(!meta) return;
@@ -1951,6 +1954,7 @@ function removeTheme(id){
 }
 async function openStation(id, quietAsk){
   const meta = stations.find(x => x.id === id); if(!meta) return;
+  if(meta.module){ window.STUDIO_MODULES?.[meta.module]?.set(true); return; }
   if(!quietAsk && dirty && layers.length && !confirm("目前的專案有未儲存的改動。確定要開啟這組主題圖資嗎？")) return;
   try{
     const p = await fetch(`projects/${meta.file}?v=${PROJ_VER}`).then(r => { if(!r.ok) throw new Error("主題圖資讀取失敗"); return r.json(); });
@@ -1960,7 +1964,7 @@ async function openStation(id, quietAsk){
 }
 
 var groupFold = groupFold || new Set();
-$("#cards").addEventListener("click", e => { const gv = e.target.closest("[data-gvis]"); if(gv){ e.stopPropagation(); setGroupVisible(gv.dataset.gvis); return; } const f = e.target.closest("[data-gfold]"); if(f){ e.stopPropagation(); const id = f.dataset.gfold; groupFold.has(id) ? groupFold.delete(id) : groupFold.add(id); renderCards(); return; } const b = e.target.closest("[data-theme-rm]"); if(b){ e.stopPropagation(); removeTheme(b.dataset.themeRm); } }, true);
+$("#cards").addEventListener("click", e => { const gv = e.target.closest("[data-gvis]"); if(gv){ e.stopPropagation(); setGroupVisible(gv.dataset.gvis); return; } const f = e.target.closest("[data-gfold]"); if(f){ e.stopPropagation(); const id = f.dataset.gfold; groupFold.has(id) ? groupFold.delete(id) : groupFold.add(id); renderCards(); return; } const mr = e.target.closest("[data-module-rm]"); if(mr){ e.stopPropagation(); window.STUDIO_MODULES?.[mr.dataset.moduleRm]?.set(false); return; } const b = e.target.closest("[data-theme-rm]"); if(b){ e.stopPropagation(); removeTheme(b.dataset.themeRm); } }, true);
 /* 版權聲明（第十版之二）：程式 MIT、資料依來源授權 */
 $("#aboutBtn").onclick = () => $("#aboutDlg").showModal();
 /* 許願池（第十版之十二）：網址與預填欄位設定在 status.json（wish、wishPrefill），未設定時顯示說明 */
@@ -1971,7 +1975,8 @@ $("#wishBtn").onclick = async () => {
   // 第十版之十四：許願池用 Google 表單（status.json 的 wish），站內小視窗嵌入；「說說看」欄預先帶入主題、位置、版本
   if(!s.wish){ $("#wishFrame").hidden = true; $("#wishNone").hidden = false; $("#wishDlg").showModal(); return; }
   const u = new URL(s.wish), P = s.wishPrefill || {};
-  if(P.context){ u.searchParams.set("usp", "pp_url"); u.searchParams.set(P.context, `（網站自動帶入，可刪改）主題：${val.theme}｜地圖位置：${val.view}｜版本：${val.version}\n\n`); }
+  if(P.context){ u.searchParams.set("usp", "pp_url"); u.searchParams.set(P.context, `${window.STUDIO_WISH_NOTE ? window.STUDIO_WISH_NOTE + "\n\n" : ""}（網站自動帶入，可刪改）主題：${val.theme}｜地圖位置：${val.view}｜版本：${val.version}\n\n`); }
+  $("#wishTitle").textContent = window.STUDIO_WISH_NOTE ? "投稿老照片" : "許願池"; window.STUDIO_WISH_NOTE = null;   // 第十版之十七：文史軌跡的投稿共用這份表單
   const open = new URL(u.href); u.searchParams.set("embedded", "true");
   $("#wishOpen").href = open.href; $("#wishNone").hidden = true;
   const f = $("#wishFrame"); f.hidden = false; f.src = u.href;
@@ -2147,8 +2152,8 @@ window.STUDIO = Object.freeze({
   open(uid){ const L = byUid(uid); if(!L) return false; if(L.analysis) openEffect(L); else { L.open = true; setActive(L); } return true; },
   // 第十版之十六：新手引導（studio-help.js）用的介面動作
   ui:Object.freeze({
-    showTab:t => showTab(t), unfold:() => { if($("#colCat").classList.contains("folded")) fold("colCat", false); }, fold:() => fold("colCat", true), narrow:() => NARROW.matches,
-    themes:() => Object.fromEntries(stations.map(s => [s.id, {title:s.title, desc:s.desc}])), hasTheme:id => layers.some(L => L.theme === id),
+    showTab:t => showTab(t), unfold:() => { if($("#colCat").classList.contains("folded")) fold("colCat", false); }, fold:() => fold("colCat", true), narrow:() => NARROW.matches, map:() => map,
+    themes:() => Object.fromEntries(stations.map(s => [s.id, {title:s.title, desc:s.desc}])), hasTheme:id => { const m = stations.find(x => x.id === id)?.module; return m ? !!window.STUDIO_MODULES?.[m]?.isOn() : layers.some(L => L.theme === id); },
     openTheme:id => openStation(id, true), openKid:n => { const K = layers.filter(L => L.parent && L.visible !== false)[n] || layers.filter(L => L.parent)[n]; if(K) openEffect(K); return !!K; },
     openToolbox:() => { if(!fxMenuFor) $("#toolboxBtn")?.click(); }, closeMenus:() => closeFxMenu()
   })
@@ -2169,4 +2174,6 @@ map.on("load", async () => {
   document.dispatchEvent(new Event("studio-ready"));   // 第十版之十六：通知新手引導
   if(!location.hash) map.fitBounds(BOUNDS, {padding:24, duration:0});
 });
+/* 外掛主題（例如文史軌跡）開關時重畫「資料」與「圖層」分頁 */
+document.addEventListener("studio-module-change", () => { try{ renderCatalog(); renderCards(); }catch(e){} });
 })();

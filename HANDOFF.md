@@ -1,9 +1,9 @@
 # HANDOFF｜苗圖紙（苗栗市地圖工作台）
 
-- 更新時間：2026-12-10 22:22（Asia/Taipei，UTC+08:00）
-- 目前版本：studio v10.16.0（2026-12-10 22:22；操作說明與新手引導；見 `notes/DEV-NOTE-studio-v10.16.md`）。線上 https://gongfa-miaoli.github.io/miaoli-gis/ ，推送 main 即自動部署
-- 下一步（依序）：① 整合「超不精準地圖」文史軌跡與糖鐵（`notes/分析單-超不精準地圖整合評估-2026-12-10.md`）③ 手機實機、歷史圖、維修切換手動驗收 ④ 樂圾車車賽
-- 規格：`SPEC.md`（ADR-01～54；36 待開發；35 已由 39 取代）。改決策請新增 ADR 取代。
+- 更新時間：2026-12-10 23:58（Asia/Taipei，UTC+08:00）
+- 目前版本：studio v10.17.3（2026-12-10 23:58；文史軌跡列為主題圖資、28 張老照片縮圖標記、30 筆標為傳聞有照片；見 `notes/DEV-NOTE-studio-v10.17.md`）。v10.16.0 已上線 https://gongfa-miaoli.github.io/miaoli-gis/ ；v10.17.3 尚未推送，推送 main 即自動部署。
+- 下一步（依序）：① 31 筆 NEEDS_SEARCH 重新比對（老照片類，舊站資料沒搬到新站）② 投稿已改用許願池表單（不用另建） ③ 糖鐵與人力板車路線搬遷 ④ 手機實機、歷史圖、維修切換手動檢查 ⑤ 樂圾車車賽
+- 規格：`SPEC.md`（ADR-01～55；36 待開發；35 已由 39 取代）。改決策請新增 ADR 取代。
 - AI 協作入口：`AGENTS.md`（檔案地圖、段落索引、`window.STUDIO` 狀態介面、測試方式）。
 - 規劃歷程：`notes/規劃單-改版規劃歷程-2026-12-05至12-09.md`（原 Claude 文件轉存，不再更新）
 - 進度：`progress/milestones.json`、`progress/log.json`。**每次發版都要更新**。

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 16:53（Asia/Taipei，UTC+8）",
+ "updated": "2026-12-10 23:50（Asia/Taipei，UTC+8）",
  "note": "站上專案：由第一代專區改寫，效果開啟時才計算",
  "projects": [
   {
@@ -84,6 +84,18 @@
     "#B93A2E",
     "#33684B",
     "#F08A24"
+   ]
+  },
+  {
+   "id": "history",
+   "title": "文史軌跡",
+   "desc": "苗栗市的老地點與老照片：有照片的點顯示縮圖，沒照片的點歡迎你提供（照片來自國家文化記憶庫）",
+   "module": "history",
+   "icon": "building-monument",
+   "colors": [
+    "#B93A2E",
+    "#E8D9B8",
+    "#7A5C3E"
    ]
   }
  ]

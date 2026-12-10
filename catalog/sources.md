@@ -62,3 +62,10 @@
 
 - 來源：第一代 OSM pois（ODbL）與國土署地標比對後，使用者在取捨頁逐筆勾選（`data/raw/curation/facility_picks_20261210.json`）；信仰、市場與超市、便利商店以既有研究繪製資料為基底。
 - 處理：`scripts/41_facilities.py`；報告 `data/analysis/facilities_report.json`。授權：OSM 部分 ODbL，國土署與政府資料依政府資料開放授權條款第 1 版。
+
+## 文史軌跡（2026-12-10 23:10，Asia/Taipei，UTC+8）
+
+- 來源：國家文化記憶庫 tcmb.culture.tw（國立臺灣歷史博物館）；各筆再轉自苗栗縣政府文化觀光局、國立彰化師範大學等建檔單位。
+- 授權：以每筆原始頁面標示為準，照片與描述文字分開；已確認樣本為 CC BY-NC 3.0 TW（照片）與 CC BY 3.0 TW（文字）。苗圖紙為開源、非商業網站，照片只放在本站。
+- 出處格式：素材名稱 / 創作者 / 授權樣態 / 建檔單位 @ 國家文化記憶庫。
+- 處理：`scripts/42_history_license.py`、`scripts/43_history_geojson.py`；指南見 `notes/指南-文史軌跡照片授權判斷-2026-12-10.md`。
